@@ -39,6 +39,13 @@ jobs:
           "-Peta.buildMetadata=${HEAD_SHA::7}"
           :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
 
+      - name: Upload javis III Debug APK
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: javis-III-debug
+          path: app/build/outputs/apk/debug/**/*.apk
+          if-no-files-found: error
+
       - name: 上传检查报告
         if: failure()
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7

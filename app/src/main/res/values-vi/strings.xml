@@ -20,15 +20,15 @@
   <string name="permission_local_network_title">Mạng cục bộ</string>
   <string name="permission_local_network_summary">Kết nối tới mô hình cục bộ, MCP và các dịch vụ LAN</string>
   <string name="permission_local_network_denied">Quyền truy cập mạng cục bộ chưa được cấp. Bạn có thể cho phép Thiết bị ở gần trong cài đặt quyền ứng dụng của hệ thống khi cần dịch vụ cục bộ. Quyền truy cập Internet vẫn khả dụng.</string>
-  <string name="permission_local_network_settings_unavailable">Không thể mở cài đặt. Hãy mở quyền ứng dụng của Javis III trong cài đặt hệ thống để cho phép Thiết bị ở gần.</string>
+  <string name="permission_local_network_settings_unavailable">Không thể mở cài đặt. Hãy mở quyền ứng dụng của javis III trong cài đặt hệ thống để cho phép Thiết bị ở gần.</string>
   <string name="settings_language">Ngôn ngữ</string>
   <string name="settings_language_system">Theo hệ thống</string>
   <string name="xposed_description">Tác nhân AI cấp hệ thống hỗ trợ Gemini và Khoanh tròn để tìm kiếm, tích hợp trình duyệt, terminal và các công cụ thiết bị.</string>
-  <string name="agent_accessibility_label">Tác nhân Javis III</string>
+  <string name="agent_accessibility_label">Tác nhân javis III</string>
   <string name="agent_accessibility_description">Đọc nội dung màn hình và thực hiện chạm, vuốt, nhập văn bản cùng các thao tác khác để giúp tác nhân hoàn thành nhiệm vụ.</string>
-  <string name="notification_history_service_label">Lịch sử thông báo Javis III</string>
-  <string name="voice_interaction_service_label">Javis III</string>
-  <string name="recognition_service_label">Nhận dạng giọng nói Javis III</string>
+  <string name="notification_history_service_label">Lịch sử thông báo javis III</string>
+  <string name="voice_interaction_service_label">javis III</string>
+  <string name="recognition_service_label">Nhận dạng giọng nói javis III</string>
   <string name="action_back">Quay lại</string>
   <string name="action_cancel">Hủy</string>
   <string name="action_confirm">Xác nhận</string>
@@ -263,9 +263,9 @@
   <string name="conversation_section_history">Lịch sử</string>
   <string name="conversation_section_today">Hôm nay</string>
   <string name="conversation_dock_models">Mô hình</string>
-  <string name="conversation_preview_reasoning">Javis III đang suy luận</string>
+  <string name="conversation_preview_reasoning">javis III đang suy luận</string>
   <string name="conversation_preview_tool_call">Gọi công cụ: %1$s</string>
-  <string name="conversation_preview_empty">Hỏi bất cứ điều gì. Javis III có thể điều khiển thiết bị khi cần</string>
+  <string name="conversation_preview_empty">Hỏi bất cứ điều gì. javis III có thể điều khiển thiết bị khi cần</string>
   <string name="overlay_reasoning">Đang suy luận</string>
   <string name="overlay_supplement_received">Đã nhận thêm chỉ dẫn. Đang tiếp tục</string>
   <string name="overlay_hosted_tool_running">Đang chạy %1$s</string>
@@ -275,7 +275,7 @@
   <string name="overlay_substatus_finished">Hoàn tất</string>
   <string name="overlay_substatus_failed">Thất bại</string>
   <string name="overlay_result_done">Xong</string>
-  <string name="overlay_result_open_eta">Mở Javis III</string>
+  <string name="overlay_result_open_eta">Mở javis III</string>
   <string name="overlay_pause">Tạm dừng</string>
   <string name="overlay_resume">Tiếp tục</string>
   <string name="overlay_supplement">Thêm chỉ dẫn</string>
@@ -283,7 +283,7 @@
   <string name="overlay_peek_restore">%1$s. Chạm để khôi phục cửa sổ nổi</string>
   <string name="overlay_tuck_edge">Gắn vào cạnh</string>
   <string name="overlay_restore_top_capsule">Khôi phục thanh viên nang trên cùng</string>
-  <string name="overlay_supplement_hint">Thêm chỉ dẫn; Javis III sẽ tiếp tục tác vụ hiện tại</string>
+  <string name="overlay_supplement_hint">Thêm chỉ dẫn; javis III sẽ tiếp tục tác vụ hiện tại</string>
   <string name="overlay_send">Gửi</string>
   <string name="overlay_stopping">Đang dừng</string>
   <string name="overlay_paused">Đã tạm dừng</string>
@@ -336,10 +336,10 @@
   <string name="tool_status_unknown">Kết quả không xác định</string>
   <string name="voice_listening">Đang nghe...</string>
   <string name="voice_tap_to_speak">Chạm để nói</string>
-  <string name="voice_input_hint">Nhắn cho Javis III…</string>
+  <string name="voice_input_hint">Nhắn cho javis III…</string>
   <string name="voice_send">Gửi</string>
-  <string name="voice_handoff_pull">Kéo lên để mở Javis III</string>
-  <string name="voice_handoff_release">Thả ra để mở Javis III</string>
+  <string name="voice_handoff_pull">Kéo lên để mở javis III</string>
+  <string name="voice_handoff_release">Thả ra để mở javis III</string>
   <string name="ui_core_memory_user_name_long_term_preferences_aa6ff9"># bộ nhớ cốt lõi
 - Tên người dùng:
 - Tùy chọn dài hạn:</string>
@@ -380,7 +380,7 @@
   <string name="ui_copy_4edd1d">sao chép</string>
   <string name="chat_select_text">Chọn văn bản</string>
   <string name="ui_install_087db6">Cài đặt</string>
-  <string name="ui_this_will_close_the_current_page_and_clear_eta_brows_1cd331">Thao tác này sẽ đóng trang hiện tại và xóa cookie cùng dữ liệu trang web của Trình duyệt Javis III. Các trình duyệt bên ngoài không bị ảnh hưởng.</string>
+  <string name="ui_this_will_close_the_current_page_and_clear_eta_brows_1cd331">Thao tác này sẽ đóng trang hiện tại và xóa cookie cùng dữ liệu trang web của Trình duyệt javis III. Các trình duyệt bên ngoài không bị ảnh hưởng.</string>
   <string name="ui_display_name_ed16be">Tên hiển thị</string>
   <string name="ui_tool_a72ef1">Công cụ</string>
   <string name="ui_tool_ability_9f0f80">Công cụ</string>
@@ -435,7 +435,7 @@
   <string name="ui_add_custom_model_a5ddc0">Thêm mô hình tùy chỉnh</string>
   <string name="ui_add_attachment_dba9e8">Thêm tệp đính kèm</string>
   <string name="ui_about_github_star_title">Mã nguồn</string>
-  <string name="ui_about_github_star_hint">Nếu Javis III giúp ích cho bạn, hãy tặng sao trên GitHub — điều đó rất có ý nghĩa với chúng tôi</string>
+  <string name="ui_about_github_star_hint">Nếu Eta giúp ích cho bạn, hãy tặng sao trên GitHub — điều đó rất có ý nghĩa với chúng tôi</string>
   <string name="ui_about_version_title">Phiên bản</string>
   <string name="ui_about_update_title">Kiểm tra cập nhật</string>
   <string name="ui_about_update_checking">Đang kiểm tra…</string>
@@ -570,7 +570,7 @@
   <string name="state_location_permissions_b53f9c">Vị trí</string>
   <string name="state_usage_access_20f1f8">Quyền truy cập mức sử dụng</string>
   <string name="state_the_built_in_skills_have_not_changed_please_try_agai_34e5e3">Các kỹ năng tích hợp chưa thay đổi, vui lòng thử lại sau.</string>
-  <string name="state_deletion_is_not_complete_eta_will_try_to_recover_whe_c4297e">Quá trình xóa chưa hoàn tất. Javis III sẽ thử khôi phục khi làm mới danh sách kỹ năng, vui lòng kiểm tra trạng thái và thử lại.</string>
+  <string name="state_deletion_is_not_complete_eta_will_try_to_recover_whe_c4297e">Quá trình xóa chưa hoàn tất. javis III sẽ thử khôi phục khi làm mới danh sách kỹ năng, vui lòng kiểm tra trạng thái và thử lại.</string>
   <string name="state_background_running_permission_dde21b">Chạy nền</string>
   <string name="state_follow_up_ability_589688">khả năng tiếp nối</string>
   <string name="state_screens_and_controls_3f095b">Màn hình và điều khiển</string>
@@ -666,7 +666,7 @@
   <string name="page_unsaved_changes_376474">Thay đổi chưa lưu</string>
   <string name="page_not_enabled_8bb38e">Chưa bật</string>
   <string name="page_no_matching_model_found_ae7e96">Không tìm thấy mô hình phù hợp</string>
-  <string name="page_root_permission_is_not_obtained_please_authorize_eta_fdb6ab">Chưa có quyền Root, vui lòng cấp quyền cho Javis III trong trình quản lý Root</string>
+  <string name="page_root_permission_is_not_obtained_please_authorize_eta_fdb6ab">Chưa có quyền Root, vui lòng cấp quyền cho javis III trong trình quản lý Root</string>
   <string name="page_examine_40ffb3">kiểm tra</string>
   <string name="page_under_inspection_9908c9">Đang kiểm tra</string>
   <string name="page_check_core_commands_workspace_mounts_shared_storage__a8ce44">Kiểm tra lệnh cốt lõi, gắn kết không gian làm việc, bộ nhớ dùng chung và dung lượng trống</string>
@@ -706,7 +706,7 @@
   <string name="page_didn_t_get_root_permissions_23efb3">Chưa nhận được quyền Root</string>
   <string name="page_document_49deaf">tài liệu</string>
   <string name="page_enter_path_ec5f01">Nhập đường dẫn</string>
-  <string name="page_eta_is_executing_032532">Javis III đang thực thi…</string>
+  <string name="page_eta_is_executing_032532">javis III đang thực thi…</string>
   <string name="page_folder_46ecac">thư mục</string>
   <string name="page_google_app_is_already_a_system_priv_app_4f33b0">Ứng dụng Google đã là ứng dụng đặc quyền hệ thống</string>
   <string name="page_google_app_not_installed_2e3e55">Chưa cài đặt ứng dụng Google</string>
@@ -722,8 +722,8 @@
   <string name="page_not_configured_63595e">Chưa cấu hình</string>
   <string name="page_open_agent_browser_to_search_and_summarize_today_s_t_bbf6ba">Mở Trình duyệt tác nhân để tìm kiếm và tóm tắt tin tức công nghệ nổi bật hôm nay</string>
   <string name="page_picture_be8da6">hình ảnh</string>
-  <string name="page_please_grant_eta_root_permissions_in_kernelsu_7b1bc8">Vui lòng cấp quyền root cho Javis III trong KernelSU</string>
-  <string name="page_please_grant_eta_root_permissions_in_magisk_298c7d">Vui lòng cấp quyền root cho Javis III trong Magisk</string>
+  <string name="page_please_grant_eta_root_permissions_in_kernelsu_7b1bc8">Vui lòng cấp quyền root cho javis III trong KernelSU</string>
+  <string name="page_please_grant_eta_root_permissions_in_magisk_298c7d">Vui lòng cấp quyền root cho javis III trong Magisk</string>
   <string name="page_processing_dde1db">Đang xử lý...</string>
   <string name="page_read_proc_meminfo_and_proc_pressure_focus_on_analyzi_43156d">Đọc /proc/meminfo và /proc/pressure/, tập trung phân tích các chỉ số PSI (Pressure Stall Information) và tóm tắt áp lực bộ nhớ cũng như trạng thái hệ thống hiện tại</string>
   <string name="page_remove_provider_9f848f">Gỡ nhà cung cấp</string>
@@ -899,7 +899,7 @@
   <string name="state_ui_go_to_settings_1f2998">Đi tới cài đặt</string>
   <string name="state_ui_built_in_skills_with_the_same_name_are_protected_446ad3">Kỹ năng tích hợp trùng tên được bảo vệ và không thể thay thế bằng ZIP.</string>
   <string name="state_ui_the_target_with_the_same_name_is_not_a_user_skil_00474b">Mục trùng tên không phải là kỹ năng người dùng có thể thay thế an toàn và các tệp hiện có không bị ghi đè.</string>
-  <string name="state_ui_the_installation_failed_and_automatic_recovery_d_0d9e01">Cài đặt thất bại và khôi phục tự động chưa hoàn tất. Javis III đã giữ lại bản sao lưu khôi phục trong thư mục riêng của ứng dụng. Vui lòng kiểm tra danh sách kỹ năng trước và dừng cài đặt.</string>
+  <string name="state_ui_the_installation_failed_and_automatic_recovery_d_0d9e01">Cài đặt thất bại và khôi phục tự động chưa hoàn tất. javis III đã giữ lại bản sao lưu khôi phục trong thư mục riêng của ứng dụng. Vui lòng kiểm tra danh sách kỹ năng trước và dừng cài đặt.</string>
   <string name="state_ui_conversation_switched_selected_path_not_added_5bf91e">Đã chuyển cuộc trò chuyện, đường dẫn đã chọn chưa được thêm</string>
   <string name="state_ui_the_selected_file_is_not_a_valid_zip_package_bff052">Tệp đã chọn không phải là gói ZIP hợp lệ.</string>
   <string name="state_ui_the_selected_path_has_been_added_42b432">Đã thêm đường dẫn đã chọn</string>
@@ -931,7 +931,7 @@
     <item quantity="one">Đã thêm %1$d mục; %2$d mục không thể tham chiếu</item>
     <item quantity="other">Đã thêm %1$d mục; %2$d mục không thể tham chiếu</item>
   </plurals>
-  <string name="skill_deleted_message">“%1$s” đã được gỡ khỏi Javis III.</string>
+  <string name="skill_deleted_message">“%1$s” đã được gỡ khỏi javis III.</string>
   <string name="skill_enabled_message">“%1$s” đã được bật và sẽ khả dụng từ lượt trò chuyện tiếp theo.</string>
   <string name="settings_open_assistant_failed">Không thể mở cài đặt trợ lý mặc định</string>
   <string name="settings_model_not_selected">Chưa chọn mô hình</string>
@@ -1075,7 +1075,7 @@
   <string name="linux_debian_base_install_complete">Đã cài đặt bản cơ bản Debian %1$s</string>
   <string name="linux_debian_install_complete">Đã cài đặt Debian %1$s và các công cụ thông dụng</string>
   <string name="linux_unsupported_abi">Kiến trúc thiết bị không được hỗ trợ: %1$s</string>
-  <string name="linux_root_unavailable">Chưa được cấp quyền Root. Hãy cấp quyền cho Javis III trong trình quản lý Root</string>
+  <string name="linux_root_unavailable">Chưa được cấp quyền Root. Hãy cấp quyền cho javis III trong trình quản lý Root</string>
   <string name="linux_busybox_unavailable">Không tìm thấy BusyBox khả dụng hoặc các applet bắt buộc trong môi trường Root</string>
   <string name="linux_environment_unavailable">Môi trường Root hiện tại không thể tạo mount namespace cô lập hoặc chroot</string>
   <string name="linux_stage_failed">%1$s thất bại. Kiểm tra mạng hoặc thử lại sau</string>
@@ -1158,9 +1158,9 @@
   <string name="permission_status_disabled">Chưa bật</string>
   <string name="chat_edit_replace_later">Gửi sẽ thay thế tin nhắn này và tất cả nội dung sau đó</string>
   <string name="chat_edit_replace_message">Gửi sẽ thay thế tin nhắn này</string>
-  <string name="chat_eta_working">Javis III đang xử lý…</string>
-  <string name="chat_input_hint">Trò chuyện với Javis III</string>
-  <string name="chat_input_reply_hint">Trả lời Javis III</string>
+  <string name="chat_eta_working">javis III đang xử lý…</string>
+  <string name="chat_input_hint">Trò chuyện với javis III</string>
+  <string name="chat_input_reply_hint">Trả lời javis III</string>
   <string name="chat_stop">Dừng</string>
   <string name="chat_send">Gửi</string>
   <string name="chat_reasoning_effort">Mức độ suy luận: %1$s</string>
@@ -1201,7 +1201,7 @@
   <string name="mcp_oauth_add_hint">Tự động phát hiện điểm cuối OAuth 2.1 và hoàn tất đăng nhập trình duyệt với đăng ký khách hàng động và PKCE.</string>
   <string name="mcp_oauth_authorize_and_add">Ủy quyền &amp; Thêm</string>
   <string name="mcp_oauth_detected_hint">Máy chủ này yêu cầu OAuth. Đã chuyển sang OAuth 2.1; chạm bên dưới để ủy quyền trong trình duyệt.</string>
-  <string name="mcp_oauth_waiting_browser">Đang chờ ủy quyền trên trình duyệt. Quay lại Javis III sau khi chấp thuận.</string>
+  <string name="mcp_oauth_waiting_browser">Đang chờ ủy quyền trên trình duyệt. Quay lại javis III sau khi chấp thuận.</string>
   <string name="mcp_oauth_discovering">Đang tìm cấu hình OAuth…</string>
   <string name="mcp_oauth_open_browser">Mở trình duyệt</string>
   <string name="mcp_oauth_advanced_options">Tùy chọn nâng cao (không bắt buộc)</string>
@@ -1249,7 +1249,7 @@
   <string name="data_backup_export_summary">Lưu cuộc trò chuyện, nhà cung cấp và MEMORY.md thành tệp JSON</string>
   <string name="data_backup_import">Nhập dữ liệu</string>
   <string name="data_backup_import_summary">Thay thế cuộc trò chuyện, nhà cung cấp và MEMORY.md từ tệp sao lưu</string>
-  <string name="data_backup_import_confirm_title">Nhập dữ liệu Javis III?</string>
+  <string name="data_backup_import_confirm_title">Nhập dữ liệu javis III?</string>
   <string name="data_backup_import_confirm_summary">Thay thế các cuộc trò chuyện, nhà cung cấp và bộ nhớ hiện tại. Không thể hoàn tác.</string>
   <string name="data_backup_working">Đang xử lý…</string>
   <string name="data_backup_exported">Đã xuất %1$d cuộc trò chuyện và %2$d nhà cung cấp</string>
@@ -1259,7 +1259,7 @@
   <string name="context_compaction">Nén ngữ cảnh</string>
   <string name="context_compact_action">Nén ngữ cảnh</string>
   <string name="settings_auto_compaction">Tự động nén ngữ cảnh</string>
-  <string name="voice_audio_permission">Vui lòng cấp quyền Micrô trong cài đặt ứng dụng Javis III rồi gọi lại; chạm micrô để mở cài đặt</string>
+  <string name="voice_audio_permission">Vui lòng cấp quyền Micrô trong cài đặt ứng dụng javis III rồi gọi lại; chạm micrô để mở cài đặt</string>
   <string name="voice_use_keyboard">Chuyển sang bàn phím</string>
   <string name="voice_finish_speech">Dừng ghi âm và gửi</string>
   <string name="voice_recognizing">Đang nhận dạng...</string>
@@ -1378,8 +1378,8 @@
   <string name="speech_disable_auto_read">Tắt tự động đọc to</string>
   <string name="speech_enable_auto_read">Bật tự động đọc to</string>
   <string name="read_aloud_channel">Đọc to</string>
-  <string name="read_aloud_notification_title">Javis III đang đọc to</string>
-  <string name="speech_mic_permission">Cho phép Javis III sử dụng micrô</string>
+  <string name="read_aloud_notification_title">javis III đang đọc to</string>
+  <string name="speech_mic_permission">Cho phép javis III sử dụng micrô</string>
   <string name="speech_open_settings">Cài đặt giọng nói</string>
   <string name="speech_test_result">Kết quả nhận dạng: %1$s</string>
   <string name="speech_credentials_lost">Không thể giải mã thông tin xác thực giọng nói; vui lòng nhập lại và lưu</string>
@@ -1464,7 +1464,7 @@
   <string name="speech_gemini_voice_note">Giọng đọc dùng được cho tiếng Trung và các ngôn ngữ hỗ trợ khác. Phong cách đọc có thể nhập “tự nhiên, nhẹ nhàng, tốc độ hơi chậm”; để trống dùng mặc định. Cũng có thể nhập ID giọng có sẵn của tài khoản.</string>
   <string name="speech_minimax_voice_note">Cài sẵn là giọng tiếng Trung phổ thông, cũng có thể nhập ID giọng hệ thống hoặc tùy chỉnh của tài khoản.</string>
   <string name="speech_preview_text">Văn bản nghe thử (tối đa 500 ký tự)</string>
-  <string name="speech_preview_default_text">Xin chào, tôi là Javis III. Hôm nay lúc 3 giờ 30 chiều có một cuộc họp, dự kiến kéo dài 45 phút. Chúng ta cũng có thể trò chuyện về Android và AI bằng tiếng Việt.</string>
+  <string name="speech_preview_default_text">Xin chào, tôi là javis III. Hôm nay lúc 3 giờ 30 chiều có một cuộc họp, dự kiến kéo dài 45 phút. Chúng ta cũng có thể trò chuyện về Android và AI bằng tiếng Việt.</string>
   <string name="speech_voice_gemini_kore">Kore</string>
   <string name="speech_voice_gemini_puck">Puck</string>
   <string name="speech_voice_gemini_charon">Charon</string>
@@ -1612,7 +1612,7 @@
   <string name="route_scheduled_task_new">Tác vụ theo lịch mới</string>
   <string name="route_scheduled_task_edit">Sửa tác vụ theo lịch</string>
   <string name="scheduled_notification_channel_results">Kết quả tác vụ theo lịch</string>
-  <string name="scheduled_notification_channel_results_desc">Tóm tắt và cập nhật từ các tác vụ theo lịch của Javis III</string>
+  <string name="scheduled_notification_channel_results_desc">Tóm tắt và cập nhật từ các tác vụ theo lịch của javis III</string>
   <string name="scheduled_notification_channel_alerts">Cảnh báo tác vụ theo lịch</string>
   <string name="scheduled_notification_channel_alerts_desc">Thông báo lỗi, tự động tạm dừng và các thao tác đang chờ mở khóa</string>
   <string name="scheduled_notification_completed_fallback">Tác vụ theo lịch đã hoàn tất. Chạm để xem toàn bộ cuộc trò chuyện.</string>
@@ -1799,7 +1799,7 @@
   <string name="magpie_group_manage">Quản lý</string>
   <string name="magpie_open_web_title">Mở giao diện Web</string>
   <string name="magpie_open_web_summary">Cấu hình gói đăng ký, định tuyến và mức sử dụng trong trình duyệt</string>
-  <string name="magpie_provider_link_title">Nhà cung cấp mô hình Javis III</string>
+  <string name="magpie_provider_link_title">Nhà cung cấp mô hình javis III</string>
   <string name="magpie_provider_link_summary_unlinked">Kết nối Magpie cục bộ và đồng bộ mô hình</string>
   <string name="magpie_provider_link_summary_linked">Đã kết nối · %1$d mô hình</string>
   <string name="magpie_provider_link_summary_disabled">Đã tắt · %1$d mô hình</string>
@@ -1819,7 +1819,7 @@
   <string name="magpie_logs_empty">Chưa ghi nhận nhật ký nào.</string>
   <string name="magpie_rotate_key_title">Đặt lại khóa giao diện Web</string>
   <string name="magpie_rotate_key_confirm_title">Đặt lại khóa truy cập giao diện Web?</string>
-  <string name="magpie_rotate_key_confirm_message">Các phiên trình duyệt hiện tại sẽ cần mở lại giao diện Web từ Javis III. Nếu cổng đang chạy, nó sẽ tự động khởi động lại.</string>
+  <string name="magpie_rotate_key_confirm_message">Các phiên trình duyệt hiện tại sẽ cần mở lại giao diện Web từ javis III. Nếu cổng đang chạy, nó sẽ tự động khởi động lại.</string>
   <string name="magpie_rotate_key_action">Đặt lại</string>
   <string name="magpie_uninstall_title">Gỡ cài đặt Magpie</string>
   <string name="magpie_uninstall_confirm_title">Gỡ cài đặt Magpie?</string>
@@ -1849,7 +1849,7 @@
   <string name="magpie_msg_open_web_failed">Không thể mở giao diện Web Magpie</string>
   <string name="magpie_msg_install_failed">Cài đặt thất bại ở giai đoạn: %1$s</string>
   <string name="magpie_err_gateway_not_running">Cổng cục bộ Magpie chưa chạy. Hãy khởi động trong Môi trường Linux → Magpie.</string>
-  <string name="magpie_err_background_start_not_allowed">Không thể tự khởi động cổng cục bộ Magpie từ chế độ nền. Quay lại Javis III và thử lại.</string>
+  <string name="magpie_err_background_start_not_allowed">Không thể tự khởi động cổng cục bộ Magpie từ chế độ nền. Quay lại javis III và thử lại.</string>
   <string name="magpie_err_max_tasks_reached">Đã đạt giới hạn tác vụ nền. Dừng một tác vụ nền không dùng trước khi khởi động Magpie cục bộ.</string>
   <string name="magpie_err_auto_start_failed">Không thể tự khởi động cổng cục bộ Magpie. Kiểm tra trạng thái và nhật ký trong Môi trường Linux → Magpie.</string>
 </resources>
