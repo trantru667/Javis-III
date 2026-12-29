@@ -27,6 +27,10 @@ class LocaleResourcesTest {
 
     @Test
     fun supportedLocalesSelectExpectedResourcesAndOthersFallBackToEnglish() {
+        assertEquals("Cài đặt", localizedString("vi-VN", R.string.route_settings))
+        assertEquals("javis III", localizedString("vi-VN", R.string.app_name))
+        assertEquals("javis III đang chạy", localizedString("vi-VN", R.string.execution_title))
+        assertEquals("2 tác vụ đang chạy. Quay lại javis III để kiểm tra tiến độ.", localizedQuantity("vi-VN", R.plurals.execution_summary, 2))
         assertEquals("Settings", localizedString("en-US", R.string.route_settings))
         assertEquals("设置", localizedString("zh-CN", R.string.route_settings))
         assertEquals("设置", localizedString("zh-SG", R.string.route_settings))

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Assistant foreground service & overlay suggestions -->
-    <string name="voice_i18n_fg_listening">Javis III đang lắng nghe</string>
-    <string name="voice_i18n_fg_speaking">Javis III đang đọc thành tiếng</string>
+    <string name="voice_i18n_fg_listening">javis III đang lắng nghe</string>
+    <string name="voice_i18n_fg_speaking">javis III đang đọc thành tiếng</string>
     <string name="voice_i18n_fg_channel_name">Giọng nói trợ lý</string>
     <string name="voice_i18n_fg_content_text">Chỉ hoạt động khi lớp phủ trợ lý đang hiển thị</string>
     <string name="voice_i18n_fg_action_stop">Dừng</string>
@@ -28,7 +28,7 @@
 
     <!-- General speech errors, permissions, audio & network -->
     <string name="voice_i18n_credentials_decrypt_failed">Không thể giải mã thông tin xác thực giọng nói. Vui lòng nhập lại và lưu.</string>
-    <string name="voice_i18n_mic_permission_required">Vui lòng cho phép Javis III sử dụng micrô</string>
+    <string name="voice_i18n_mic_permission_required">Vui lòng cho phép javis III sử dụng micrô</string>
     <string name="voice_i18n_service_timeout">Dịch vụ giọng nói đã hết thời gian chờ. Vui lòng thử lại.</string>
     <string name="voice_i18n_network_unavailable">Không thể kết nối tới dịch vụ giọng nói. Hãy kiểm tra mạng của bạn.</string>
     <string name="voice_i18n_service_unreadable_data">Dịch vụ giọng nói trả về dữ liệu không thể đọc được</string>
@@ -67,7 +67,7 @@
     <string name="voice_i18n_config_oss_bucket_prefix_invalid">Kiểm tra tên bucket OSS và tiền tố thư mục của bạn</string>
     <string name="voice_i18n_config_base_url_invalid">Base URL phải là URL HTTPS không có thông tin đăng nhập hoặc tham số truy vấn</string>
     <string name="voice_i18n_oss_endpoint_invalid">Điểm cuối OSS phải là tên miền khu vực tiêu chuẩn không có đường dẫn hoặc cổng</string>
-    <string name="voice_i18n_oss_pending_cleanup_limit">Quá nhiều bản ghi đang chờ dọn dẹp. Kiểm tra quyền xóa OSS và khởi động lại Javis III.</string>
+    <string name="voice_i18n_oss_pending_cleanup_limit">Quá nhiều bản ghi đang chờ dọn dẹp. Kiểm tra quyền xóa OSS và khởi động lại javis III.</string>
     <string name="voice_i18n_oss_cleanup_record_failed">Không thể ghi lại thông tin dọn dẹp bản ghi</string>
 
     <!-- Configuration field labels -->
@@ -255,17 +255,6 @@
     <string name="speech_voice_doubao_v3_dacey">Dacey 3.0</string>
     <string name="speech_voice_doubao_v3_jamie">Jamie 3.0</string>
 
-    <string name="speech_voice_openai_alloy" translatable="false">Alloy</string>
-    <string name="speech_voice_openai_ash" translatable="false">Ash</string>
-    <string name="speech_voice_openai_ballad" translatable="false">Ballad</string>
-    <string name="speech_voice_openai_coral" translatable="false">Coral</string>
-    <string name="speech_voice_openai_echo" translatable="false">Echo</string>
-    <string name="speech_voice_openai_fable" translatable="false">Fable</string>
-    <string name="speech_voice_openai_nova" translatable="false">Nova</string>
-    <string name="speech_voice_openai_onyx" translatable="false">Onyx</string>
-    <string name="speech_voice_openai_sage" translatable="false">Sage</string>
-    <string name="speech_voice_openai_shimmer" translatable="false">Shimmer</string>
-    <string name="speech_voice_openai_verse" translatable="false">Verse</string>
 
     <string name="speech_account_voices_action">Lấy giọng đọc tài khoản</string>
     <string name="speech_account_voices_summary">Duyệt giọng đọc nhân bản, thiết kế và hệ thống trong khóa API của bạn</string>

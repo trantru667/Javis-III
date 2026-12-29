@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="execution_channel">Tác vụ đang chạy</string>
-    <string name="execution_title">Javis III đang chạy</string>
+    <string name="execution_title">javis III đang chạy</string>
     <plurals name="execution_summary">
-        <item quantity="one">%1$d tác vụ đang chạy. Quay lại Javis III để kiểm tra tiến độ.</item>
-        <item quantity="other">%1$d tác vụ đang chạy. Quay lại Javis III để kiểm tra tiến độ.</item>
+        <item quantity="one">%1$d tác vụ đang chạy. Quay lại javis III để kiểm tra tiến độ.</item>
+        <item quantity="other">%1$d tác vụ đang chạy. Quay lại javis III để kiểm tra tiến độ.</item>
     </plurals>
     <plurals name="execution_title_tasks">
         <item quantity="one">%1$d tác vụ đang thực hiện</item>
