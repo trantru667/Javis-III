@@ -1,0 +1,825 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AgentTraceFormatter: argument labels & actions -->
+    <string name="trace_arg_web_search">Tìm kiếm trên web</string>
+    <string name="trace_arg_run_command_android">Chạy lệnh · Android</string>
+    <string name="trace_arg_write_file">Ghi tệp</string>
+    <string name="trace_arg_read_file">Đọc tệp</string>
+    <string name="trace_arg_list_directory">Liệt kê thư mục</string>
+    <string name="trace_arg_edit_file">Chỉnh sửa tệp</string>
+    <string name="trace_arg_stat_file">Kiểm tra thông tin tệp</string>
+    <string name="trace_arg_glob_files">Tìm tệp theo đường dẫn</string>
+    <string name="trace_arg_grep_files">Tìm kiếm nội dung tệp</string>
+    <string name="trace_arg_inspect_app">Kiểm tra ứng dụng</string>
+    <string name="trace_arg_input_text">Nhập văn bản</string>
+    <string name="trace_arg_append_text">Nối thêm văn bản</string>
+    <string name="trace_arg_replace_text">Thay thế văn bản</string>
+    <string name="trace_arg_paste_text">Dán văn bản</string>
+    <string name="trace_arg_clear_text">Xóa văn bản</string>
+    <string name="trace_arg_submit">Gửi</string>
+    <string name="trace_arg_get_clipboard">Đọc bộ nhớ tạm</string>
+    <string name="trace_arg_search_apps">Tìm kiếm ứng dụng</string>
+    <string name="trace_arg_launch_app">Mở ứng dụng</string>
+    <string name="trace_arg_app_functions_list">Khám phá AppFunctions</string>
+    <string name="trace_arg_app_functions_execute">Gọi AppFunction</string>
+    <string name="trace_arg_present_to_user">Hiển thị lên màn hình chính</string>
+    <string name="trace_arg_get_current_context">Đọc thời gian &amp; vị trí</string>
+    <string name="trace_arg_observe_screen">Quan sát màn hình</string>
+    <string name="trace_arg_with_screenshot">Kèm ảnh chụp màn hình</string>
+    <string name="trace_arg_with_ui_tree">Kèm cây giao diện</string>
+    <string name="trace_arg_tap">Chạm màn hình</string>
+    <string name="trace_arg_long_press">Nhấn giữ màn hình</string>
+    <string name="trace_arg_tap_area">Chạm khu vực</string>
+    <string name="trace_arg_tap_element">Chạm phần tử</string>
+    <string name="trace_arg_long_press_element">Nhấn giữ phần tử</string>
+    <string name="trace_arg_swipe">Vuốt màn hình</string>
+    <string name="trace_arg_scroll">Cuộn màn hình</string>
+    <string name="trace_arg_scroll_element">Cuộn phần tử</string>
+    <string name="trace_arg_press_key">Nhấn phím</string>
+    <string name="trace_arg_wait">Chờ</string>
+    <string name="trace_arg_wait_for_text">Chờ văn bản</string>
+    <string name="trace_arg_wait_for_package">Chờ ứng dụng</string>
+    <string name="trace_arg_open_system_panel">Mở bảng hệ thống</string>
+    <string name="trace_arg_read_image">Xem hình ảnh</string>
+    <string name="trace_arg_edit_image">Chỉnh sửa hình ảnh</string>
+    <string name="trace_arg_generate_image">Tạo hình ảnh</string>
+    <string name="trace_arg_image_count">%1$s · %2$d ảnh</string>
+    <string name="trace_arg_open_uri">Mở trong ứng dụng ngoài</string>
+    <string name="trace_arg_browser_action">Thao tác trình duyệt</string>
+    <string name="trace_arg_fetch_url">Đọc trang web</string>
+    <string name="trace_arg_fetch_continue">Tiếp tục đọc trang web</string>
+    <string name="trace_arg_terminal_async">Nền</string>
+    <string name="trace_arg_read_history">Đọc lịch sử hội thoại</string>
+    <string name="trace_arg_memory_fallback">Bộ nhớ</string>
+    <string name="trace_arg_skills_list">Liệt kê kỹ năng</string>
+    <string name="trace_arg_skills_read">Đọc kỹ năng</string>
+    <string name="trace_arg_skills_read_resource">Đọc tài nguyên kỹ năng</string>
+    <string name="trace_arg_skills_list_curated">Duyệt kỹ năng chọn lọc</string>
+    <string name="trace_arg_skills_inspect_github">Xem chi tiết kỹ năng</string>
+    <string name="trace_arg_skills_install_from_github">Cài đặt kỹ năng</string>
+    <string name="trace_arg_mcp_search_tools">Tìm kiếm công cụ MCP</string>
+    <string name="trace_arg_mcp_call_tool">Gọi công cụ MCP</string>
+    <string name="trace_arg_search_notes">Tìm kiếm ghi chú</string>
+    <string name="trace_arg_search_system_memories">Tìm kiếm ký ức hệ thống</string>
+    <string name="trace_arg_read_personal_item">Đọc chi tiết mục</string>
+    <string name="trace_arg_summarize_bills">Tóm tắt hóa đơn</string>
+    <string name="trace_arg_preparing">Đang chuẩn bị</string>
+    <string name="trace_arg_subagent_save">Lưu subagent</string>
+    <string name="trace_arg_subagent_delete">Xóa subagent</string>
+    <string name="trace_arg_subagent_get">Đọc subagent</string>
+    <string name="trace_arg_subagent_list">Liệt kê subagent</string>
+    <string name="trace_arg_subagent_manage">Quản lý subagent</string>
+
+    <plurals name="trace_arg_char_count">
+        <item quantity="one">%1$d ký tự</item>
+        <item quantity="other">%1$d ký tự</item>
+    </plurals>
+    <string name="trace_unit_seconds_text">%1$s giây</string>
+    <string name="trace_unit_ms">%1$d ms</string>
+    <string name="trace_redacted">&lt;đã ẩn&gt;</string>
+
+    <!-- AgentTraceFormatter: device action labels -->
+    <string name="trace_act_set_alarm">Đặt báo thức</string>
+    <string name="trace_act_set_timer">Đặt hẹn giờ</string>
+    <string name="trace_act_device_status">Kiểm tra trạng thái thiết bị</string>
+    <string name="trace_act_network_info">Kiểm tra thông tin mạng</string>
+    <string name="trace_act_top_memory_apps">Kiểm tra ứng dụng dùng nhiều RAM nhất</string>
+    <string name="trace_act_top_storage_apps">Kiểm tra ứng dụng dùng nhiều dung lượng nhất</string>
+    <string name="trace_act_media_control">Điều khiển phát phương tiện</string>
+    <string name="trace_act_set_volume">Điều chỉnh âm lượng</string>
+    <string name="trace_act_get_setting">Đọc cài đặt hệ thống</string>
+    <string name="trace_act_wifi_credentials">Đọc mật khẩu Wi-Fi</string>
+    <string name="trace_act_recent_notifications">Đọc thông báo gần đây</string>
+    <string name="trace_act_search_notification_history">Tìm kiếm lịch sử thông báo</string>
+    <string name="trace_act_recent_app_activity">Kiểm tra hoạt động ứng dụng gần đây</string>
+    <string name="trace_act_app_usage_summary">Kiểm tra tóm tắt sử dụng ứng dụng</string>
+    <string name="trace_act_get_current_location">Lấy vị trí hiện tại</string>
+    <string name="trace_act_get_device_environment">Kiểm tra môi trường thiết bị</string>
+    <string name="trace_act_list_alarms">Liệt kê báo thức</string>
+    <string name="trace_act_list_active_timers">Kiểm tra hẹn giờ đang chạy</string>
+    <string name="trace_act_search_clipboard_history">Tìm kiếm lịch sử bộ nhớ tạm</string>
+    <string name="trace_act_get_health_summary">Kiểm tra tóm tắt sức khỏe</string>
+    <string name="trace_act_read_sms_code">Đọc mã xác minh SMS</string>
+    <string name="trace_act_get_logcat">Đọc nhật ký hệ thống</string>
+    <string name="trace_act_search_media">Tìm kiếm tệp phương tiện</string>
+    <string name="trace_act_search_audio">Tìm kiếm âm thanh</string>
+    <string name="trace_act_search_recordings">Tìm kiếm bản ghi âm</string>
+    <string name="trace_act_search_files">Tìm kiếm tệp</string>
+    <string name="trace_act_search_calendar_events">Tìm kiếm sự kiện lịch</string>
+    <string name="trace_act_search_contacts">Tìm kiếm danh bạ</string>
+    <string name="trace_act_search_call_history">Tìm kiếm lịch sử cuộc gọi</string>
+    <string name="trace_act_search_messages">Tìm kiếm tin nhắn</string>
+    <string name="trace_act_search_downloads">Tìm kiếm mục tải xuống</string>
+    <string name="trace_act_search_coloros_notes">Tìm kiếm ghi chú</string>
+    <string name="trace_act_search_coloros_recordings">Tìm kiếm trình ghi âm</string>
+    <string name="trace_act_search_recording_summaries">Tìm kiếm tóm tắt ghi âm</string>
+    <string name="trace_act_search_coloros_memories">Tìm kiếm ký ức Breeno</string>
+    <string name="trace_act_search_saved_places">Tìm kiếm địa điểm đã lưu</string>
+    <string name="trace_act_search_personal_orders">Tìm kiếm đơn hàng cá nhân</string>
+    <string name="trace_act_search_qq_chat_images">Tìm kiếm ảnh trò chuyện QQ</string>
+    <string name="trace_act_search_wechat_chat_images">Tìm kiếm ảnh trò chuyện WeChat</string>
+    <string name="trace_act_set_setting">Thay đổi cài đặt hệ thống</string>
+    <string name="trace_act_set_device_state">Thay đổi trạng thái thiết bị</string>
+    <string name="trace_act_app_state_control">Quản lý trạng thái ứng dụng</string>
+
+    <!-- AgentTraceFormatter: browser, directions, keys, terminal -->
+    <string name="trace_browser_act_navigate">Mở trang web</string>
+    <string name="trace_browser_act_snapshot">Quét phần tử trang</string>
+    <string name="trace_browser_act_get_readable">Trích xuất bài viết</string>
+    <string name="trace_browser_act_get_text">Đọc văn bản</string>
+    <string name="trace_browser_act_find_elements">Tìm phần tử</string>
+    <string name="trace_browser_act_click">Nhấp trang web</string>
+    <string name="trace_browser_act_fill">Điền biểu mẫu</string>
+    <string name="trace_browser_act_type">Nhập nội dung</string>
+    <string name="trace_browser_act_select_option">Chọn tùy chọn</string>
+    <string name="trace_browser_act_set_checked">Bật/tắt hộp kiểm</string>
+    <string name="trace_browser_act_press_key">Nhấn phím</string>
+    <string name="trace_browser_act_scroll">Cuộn trang web</string>
+    <string name="trace_browser_act_swipe">Vuốt trang web</string>
+    <string name="trace_browser_act_screenshot">Chụp ảnh màn hình trang web</string>
+    <string name="trace_browser_act_get_page_info">Kiểm tra thông tin trang web</string>
+    <string name="trace_browser_act_go_back">Quay lại</string>
+    <string name="trace_browser_act_go_forward">Đi tới</string>
+    <string name="trace_browser_act_reload">Tải lại trang web</string>
+    <string name="trace_browser_act_wait_for">Chờ trạng thái trang</string>
+    <string name="trace_browser_act_wait_for_selector">Chờ phần tử trang web</string>
+    <string name="trace_browser_act_handle_dialog">Xử lý hộp thoại trang web</string>
+    <string name="trace_browser_act_set_viewport_mode">Chuyển chế độ khung nhìn</string>
+
+    <string name="trace_browser_res_navigate">Đã mở</string>
+    <string name="trace_browser_res_snapshot">Đã quét trang</string>
+    <string name="trace_browser_res_get_readable">Đã trích xuất bài viết</string>
+    <string name="trace_browser_res_get_text">Đã đọc văn bản</string>
+    <string name="trace_browser_res_find_elements">Đã tìm thấy phần tử</string>
+    <string name="trace_browser_res_click">Đã nhấp trang web</string>
+    <string name="trace_browser_res_fill">Đã điền biểu mẫu</string>
+    <string name="trace_browser_res_type">Đã nhập nội dung</string>
+    <string name="trace_browser_res_select_option">Đã chọn tùy chọn</string>
+    <string name="trace_browser_res_set_checked">Đã cập nhật hộp kiểm</string>
+    <string name="trace_browser_res_press_key">Đã nhấn phím</string>
+    <string name="trace_browser_res_scroll">Đã cuộn trang web</string>
+    <string name="trace_browser_res_swipe">Đã vuốt trang web</string>
+    <string name="trace_browser_res_screenshot">Đã chụp ảnh màn hình</string>
+    <string name="trace_browser_res_get_page_info">Đã đọc thông tin trang</string>
+    <string name="trace_browser_res_go_back">Đã quay lại</string>
+    <string name="trace_browser_res_go_forward">Đã đi tới</string>
+    <string name="trace_browser_res_reload">Đã tải lại</string>
+    <string name="trace_browser_res_wait_for">Đã đạt điều kiện</string>
+    <string name="trace_browser_res_wait_for_selector">Phần tử mục tiêu đã xuất hiện</string>
+    <string name="trace_browser_res_handle_dialog">Đã xử lý hộp thoại</string>
+    <string name="trace_browser_res_set_viewport_mode">Đã chuyển khung nhìn</string>
+
+    <string name="trace_browser_title">\"%1$s\"</string>
+    <string name="trace_browser_approx_chars">~%1$s</string>
+    <plurals name="trace_browser_elements">
+        <item quantity="one">%1$d phần tử</item>
+        <item quantity="other">%1$d phần tử</item>
+    </plurals>
+
+    <string name="trace_dir_up">Lên</string>
+    <string name="trace_dir_down">Xuống</string>
+    <string name="trace_dir_left">Trái</string>
+    <string name="trace_dir_right">Phải</string>
+
+    <string name="trace_key_back">Quay lại</string>
+    <string name="trace_key_home">Trang chủ</string>
+    <string name="trace_key_recents">Gần đây</string>
+    <string name="trace_key_notifications">Thông báo</string>
+    <string name="trace_key_quick_settings">Cài đặt nhanh</string>
+    <string name="trace_key_power">Nguồn</string>
+    <string name="trace_key_volume_up">Tăng âm lượng</string>
+    <string name="trace_key_volume_down">Giảm âm lượng</string>
+    <string name="trace_key_mute">Tắt tiếng</string>
+
+    <string name="trace_terminal_default">Terminal</string>
+    <string name="trace_terminal_job">Lệnh bất đồng bộ</string>
+    <string name="trace_terminal_daemon">Dịch vụ nền</string>
+    <string name="trace_terminal_job_start">Bắt đầu lệnh</string>
+    <string name="trace_terminal_job_list">Danh sách tác vụ</string>
+    <string name="trace_terminal_job_read">Đọc kết quả</string>
+    <string name="trace_terminal_job_wait">Chờ hoàn tất</string>
+    <string name="trace_terminal_job_stop">Dừng lệnh</string>
+    <string name="trace_terminal_job_other">Thao tác tác vụ</string>
+    <string name="trace_terminal_daemon_start">Khởi động dịch vụ</string>
+    <string name="trace_terminal_daemon_list">Danh sách dịch vụ</string>
+    <string name="trace_terminal_daemon_logs">Xem nhật ký</string>
+    <string name="trace_terminal_daemon_stop">Dừng dịch vụ</string>
+    <string name="trace_terminal_daemon_other">Thao tác dịch vụ</string>
+    <string name="trace_terminal_act_check_root">Kiểm tra quyền root</string>
+    <string name="trace_terminal_act_open">Tạo phiên</string>
+    <string name="trace_terminal_act_exec">Chạy lệnh</string>
+    <string name="trace_terminal_act_open_and_exec">Chạy một lần</string>
+    <string name="trace_terminal_act_read_async">Đọc đầu ra nền</string>
+    <string name="trace_terminal_act_close">Đóng terminal</string>
+    <string name="trace_terminal_act_daemon_start">Khởi động daemon</string>
+    <string name="trace_terminal_act_daemon_list">Danh sách daemon</string>
+    <string name="trace_terminal_act_daemon_logs">Xem nhật ký daemon</string>
+    <string name="trace_terminal_act_daemon_stop">Dừng daemon</string>
+    <string name="trace_terminal_act_other">Thao tác terminal</string>
+
+    <!-- AgentTraceFormatter: result summaries -->
+    <string name="trace_res_unconfirmed">Đã gửi thao tác; chưa xác nhận kết quả</string>
+    <string name="trace_res_browser_done">Đã hoàn tất thao tác trình duyệt</string>
+    <plurals name="trace_res_images_generated">
+        <item quantity="one">Đã tạo %1$d hình ảnh</item>
+        <item quantity="other">Đã tạo %1$d hình ảnh</item>
+    </plurals>
+    <string name="trace_res_image_gen_done">Đã hoàn tất tạo hình ảnh</string>
+    <string name="trace_res_done">Hoàn tất</string>
+    <string name="trace_res_failed">Thất bại</string>
+    <string name="trace_res_saved">Đã lưu</string>
+    <string name="trace_res_deleted">Đã xóa</string>
+    <string name="trace_res_opened">Đã mở</string>
+    <string name="trace_res_presented">Đã hiển thị lên màn hình chính</string>
+    <string name="trace_res_history_read">Đã đọc trang lịch sử</string>
+    <string name="trace_res_screen_captured">Đã chụp màn hình</string>
+    <string name="trace_res_ui_captured">Đã kiểm tra màn hình hiện tại</string>
+    <string name="trace_res_tapped">Đã chạm</string>
+    <string name="trace_res_long_pressed">Đã nhấn giữ</string>
+    <string name="trace_res_swiped">Đã vuốt</string>
+    <string name="trace_res_scrolled">Đã cuộn</string>
+    <string name="trace_res_text_entered">Đã nhập văn bản</string>
+    <string name="trace_res_text_cleared">Đã xóa văn bản</string>
+    <string name="trace_res_key_pressed">Đã nhấn phím</string>
+    <string name="trace_res_wait_done">Đã chờ xong</string>
+    <string name="trace_res_text_appeared">Văn bản mục tiêu đã xuất hiện</string>
+    <string name="trace_res_app_ready">Ứng dụng đã sẵn sàng</string>
+    <string name="trace_res_app_inspected">Đã lấy thông tin ứng dụng</string>
+    <string name="trace_res_clipboard_read">Đã đọc bộ nhớ tạm</string>
+    <string name="trace_res_clipboard_copied">Đã sao chép vào bộ nhớ tạm</string>
+    <string name="trace_res_web_search_failed">Tìm kiếm web thất bại</string>
+    <string name="trace_res_web_fetch_failed">Tải trang web thất bại</string>
+    <string name="trace_res_no_results">Không tìm thấy kết quả liên quan</string>
+    <plurals name="trace_res_web_search_found">
+        <item quantity="one">Tìm thấy %1$d kết quả tìm kiếm</item>
+        <item quantity="other">Tìm thấy %1$d kết quả tìm kiếm</item>
+    </plurals>
+    <string name="trace_res_read_prefix">Đã đọc %1$s đầu</string>
+    <string name="trace_res_read_amount">Đã đọc %1$s</string>
+    <plurals name="trace_res_subagent_tool_calls">
+        <item quantity="one">Hoàn tất · %1$d lần gọi công cụ</item>
+        <item quantity="other">Hoàn tất · %1$d lần gọi công cụ</item>
+    </plurals>
+    <plurals name="trace_res_subagent_count">
+        <item quantity="one">%1$d subagent</item>
+        <item quantity="other">%1$d subagent</item>
+    </plurals>
+    <plurals name="trace_res_skills_installed">
+        <item quantity="one">Đã cài đặt %1$d kỹ năng</item>
+        <item quantity="other">Đã cài đặt %1$d kỹ năng</item>
+    </plurals>
+    <string name="trace_res_available_next_turn">Khả dụng ở lượt tiếp theo</string>
+    <plurals name="trace_res_skills_found">
+        <item quantity="one">Tìm thấy %1$d kỹ năng</item>
+        <item quantity="other">Tìm thấy %1$d kỹ năng</item>
+    </plurals>
+    <plurals name="trace_res_skills_already_installed">
+        <item quantity="one">Đã cài đặt %1$d</item>
+        <item quantity="other">Đã cài đặt %1$d</item>
+    </plurals>
+    <string name="trace_res_executed_unconfirmed">Đã thực thi; chưa xác nhận kết quả</string>
+    <plurals name="trace_res_found_results">
+        <item quantity="one">Tìm thấy %1$d kết quả</item>
+        <item quantity="other">Tìm thấy %1$d kết quả</item>
+    </plurals>
+    <string name="trace_res_no_matches">Không tìm thấy kết quả khớp</string>
+    <plurals name="trace_res_found_matches">
+        <item quantity="one">Tìm thấy %1$d kết quả khớp</item>
+        <item quantity="other">Tìm thấy %1$d kết quả khớp</item>
+    </plurals>
+    <string name="trace_res_no_entries">Không có mục nào</string>
+    <plurals name="trace_res_fetched_entries">
+        <item quantity="one">Đã lấy %1$d mục</item>
+        <item quantity="other">Đã lấy %1$d mục</item>
+    </plurals>
+    <string name="trace_res_no_matching_apps">Không tìm thấy ứng dụng phù hợp</string>
+    <plurals name="trace_res_found_apps">
+        <item quantity="one">Tìm thấy %1$d ứng dụng</item>
+        <item quantity="other">Tìm thấy %1$d ứng dụng</item>
+    </plurals>
+    <plurals name="trace_res_search_apps_found">
+        <item quantity="one">Tìm thấy %1$d ứng dụng</item>
+        <item quantity="other">Tìm thấy %1$d ứng dụng</item>
+    </plurals>
+    <plurals name="trace_res_app_functions_found">
+        <item quantity="one">Tìm thấy %1$d AppFunction</item>
+        <item quantity="other">Tìm thấy %1$d AppFunction</item>
+    </plurals>
+    <plurals name="trace_res_candidates">
+        <item quantity="one">%1$d ứng viên</item>
+        <item quantity="other">%1$d ứng viên</item>
+    </plurals>
+    <plurals name="trace_res_bytes_read">
+        <item quantity="one">Đã đọc %1$d byte</item>
+        <item quantity="other">Đã đọc %1$d byte</item>
+    </plurals>
+    <plurals name="trace_res_replacements">
+        <item quantity="one">Đã thay thế %1$d vị trí</item>
+        <item quantity="other">Đã thay thế %1$d vị trí</item>
+    </plurals>
+    <plurals name="trace_res_image_count">
+        <item quantity="one">%1$d hình ảnh</item>
+        <item quantity="other">%1$d hình ảnh</item>
+    </plurals>
+    <string name="trace_res_partial_scope">Phạm vi giới hạn</string>
+    <string name="trace_res_truncated">Đã cắt bớt</string>
+    <string name="trace_res_launch_unconfirmed">Đã yêu cầu khởi chạy; chưa xác nhận</string>
+    <string name="trace_res_virtual_display">Màn hình ảo</string>
+    <string name="trace_res_terminal_timeout">Thất bại · Hết thời gian chờ</string>
+    <string name="trace_res_terminal_done">Đã hoàn thành</string>
+    <string name="trace_res_terminal_exit_code">Thất bại · Mã thoát %1$d</string>
+    <string name="trace_list_separator">, </string>
+    <string name="trace_list_with_more">%1$s, v.v.</string>
+    <string name="trace_char_count_large_unit">k</string>
+    <string name="trace_char_count_thousands">%1$sk ký tự</string>
+    <string name="trace_char_count_ten_thousands">%1$s0k ký tự</string>
+    <plurals name="trace_char_count">
+        <item quantity="one">%1$d ký tự</item>
+        <item quantity="other">%1$d ký tự</item>
+    </plurals>
+
+    <!-- AgentDeviceResultFormatter -->
+    <string name="trace_dev_env_read">Đã đọc môi trường thiết bị</string>
+    <string name="trace_dev_usage_read">Đã đọc tóm tắt sử dụng ứng dụng</string>
+    <string name="trace_dev_activity_read">Đã đọc hoạt động ứng dụng gần đây</string>
+    <string name="trace_dev_flashlight">Đèn pin</string>
+    <string name="trace_dev_hotspot">Điểm phát sóng cá nhân</string>
+    <string name="trace_dev_sound_mode">Chế độ âm thanh</string>
+    <string name="trace_dev_dnd">Không làm phiền</string>
+    <string name="trace_dev_brightness">Độ sáng</string>
+    <string name="trace_dev_screen_timeout">Thời gian chờ màn hình</string>
+    <string name="trace_dev_kv">%1$s: %2$s</string>
+    <string name="trace_dev_loc_perm">Cần cấp quyền vị trí</string>
+    <string name="trace_dev_loc_bg_perm">Cần cấp quyền vị trí chạy nền</string>
+    <string name="trace_dev_loc_disabled">Vị trí hệ thống đang tắt</string>
+    <string name="trace_dev_loc_none">Không có vị trí gần đây</string>
+    <string name="trace_dev_loc_unavailable">Không có sẵn vị trí</string>
+    <plurals name="trace_dev_age_seconds">
+        <item quantity="one">%1$d giây trước</item>
+        <item quantity="other">%1$d giây trước</item>
+    </plurals>
+    <plurals name="trace_dev_age_minutes">
+        <item quantity="one">%1$d phút trước</item>
+        <item quantity="other">%1$d phút trước</item>
+    </plurals>
+    <plurals name="trace_dev_age_hours">
+        <item quantity="one">%1$d giờ trước</item>
+        <item quantity="other">%1$d giờ trước</item>
+    </plurals>
+    <plurals name="trace_dev_age_days">
+        <item quantity="one">%1$d ngày trước</item>
+        <item quantity="other">%1$d ngày trước</item>
+    </plurals>
+    <string name="trace_dev_recent_location">Vị trí gần đây: %1$s, %2$s</string>
+    <string name="trace_dev_recent_location_age">Vị trí gần đây: %1$s, %2$s (%3$s)</string>
+    <string name="trace_dev_vol_media">Âm lượng phương tiện</string>
+    <string name="trace_dev_vol_alarm">Âm lượng báo thức</string>
+    <string name="trace_dev_vol_ring">Âm lượng chuông</string>
+    <string name="trace_dev_vol_notification">Âm lượng thông báo</string>
+    <string name="trace_dev_vol_call">Âm lượng cuộc gọi</string>
+    <string name="trace_dev_vol_system">Âm lượng hệ thống</string>
+    <string name="trace_dev_vol_level">Mức %1$d</string>
+    <string name="trace_dev_unit_min">%1$s phút</string>
+    <string name="trace_dev_unit_sec">%1$s giây</string>
+    <string name="trace_dev_app_kept_stopped">Ứng dụng: Đã dừng sẵn</string>
+    <string name="trace_dev_app_kept_stopped_pkg">Ứng dụng %1$s: Đã dừng sẵn</string>
+    <string name="trace_dev_app_stopped">Đã dừng ứng dụng</string>
+    <string name="trace_dev_app_stopped_pkg">Đã dừng ứng dụng %1$s</string>
+    <string name="trace_dev_app_not_stopped">Ứng dụng: Chưa dừng</string>
+    <string name="trace_dev_app_not_stopped_pkg">Ứng dụng %1$s: Chưa dừng</string>
+    <string name="trace_dev_app_kept_frozen">Ứng dụng: Đã đóng băng sẵn</string>
+    <string name="trace_dev_app_kept_frozen_pkg">Ứng dụng %1$s: Đã đóng băng sẵn</string>
+    <string name="trace_dev_app_frozen">Đã đóng băng ứng dụng</string>
+    <string name="trace_dev_app_frozen_pkg">Đã đóng băng ứng dụng %1$s</string>
+    <string name="trace_dev_app_kept_enabled">Ứng dụng: Vẫn đang bật</string>
+    <string name="trace_dev_app_kept_enabled_pkg">Ứng dụng %1$s: Vẫn đang bật</string>
+    <string name="trace_dev_app_unfrozen">Đã mở đóng băng ứng dụng</string>
+    <string name="trace_dev_app_unfrozen_pkg">Đã mở đóng băng ứng dụng %1$s</string>
+    <string name="trace_dev_setting_unchanged">Cài đặt hệ thống không thay đổi</string>
+    <string name="trace_dev_setting_changed">Đã cập nhật cài đặt hệ thống</string>
+    <string name="trace_dev_media_play">Đã gửi lệnh phát</string>
+    <string name="trace_dev_media_pause">Đã gửi lệnh tạm dừng</string>
+    <string name="trace_dev_media_play_pause">Đã gửi lệnh phát/tạm dừng</string>
+    <string name="trace_dev_media_next">Đã gửi lệnh bài tiếp theo</string>
+    <string name="trace_dev_media_previous">Đã gửi lệnh bài trước</string>
+    <string name="trace_dev_media_stop">Đã gửi lệnh dừng phát</string>
+    <string name="trace_dev_net_cellular">Dữ liệu di động</string>
+    <string name="trace_dev_net_ethernet">Ethernet</string>
+    <string name="trace_dev_net_generic">Mạng</string>
+    <string name="trace_dev_net_disconnected">Mạng: Đã ngắt kết nối</string>
+    <string name="trace_dev_net_connected">%1$s: Đã kết nối internet</string>
+    <string name="trace_dev_net_unvalidated">%1$s: Đã kết nối (chưa xác thực internet)</string>
+    <string name="trace_dev_battery_charging">Pin %1$d%% · Đang sạc</string>
+    <string name="trace_dev_battery_discharging">Pin %1$d%% · Không sạc</string>
+    <string name="trace_dev_change_arrow">%1$s: %2$s → %3$s</string>
+    <string name="trace_dev_change_kept">%1$s: Không thay đổi (%2$s)</string>
+    <string name="trace_dev_change_kept_num">%1$s: Không thay đổi (%2$s)</string>
+    <string name="trace_dev_change_bool_set">%1$s: %2$s</string>
+    <string name="trace_dev_change_set">%1$s: Đặt thành %2$s</string>
+    <string name="trace_dev_change_set_num">%1$s: Đặt thành %2$s</string>
+    <string name="trace_dev_state_on">Bật</string>
+    <string name="trace_dev_state_off">Tắt</string>
+    <string name="trace_dev_label_bluetooth">Bluetooth</string>
+    <string name="trace_dev_label_mobile_data">Dữ liệu di động</string>
+    <string name="trace_dev_label_airplane_mode">Chế độ máy bay</string>
+    <string name="trace_dev_label_location">Vị trí</string>
+    <string name="trace_dev_label_battery_saver">Tiết kiệm pin</string>
+    <string name="trace_dev_label_auto_rotate">Tự động xoay</string>
+    <string name="trace_dev_label_auto_brightness">Độ sáng tự động</string>
+    <string name="trace_dev_label_dark_mode">Chế độ tối</string>
+    <string name="trace_dev_label_night_light">Ánh sáng ban đêm</string>
+    <string name="trace_dev_sound_silent">Im lặng</string>
+    <string name="trace_dev_sound_vibrate">Rung</string>
+    <string name="trace_dev_sound_normal">Bình thường</string>
+    <string name="trace_dev_dnd_priority">Chỉ ưu tiên</string>
+    <string name="trace_dev_dnd_silent">Im lặng hoàn toàn</string>
+    <string name="trace_dev_dnd_alarms">Chỉ báo thức</string>
+
+    <!-- AgentFileResultFormatter -->
+    <string name="trace_file_dir_empty">Thư mục trống</string>
+    <plurals name="trace_file_dir_listed">
+        <item quantity="one">Đã liệt kê %1$d mục</item>
+        <item quantity="other">Đã liệt kê %1$d mục</item>
+    </plurals>
+    <string name="trace_file_no_files">Không tìm thấy tệp phù hợp</string>
+    <plurals name="trace_file_found_files">
+        <item quantity="one">Tìm thấy %1$d tệp</item>
+        <item quantity="other">Tìm thấy %1$d tệp</item>
+    </plurals>
+    <string name="trace_file_appended">Đã nối thêm %1$s</string>
+    <string name="trace_file_written">Đã ghi %1$s</string>
+    <string name="trace_file_line_not_reached_more">Chưa đến dòng mục tiêu · Có thể tiếp tục đọc</string>
+    <string name="trace_file_line_not_reached_eof">Chưa đến dòng mục tiêu · Cuối tệp</string>
+    <string name="trace_file_line_not_reached">Chưa đến dòng mục tiêu</string>
+    <string name="trace_file_read">Đã đọc %1$s</string>
+    <string name="trace_file_kind_file_size">Tệp · %1$s</string>
+    <string name="trace_file_kind_dir">Thư mục</string>
+    <string name="trace_file_kind_symlink">Liên kết tượng trưng</string>
+    <string name="trace_file_kind_other">Loại tệp khác</string>
+    <string name="trace_file_scan_limited">Phạm vi quét bị giới hạn</string>
+    <plurals name="trace_unit_bytes">
+        <item quantity="one">%1$d byte</item>
+        <item quantity="other">%1$d byte</item>
+    </plurals>
+
+    <!-- AgentPersonalResultFormatter -->
+    <string name="trace_personal_arg_search_memory">Tìm kiếm bộ nhớ</string>
+    <string name="trace_personal_arg_read_memory">Đọc bộ nhớ</string>
+    <string name="trace_personal_arg_append_memory">Nối thêm bộ nhớ</string>
+    <string name="trace_personal_arg_clear_memory">Xóa bộ nhớ</string>
+    <string name="trace_personal_arg_update_memory">Cập nhật bộ nhớ</string>
+    <string name="trace_personal_arg_search_story_memory">Tìm kiếm bộ nhớ câu chuyện</string>
+    <string name="trace_personal_arg_read_story_memory">Đọc bộ nhớ câu chuyện</string>
+    <string name="trace_personal_arg_append_story_memory">Nối thêm bộ nhớ câu chuyện</string>
+    <string name="trace_personal_arg_clear_story_memory">Xóa bộ nhớ câu chuyện</string>
+    <string name="trace_personal_arg_update_story_memory">Cập nhật bộ nhớ câu chuyện</string>
+    <string name="trace_personal_sms_code_read">Đã đọc mã xác minh</string>
+    <string name="trace_personal_sms_code_empty">Không tìm thấy mã xác minh gần đây</string>
+    <string name="trace_personal_item_read">Đã đọc chi tiết</string>
+    <string name="trace_personal_bills_summarized">Đã tóm tắt hóa đơn</string>
+    <plurals name="trace_personal_memory_found">
+        <item quantity="one">Tìm thấy %1$d ký ức liên quan</item>
+        <item quantity="other">Tìm thấy %1$d ký ức liên quan</item>
+    </plurals>
+    <string name="trace_personal_memory_empty">Không tìm thấy ký ức liên quan</string>
+    <string name="trace_personal_memory_read_prefix">Đã đọc phần đầu của bộ nhớ</string>
+    <string name="trace_personal_memory_read">Đã đọc bộ nhớ</string>
+    <plurals name="trace_personal_story_found">
+        <item quantity="one">Tìm thấy %1$d mục câu chuyện liên quan</item>
+        <item quantity="other">Tìm thấy %1$d mục câu chuyện liên quan</item>
+    </plurals>
+    <string name="trace_personal_story_empty">Không tìm thấy ký ức câu chuyện liên quan</string>
+    <string name="trace_personal_story_read_prefix">Đã đọc phần đầu của bộ nhớ câu chuyện</string>
+    <string name="trace_personal_story_read">Đã đọc bộ nhớ câu chuyện</string>
+    <string name="trace_personal_memory_cleared">Đã xóa bộ nhớ</string>
+    <string name="trace_personal_memory_saved">Đã lưu bộ nhớ</string>
+    <string name="trace_personal_memory_updated">Đã cập nhật bộ nhớ</string>
+    <string name="trace_personal_story_cleared">Đã xóa bộ nhớ câu chuyện</string>
+    <string name="trace_personal_story_saved">Đã lưu bộ nhớ câu chuyện</string>
+    <string name="trace_personal_story_updated">Đã cập nhật bộ nhớ câu chuyện</string>
+    <plurals name="trace_personal_found_system_memories">
+        <item quantity="one">Tìm thấy %1$d ký ức hệ thống</item>
+        <item quantity="other">Tìm thấy %1$d ký ức hệ thống</item>
+    </plurals>
+    <string name="trace_personal_empty_system_memories">Không tìm thấy ký ức hệ thống liên quan</string>
+    <plurals name="trace_personal_found_notes">
+        <item quantity="one">Tìm thấy %1$d ghi chú</item>
+        <item quantity="other">Tìm thấy %1$d ghi chú</item>
+    </plurals>
+    <string name="trace_personal_empty_notes">Không tìm thấy ghi chú liên quan</string>
+    <plurals name="trace_personal_found_calendar_events">
+        <item quantity="one">Tìm thấy %1$d sự kiện lịch</item>
+        <item quantity="other">Tìm thấy %1$d sự kiện lịch</item>
+    </plurals>
+    <string name="trace_personal_empty_calendar_events">Không tìm thấy sự kiện lịch liên quan</string>
+    <plurals name="trace_personal_found_contacts">
+        <item quantity="one">Tìm thấy %1$d liên hệ</item>
+        <item quantity="other">Tìm thấy %1$d liên hệ</item>
+    </plurals>
+    <string name="trace_personal_empty_contacts">Không tìm thấy liên hệ phù hợp</string>
+    <plurals name="trace_personal_found_messages">
+        <item quantity="one">Tìm thấy %1$d tin nhắn</item>
+        <item quantity="other">Tìm thấy %1$d tin nhắn</item>
+    </plurals>
+    <string name="trace_personal_empty_messages">Không tìm thấy tin nhắn liên quan</string>
+    <plurals name="trace_personal_found_call_history">
+        <item quantity="one">Tìm thấy %1$d bản ghi cuộc gọi</item>
+        <item quantity="other">Tìm thấy %1$d bản ghi cuộc gọi</item>
+    </plurals>
+    <string name="trace_personal_empty_call_history">Không tìm thấy bản ghi cuộc gọi</string>
+    <plurals name="trace_personal_found_saved_places">
+        <item quantity="one">Tìm thấy %1$d địa điểm</item>
+        <item quantity="other">Tìm thấy %1$d địa điểm</item>
+    </plurals>
+    <string name="trace_personal_empty_saved_places">Không tìm thấy địa điểm liên quan</string>
+    <plurals name="trace_personal_found_personal_orders">
+        <item quantity="one">Tìm thấy %1$d đơn hàng</item>
+        <item quantity="other">Tìm thấy %1$d đơn hàng</item>
+    </plurals>
+    <string name="trace_personal_empty_personal_orders">Không tìm thấy đơn hàng liên quan</string>
+    <plurals name="trace_personal_found_bills">
+        <item quantity="one">Tìm thấy %1$d hóa đơn</item>
+        <item quantity="other">Tìm thấy %1$d hóa đơn</item>
+    </plurals>
+    <string name="trace_personal_empty_bills">Không tìm thấy bản ghi hóa đơn</string>
+    <plurals name="trace_personal_found_todos">
+        <item quantity="one">Tìm thấy %1$d việc cần làm</item>
+        <item quantity="other">Tìm thấy %1$d việc cần làm</item>
+    </plurals>
+    <string name="trace_personal_empty_todos">Không tìm thấy việc cần làm</string>
+    <plurals name="trace_personal_found_flights">
+        <item quantity="one">Tìm thấy %1$d chuyến bay</item>
+        <item quantity="other">Tìm thấy %1$d chuyến bay</item>
+    </plurals>
+    <string name="trace_personal_empty_flights">Không tìm thấy hành trình chuyến bay</string>
+    <plurals name="trace_personal_found_hotels">
+        <item quantity="one">Tìm thấy %1$d đặt phòng khách sạn</item>
+        <item quantity="other">Tìm thấy %1$d đặt phòng khách sạn</item>
+    </plurals>
+    <string name="trace_personal_empty_hotels">Không tìm thấy bản ghi đặt phòng</string>
+    <plurals name="trace_personal_found_trains">
+        <item quantity="one">Tìm thấy %1$d chuyến tàu</item>
+        <item quantity="other">Tìm thấy %1$d chuyến tàu</item>
+    </plurals>
+    <string name="trace_personal_empty_trains">Không tìm thấy hành trình chuyến tàu</string>
+    <plurals name="trace_personal_found_daily_events">
+        <item quantity="one">Tìm thấy %1$d sự kiện đời sống</item>
+        <item quantity="other">Tìm thấy %1$d sự kiện đời sống</item>
+    </plurals>
+    <string name="trace_personal_empty_daily_events">Không tìm thấy sự kiện đời sống</string>
+    <plurals name="trace_personal_found_memory_collections">
+        <item quantity="one">Tìm thấy %1$d bộ sưu tập ký ức</item>
+        <item quantity="other">Tìm thấy %1$d bộ sưu tập ký ức</item>
+    </plurals>
+    <string name="trace_personal_empty_memory_collections">Không tìm thấy bộ sưu tập ký ức</string>
+    <plurals name="trace_personal_found_recordings">
+        <item quantity="one">Tìm thấy %1$d bản ghi âm</item>
+        <item quantity="other">Tìm thấy %1$d bản ghi âm</item>
+    </plurals>
+    <string name="trace_personal_empty_recordings">Không tìm thấy bản ghi âm</string>
+    <plurals name="trace_personal_found_recording_summaries">
+        <item quantity="one">Tìm thấy %1$d tóm tắt ghi âm</item>
+        <item quantity="other">Tìm thấy %1$d tóm tắt ghi âm</item>
+    </plurals>
+    <string name="trace_personal_empty_recording_summaries">Không tìm thấy tóm tắt ghi âm</string>
+    <plurals name="trace_personal_found_notifications">
+        <item quantity="one">Tìm thấy %1$d thông báo</item>
+        <item quantity="other">Tìm thấy %1$d thông báo</item>
+    </plurals>
+    <string name="trace_personal_empty_notifications">Không tìm thấy thông báo</string>
+    <plurals name="trace_personal_found_clipboard">
+        <item quantity="one">Tìm thấy %1$d mục bộ nhớ tạm</item>
+        <item quantity="other">Tìm thấy %1$d mục bộ nhớ tạm</item>
+    </plurals>
+    <string name="trace_personal_empty_clipboard">Không tìm thấy mục bộ nhớ tạm</string>
+    <plurals name="trace_personal_found_downloads">
+        <item quantity="one">Tìm thấy %1$d mục tải xuống</item>
+        <item quantity="other">Tìm thấy %1$d mục tải xuống</item>
+    </plurals>
+    <string name="trace_personal_empty_downloads">Không tìm thấy mục tải xuống</string>
+    <plurals name="trace_personal_found_media">
+        <item quantity="one">Tìm thấy %1$d tệp phương tiện</item>
+        <item quantity="other">Tìm thấy %1$d tệp phương tiện</item>
+    </plurals>
+    <string name="trace_personal_empty_media">Không tìm thấy tệp phương tiện liên quan</string>
+    <plurals name="trace_personal_found_audio">
+        <item quantity="one">Tìm thấy %1$d tệp âm thanh</item>
+        <item quantity="other">Tìm thấy %1$d tệp âm thanh</item>
+    </plurals>
+    <string name="trace_personal_empty_audio">Không tìm thấy tệp âm thanh liên quan</string>
+    <plurals name="trace_personal_found_files">
+        <item quantity="one">Tìm thấy %1$d tệp</item>
+        <item quantity="other">Tìm thấy %1$d tệp</item>
+    </plurals>
+    <string name="trace_personal_empty_files">Không tìm thấy tệp liên quan</string>
+    <plurals name="trace_personal_found_chat_images">
+        <item quantity="one">Tìm thấy %1$d ảnh trò chuyện</item>
+        <item quantity="other">Tìm thấy %1$d ảnh trò chuyện</item>
+    </plurals>
+    <string name="trace_personal_empty_chat_images">Không tìm thấy ảnh trò chuyện</string>
+
+    <!-- AgentPhoneResultFormatter -->
+    <string name="trace_phone_note_read">Đã đọc ghi chú</string>
+    <string name="trace_phone_event_read">Đã đọc sự kiện lịch</string>
+    <string name="trace_phone_alarm_submitted">Đã gửi yêu cầu báo thức</string>
+    <string name="trace_phone_timer_submitted">Đã gửi yêu cầu hẹn giờ</string>
+    <string name="trace_phone_alarm_created">Đã tạo báo thức</string>
+    <string name="trace_phone_timer_set">Đã đặt hẹn giờ</string>
+    <string name="trace_phone_alarm_deleted">Đã xóa báo thức</string>
+    <plurals name="trace_phone_events_created">
+        <item quantity="one">Đã tạo %1$d sự kiện lịch</item>
+        <item quantity="other">Đã tạo %1$d sự kiện lịch</item>
+    </plurals>
+    <string name="trace_phone_event_created">Đã tạo sự kiện lịch</string>
+    <string name="trace_phone_event_deleted">Đã xóa sự kiện lịch</string>
+    <string name="trace_phone_note_created">Đã tạo ghi chú</string>
+    <string name="trace_phone_note_recycled">Đã chuyển ghi chú vào thùng rác</string>
+    <string name="trace_phone_calendars_empty">Không tìm thấy lịch có thể ghi</string>
+    <plurals name="trace_phone_calendars_found">
+        <item quantity="one">Tìm thấy %1$d lịch có thể ghi</item>
+        <item quantity="other">Tìm thấy %1$d lịch có thể ghi</item>
+    </plurals>
+    <string name="trace_phone_alarms_empty">Không có báo thức</string>
+    <plurals name="trace_phone_alarms_found">
+        <item quantity="one">Tìm thấy %1$d báo thức</item>
+        <item quantity="other">Tìm thấy %1$d báo thức</item>
+    </plurals>
+    <string name="trace_phone_timers_empty">Không có hẹn giờ đang chạy</string>
+    <plurals name="trace_phone_timers_found">
+        <item quantity="one">Tìm thấy %1$d hẹn giờ</item>
+        <item quantity="other">Tìm thấy %1$d hẹn giờ</item>
+    </plurals>
+    <plurals name="trace_phone_dur_hours">
+        <item quantity="one">%1$d giờ</item>
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <plurals name="trace_phone_dur_minutes">
+        <item quantity="one">%1$d phút</item>
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="trace_phone_dur_seconds">
+        <item quantity="one">%1$d giây</item>
+        <item quantity="other">%1$d giây</item>
+    </plurals>
+    <string name="trace_phone_alarm_unchanged">Giờ báo thức không thay đổi · %1$s</string>
+    <string name="trace_phone_alarm_changed">Giờ báo thức: %1$s → %2$s</string>
+    <string name="trace_phone_alarm_updated">Đã cập nhật giờ báo thức</string>
+    <string name="trace_phone_alarm_disabled_suffix">Đã tắt</string>
+    <string name="trace_phone_alarm_kept_on">Báo thức vẫn đang bật</string>
+    <string name="trace_phone_alarm_kept_off">Báo thức vẫn đang tắt</string>
+    <string name="trace_phone_alarm_turned_on">Đã bật báo thức</string>
+    <string name="trace_phone_alarm_turned_off">Đã tắt báo thức</string>
+    <string name="trace_phone_event_updated">Đã cập nhật sự kiện lịch</string>
+    <string name="trace_phone_event_unchanged">Sự kiện lịch không thay đổi</string>
+    <string name="trace_phone_field_title">Tiêu đề</string>
+    <string name="trace_phone_field_time">Thời gian</string>
+    <string name="trace_phone_field_location">Vị trí</string>
+    <string name="trace_phone_field_description">Mô tả</string>
+    <string name="trace_phone_field_reminders">Lời nhắc</string>
+
+    <!-- AgentPhoneToolCatalog & PersonalSearchTools -->
+    <string name="tool_cat_get_flashlight_title">Trạng thái đèn pin</string>
+    <string name="tool_cat_get_flashlight_desc">Kiểm tra trạng thái hiện tại của đèn pin và xem camera có đang sử dụng hay không.</string>
+    <string name="tool_cat_set_flashlight_title">Bật/tắt đèn pin</string>
+    <string name="tool_cat_set_flashlight_desc">Bật hoặc tắt đèn pin và xác minh qua phản hồi hệ thống; bỏ qua nếu đã ở trạng thái mục tiêu.</string>
+    <string name="tool_cat_get_device_state_title">Truy vấn nút bật/tắt hệ thống</string>
+    <string name="tool_cat_get_device_state_desc">Truy vấn một nút bật/tắt hệ thống được chỉ định mà không cần dùng giao diện.</string>
+    <string name="tool_cat_get_display_state_title">Trạng thái màn hình</string>
+    <string name="tool_cat_get_display_state_desc">Truy vấn độ sáng, độ sáng tự động, xoay màn hình và thời gian chờ màn hình.</string>
+    <string name="tool_cat_set_brightness_title">Đặt độ sáng</string>
+    <string name="tool_cat_set_brightness_desc">Đặt độ sáng theo phần trăm thanh trượt hệ thống và xác minh bằng cách đọc lại; báo lỗi rõ ràng nếu không có API phần trăm đáng tin cậy.</string>
+    <string name="tool_cat_set_screen_timeout_title">Đặt thời gian chờ màn hình</string>
+    <string name="tool_cat_set_screen_timeout_desc">Đặt thời gian tự động tắt màn hình theo giây và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_get_sound_state_title">Trạng thái âm thanh</string>
+    <string name="tool_cat_get_sound_state_desc">Đọc mức âm lượng, chế độ chuông và trạng thái Không làm phiền.</string>
+    <string name="tool_cat_set_sound_mode_title">Đặt chế độ âm thanh</string>
+    <string name="tool_cat_set_sound_mode_desc">Đặt chế độ bình thường, im lặng hoặc rung và xác minh; sử dụng không root có thể cần quyền Không làm phiền.</string>
+    <string name="tool_cat_set_do_not_disturb_title">Đặt Không làm phiền</string>
+    <string name="tool_cat_set_do_not_disturb_desc">Đặt trực tiếp chính sách Không làm phiền và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_get_hotspot_title">Trạng thái điểm phát sóng</string>
+    <string name="tool_cat_get_hotspot_desc">Kiểm tra xem điểm phát sóng cá nhân có đang bật không; yêu cầu API hệ thống tương thích.</string>
+    <string name="tool_cat_set_hotspot_title">Đặt điểm phát sóng cá nhân</string>
+    <string name="tool_cat_set_hotspot_desc">Bật hoặc tắt chia sẻ mạng bằng cấu hình điểm phát sóng hiện có mà không thay đổi tên hoặc mật khẩu.</string>
+    <string name="tool_cat_list_calendars_title">Lịch có thể ghi</string>
+    <string name="tool_cat_list_calendars_desc">Liệt kê ID và tên các lịch có thể ghi của người dùng hiện tại.</string>
+    <string name="tool_cat_read_calendar_event_title">Chi tiết sự kiện lịch</string>
+    <string name="tool_cat_read_calendar_event_desc">Đọc chi tiết sự kiện lịch trực tiếp và lời nhắc theo event_id gốc.</string>
+    <string name="tool_cat_create_calendar_event_title">Tạo sự kiện lịch</string>
+    <string name="tool_cat_create_calendar_event_desc">Tạo trực tiếp sự kiện lịch kèm lời nhắc và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_create_calendar_events_title">Tạo sự kiện hàng loạt</string>
+    <string name="tool_cat_create_calendar_events_desc">Tạo tối đa 30 sự kiện lịch và lời nhắc trong cùng một lịch trong một giao dịch và xác minh từng mục.</string>
+    <string name="tool_cat_update_calendar_event_title">Cập nhật sự kiện lịch</string>
+    <string name="tool_cat_update_calendar_event_desc">Chỉnh sửa các trường sự kiện lịch và lời nhắc theo event_id gốc và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_delete_calendar_event_title">Xóa sự kiện lịch</string>
+    <string name="tool_cat_delete_calendar_event_desc">Xóa sự kiện theo đúng event_id gốc.</string>
+    <string name="tool_cat_update_alarm_time_title">Cập nhật giờ báo thức</string>
+    <string name="tool_cat_update_alarm_time_desc">Cập nhật giờ và phút của báo thức theo alarm_id nhưng vẫn giữ nguyên trạng thái bật/tắt, sau đó xác minh.</string>
+    <string name="tool_cat_set_alarm_enabled_title">Bật/tắt báo thức</string>
+    <string name="tool_cat_set_alarm_enabled_desc">Bật hoặc tắt đúng alarm_id và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_delete_alarm_title">Xóa báo thức</string>
+    <string name="tool_cat_delete_alarm_desc">Xóa đúng alarm_id và xác minh.</string>
+    <string name="tool_cat_create_note_title">Tạo ghi chú</string>
+    <string name="tool_cat_create_note_desc">Tạo trực tiếp ghi chú hệ thống, phân giải UUID của nó và xác minh bằng cách đọc lại.</string>
+    <string name="tool_cat_read_note_title">Chi tiết ghi chú</string>
+    <string name="tool_cat_read_note_desc">Đọc nội dung ghi chú theo UUID note_id gốc.</string>
+    <string name="tool_cat_delete_note_title">Chuyển ghi chú vào thùng rác</string>
+    <string name="tool_cat_delete_note_desc">Chuyển ghi chú vào thùng rác theo UUID note_id gốc và xác minh, không xóa vĩnh viễn.</string>
+
+    <string name="tool_cat_search_bills_title">Tìm kiếm hóa đơn</string>
+    <string name="tool_cat_search_bills_desc">Tìm bản ghi hóa đơn theo đơn vị bán hàng, nội dung và thời gian.</string>
+    <string name="tool_cat_search_todos_title">Tìm kiếm gợi ý việc cần làm</string>
+    <string name="tool_cat_search_todos_desc">Tìm kiếm gợi ý việc cần làm do hệ thống trích xuất từ dữ liệu cá nhân; các mục không có ngày không thể khớp bộ lọc thời gian.</string>
+    <string name="tool_cat_search_calendar_todos_title">Tìm kiếm việc cần làm trên lịch</string>
+    <string name="tool_cat_search_calendar_todos_desc">Tìm kiếm việc cần làm trên lịch và thời gian đã lên lịch của chúng.</string>
+    <string name="tool_cat_search_memory_collections_title">Tìm kiếm bộ sưu tập ký ức</string>
+    <string name="tool_cat_search_memory_collections_desc">Tìm các bộ sưu tập ký ức đã lưu (không hỗ trợ lọc theo thời gian).</string>
+    <string name="tool_cat_search_daily_events_title">Tìm kiếm sự kiện đời sống</string>
+    <string name="tool_cat_search_daily_events_desc">Tìm các sự kiện đời sống do hệ thống ghi nhận hoặc suy luận mà không coi suy luận là sự thật đã xác nhận.</string>
+    <string name="tool_cat_search_flights_title">Tìm kiếm chuyến bay</string>
+    <string name="tool_cat_search_flights_desc">Tìm hành trình chuyến bay theo số hiệu chuyến bay, sân bay và giờ khởi hành dự kiến.</string>
+    <string name="tool_cat_search_hotels_title">Tìm kiếm đặt phòng khách sạn</string>
+    <string name="tool_cat_search_hotels_desc">Tìm đặt phòng theo khách sạn, địa chỉ, đơn hàng và thời gian nhận phòng.</string>
+    <string name="tool_cat_search_trains_title">Tìm kiếm chuyến tàu</string>
+    <string name="tool_cat_search_trains_desc">Tìm hành trình chuyến tàu theo số hiệu tàu, nhà ga và giờ khởi hành.</string>
+
+    <!-- AgentLoop errors -->
+    <string name="loop_err_reply_rewrite_tool_call">Mô hình đã yêu cầu gọi công cụ khi viết lại câu trả lời. Đã dừng; câu trả lời gốc không thay đổi.</string>
+    <string name="loop_err_reply_rewrite_incomplete">Mô hình không trả về câu trả lời viết lại hoàn chỉnh; câu trả lời gốc không thay đổi.</string>
+    <string name="loop_err_empty_response">API mô hình trả về phản hồi trống ở vòng %1$d</string>
+    <string name="loop_err_empty_response_reason">API mô hình trả về phản hồi trống ở vòng %1$d: %2$s</string>
+    <string name="loop_err_content_filter">Nhà cung cấp mô hình đã chặn câu trả lời này và loại bỏ đầu ra chưa hoàn chỉnh. Hãy chỉnh sửa hoặc xóa yêu cầu gây lỗi và thử lại, hoặc chuyển sang mô hình khác.</string>
+    <string name="loop_err_content_filter_detail">Nhà cung cấp mô hình đã chặn câu trả lời này và loại bỏ đầu ra chưa hoàn chỉnh. Ghi chú từ nhà cung cấp: %1$s Hãy chỉnh sửa hoặc xóa yêu cầu gây lỗi và thử lại, hoặc chuyển sang mô hình khác.</string>
+    <string name="loop_err_output_limit">Đã vượt quá giới hạn đầu ra của mô hình mà không tạo được văn bản. Hãy kiểm tra giới hạn đầu ra hoặc giảm mức độ suy luận.</string>
+    <string name="loop_err_empty_model_response">Mô hình không trả về văn bản lẫn lệnh gọi công cụ. Hãy kiểm tra trạng thái nhà cung cấp.</string>
+
+    <!-- AgentModelClient & AgentModelFailure errors -->
+    <string name="model_err_base_url_required">Vui lòng định cấu hình URL API trước</string>
+    <string name="model_err_api_key_required">Vui lòng định cấu hình khóa API trước</string>
+    <string name="model_err_oauth_provider_required">Đăng nhập tài khoản thiếu ID nhà cung cấp; vui lòng chọn lại nhà cung cấp</string>
+    <string name="model_err_oauth_api_key_forbidden">Cấu hình đăng nhập tài khoản không thể bao gồm khóa API</string>
+    <string name="model_err_auth_mode_unsupported">Chế độ xác thực nhà cung cấp không được hỗ trợ</string>
+    <string name="model_err_model_required">Vui lòng định cấu hình tên mô hình trước</string>
+    <string name="model_err_mandatory_thinking">Mô hình này yêu cầu suy luận; không được phép tắt hoặc vô hiệu hóa suy luận</string>
+    <string name="model_err_extra_body_invalid">JSON nội dung yêu cầu bổ sung không hợp lệ: %1$s</string>
+
+    <string name="model_err_context_overflow">Ngữ cảnh mô hình đã vượt quá giới hạn dung lượng.</string>
+    <string name="model_err_http_400_details">Tham số yêu cầu mô hình không hợp lệ (HTTP 400; %1$s). Hãy kiểm tra cấu hình mô hình.</string>
+    <string name="model_err_http_quota">Đã đạt hạn mức API mô hình hoặc giới hạn thanh toán (HTTP %1$d). Hãy kiểm tra tài khoản nhà cung cấp của bạn.</string>
+    <string name="model_err_http_400">Tham số yêu cầu mô hình không hợp lệ (HTTP 400). Hãy kiểm tra cấu hình mô hình.</string>
+    <string name="model_err_http_401">Xác thực API mô hình thất bại (HTTP 401). Hãy kiểm tra khóa API của bạn.</string>
+    <string name="model_err_http_403">Truy cập API mô hình bị từ chối (HTTP 403). Hãy kiểm tra quyền tài khoản và mô hình của bạn.</string>
+    <string name="model_err_http_404">Không tìm thấy điểm cuối API mô hình hoặc mô hình (HTTP 404). Hãy kiểm tra URL API và tên mô hình.</string>
+    <string name="model_err_http_429">API mô hình tạm thời bị giới hạn tốc độ (HTTP 429).</string>
+    <string name="model_err_http_other">API mô hình trả về HTTP %1$d</string>
+    <string name="model_err_timeout">Yêu cầu mô hình đã hết thời gian chờ (hết thời gian kết nối/ghi, hoặc chờ phản hồi vượt quá %1$d phút).</string>
+    <string name="model_err_connection_failed">Kết nối mô hình bị gián đoạn hoặc không thể thiết lập. Hãy kiểm tra mạng và trạng thái nhà cung cấp.</string>
+    <string name="model_err_auth_failed">Xác thực API mô hình thất bại. Hãy kiểm tra khóa API của bạn.</string>
+
+    <!-- AgentContextCompactor & AgentContextSummarizer errors -->
+    <string name="compactor_err_no_complete_batch">Không có lô lịch sử hoàn chỉnh nào để nén an toàn.</string>
+    <string name="compactor_err_no_history">Không có nội dung lịch sử nào để nén.</string>
+    <string name="compactor_err_no_reduction">Bản tóm tắt không làm giảm kích thước ngữ cảnh; ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_invalid_summary">Mô hình không trả về bản tóm tắt hoàn chỉnh và có giới hạn; ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_truncated">Đầu ra tóm tắt bị cắt bớt trước khi hoàn tất; ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_content_filter">Việc tạo bản tóm tắt bị chặn bởi bộ lọc nội dung; ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_empty">Mô hình trả về bản tóm tắt trống; ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_too_long">Bản tóm tắt đã tạo vượt quá giới hạn độ dài (%1$d/%2$d ký tự); ngữ cảnh gốc đã được giữ lại.</string>
+    <string name="summarizer_err_tool_call">Mô hình đã cố gọi công cụ khi tóm tắt; ngữ cảnh gốc đã được giữ lại.</string>
+
+    <!-- AgentRuntime errors & details -->
+    <string name="runtime_err_stopped">Đã dừng</string>
+    <string name="runtime_err_service_stopped">Dịch vụ Agent Runtime đã dừng</string>
+    <string name="runtime_err_missing_body">Yêu cầu Agent Runtime thiếu dữ liệu nội dung</string>
+    <string name="runtime_err_invalid_format">Định dạng yêu cầu Agent Runtime không hợp lệ</string>
+    <string name="runtime_err_missing_input">Yêu cầu Agent Runtime thiếu runId hoặc đầu vào người dùng</string>
+    <string name="runtime_err_full_result_unavailable">Kết quả chạy đầy đủ không khả dụng</string>
+    <string name="runtime_err_read_image_failed">Agent Runtime không thể đọc hình ảnh</string>
+    <string name="runtime_err_no_model_configured">Vui lòng định cấu hình một mô hình khả dụng trong Javis III trước</string>
+    <string name="runtime_err_prepare_failed">Agent Runtime không thể chuẩn bị yêu cầu</string>
+    <string name="runtime_err_finished_recover">Tác vụ đã hoàn tất; vui lòng khôi phục kết quả đầy đủ</string>
+    <string name="runtime_err_fgs_start_failed">Không thể khởi động dịch vụ thực thi nền; quay lại Javis III và thử lại</string>
+    <string name="runtime_err_result_transfer_failed">Không thể truyền kết quả đầy đủ. Lịch sử đã lưu không bị xóa; hãy mở lại cuộc trò chuyện để khôi phục.</string>
+    <string name="runtime_detail_gui_paused">Đã tạm dừng điều khiển thiết bị</string>
+    <string name="runtime_err_rewrite_roleplay_only">Chỉ cuộc trò chuyện nhân vật mới có thể viết lại câu trả lời của nhân vật</string>
+    <string name="runtime_err_rewrite_target_missing">Thiếu câu trả lời mục tiêu hợp lệ để viết lại</string>
+    <string name="runtime_err_rewrite_target_not_found">Câu trả lời mục tiêu không tồn tại hoặc không thuộc cuộc trò chuyện hiện tại</string>
+    <string name="runtime_err_bind_failed">Không thể liên kết với dịch vụ Agent Runtime</string>
+    <string name="runtime_err_disconnected">Mất kết nối với dịch vụ Agent Runtime</string>
+    <string name="runtime_err_no_result">Agent Runtime không trả về kết quả</string>
+    <string name="runtime_err_wait_interrupted">Quá trình chờ Agent Runtime bị gián đoạn</string>
+    <string name="runtime_err_send_failed">Không thể gửi yêu cầu đến Agent Runtime (%1$s)</string>
+    <string name="runtime_err_image_max_count">Hỗ trợ tối đa %1$d hình ảnh cùng lúc</string>
+    <string name="runtime_err_image_cache_create">Không thể tạo bộ nhớ đệm truyền ảnh</string>
+    <string name="runtime_err_image_remote_url_long">URL ảnh từ xa quá dài</string>
+    <string name="runtime_err_image_single_too_large">Một hình ảnh đơn lẻ không thể vượt quá %1$d MiB</string>
+    <string name="runtime_err_image_empty">Nội dung hình ảnh trống</string>
+    <string name="runtime_err_image_total_too_large">Tổng kích thước ảnh không thể vượt quá %1$d MiB</string>
+    <string name="runtime_err_image_read_outgoing">Không thể đọc hình ảnh để gửi</string>
+    <string name="runtime_err_image_fd_invalid_size">Tệp ảnh mô tả không có kích thước hợp lệ</string>
+    <string name="runtime_err_image_incomplete">Quá trình truyền ảnh chưa hoàn tất</string>
+    <string name="runtime_err_image_inline_too_large">Dữ liệu ảnh nội tuyến quá lớn</string>
+    <string name="runtime_err_image_legacy_unreadable">Không thể đọc ảnh từ giao thức cũ</string>
+    <string name="runtime_err_image_open_local">Không thể mở ảnh cục bộ</string>
+    <string name="runtime_err_image_ref_unreadable">Tham chiếu ảnh không thể đọc được</string>
+    <string name="runtime_err_image_inline_unsupported">Định dạng ảnh nội tuyến không được hỗ trợ</string>
+</resources>

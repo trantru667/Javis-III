@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="linux_environment_configuration">Cấu hình môi trường</string>
+    <string name="linux_environment_files">Tệp và thư mục</string>
+    <string name="linux_environment_base_ready">Môi trường cơ bản đã sẵn sàng; hãy cài đặt các công cụ cơ bản tiếp theo</string>
+    <string name="linux_environment_tools_ready">Công cụ cơ bản đã sẵn sàng; cài đặt thêm công cụ mở rộng khi cần</string>
+    <string name="linux_environment_shared_folders_summary">Gắn kết các thư mục Android vào môi trường Linux</string>
+    <string name="linux_debian_repair_failed">Kiểm tra hoặc khôi phục gói Debian chưa hoàn tất. Hãy đảm bảo không có tác vụ quản lý gói nào khác đang chạy rồi thử lại. Nếu vẫn lỗi, hãy chạy dpkg --configure -a và apt-get --fix-broken install trong terminal Debian để kiểm tra lỗi.</string>
+    <string name="linux_debian_install_timeout">Quá thời gian cài đặt công cụ cơ bản Debian. Hãy thử lại để kiểm tra và khôi phục các thao tác gói chưa hoàn tất.</string>
+    <string name="linux_debian_install_failed">Cài đặt công cụ cơ bản Debian thất bại. Hãy kiểm tra kho lưu trữ, các tác vụ quản lý gói khác và dung lượng trống trong terminal Debian.</string>
+    <string name="linux_launch_mount_failed">Không thể khởi động môi trường Linux hoặc gắn kết các thư mục cần thiết trước khi cài đặt gói. Hãy kiểm tra quyền Root, BusyBox, dung lượng trống và quyền của /data/local/tmp rồi thử lại.</string>
+    <string name="linux_proot_workspace_failed">Không thể chuẩn bị không gian làm việc Linux không cần root trước khi cài đặt gói. Hãy kiểm tra dung lượng bộ nhớ trong còn trống và thử lại.</string>
+    <string name="linux_process_start_failed">Không thể khởi động tiến trình môi trường Linux trước khi cài đặt gói. Hãy kiểm tra quyền hiện tại và thiết lập runtime rồi thử lại.</string>
+</resources>

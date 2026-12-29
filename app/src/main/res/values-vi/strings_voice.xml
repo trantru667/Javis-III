@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Assistant foreground service & overlay suggestions -->
+    <string name="voice_i18n_fg_listening">Javis III đang lắng nghe</string>
+    <string name="voice_i18n_fg_speaking">Javis III đang đọc thành tiếng</string>
+    <string name="voice_i18n_fg_channel_name">Giọng nói trợ lý</string>
+    <string name="voice_i18n_fg_content_text">Chỉ hoạt động khi lớp phủ trợ lý đang hiển thị</string>
+    <string name="voice_i18n_fg_action_stop">Dừng</string>
+    <string name="voice_i18n_fg_permission_denied">Hệ thống không cho phép lớp phủ sử dụng âm thanh. Hãy kiểm tra quyền micrô và cài đặt trợ lý kỹ thuật số mặc định.</string>
+    <string name="voice_i18n_suggestion_summarize_screen">Tóm tắt màn hình</string>
+    <string name="voice_i18n_suggestion_explain_page">Giải thích trang này</string>
+    <string name="voice_i18n_suggestion_extract_key_info">Trích xuất thông tin chính</string>
+
+    <!-- Speech input & recognition progress -->
+    <string name="voice_i18n_progress_connecting">Đang kết nối</string>
+    <string name="voice_i18n_progress_hold_to_talk">Thả để gửi, trượt ra để hủy</string>
+    <string name="voice_i18n_progress_listening_tap_done">Đang nghe, nhấn Xong để kết thúc</string>
+    <string name="voice_i18n_progress_recognizing">Đang nhận dạng</string>
+    <string name="voice_i18n_progress_recognizing_and_sending">Đang nhận dạng và gửi</string>
+    <string name="voice_i18n_progress_refining">Đang hiệu đính</string>
+    <string name="voice_i18n_progress_uploading_audio">Đang tải lên bản ghi</string>
+    <string name="voice_i18n_progress_waiting_file_transcription">Đang chờ chép lời tệp, nhấn để hủy bất cứ lúc nào</string>
+
+    <!-- Speech text readable formatting -->
+    <string name="voice_i18n_speech_text_ordered_item">"Mục %1$d: "</string>
+    <string name="voice_i18n_speech_text_task_done">"Đã hoàn thành: "</string>
+    <string name="voice_i18n_speech_text_task_todo">"Chưa hoàn thành: "</string>
+
+    <!-- General speech errors, permissions, audio & network -->
+    <string name="voice_i18n_credentials_decrypt_failed">Không thể giải mã thông tin xác thực giọng nói. Vui lòng nhập lại và lưu.</string>
+    <string name="voice_i18n_mic_permission_required">Vui lòng cho phép Javis III sử dụng micrô</string>
+    <string name="voice_i18n_service_timeout">Dịch vụ giọng nói đã hết thời gian chờ. Vui lòng thử lại.</string>
+    <string name="voice_i18n_network_unavailable">Không thể kết nối tới dịch vụ giọng nói. Hãy kiểm tra mạng của bạn.</string>
+    <string name="voice_i18n_service_unreadable_data">Dịch vụ giọng nói trả về dữ liệu không thể đọc được</string>
+    <string name="voice_i18n_http_response_too_large">Phản hồi từ dịch vụ giọng nói quá lớn</string>
+    <string name="voice_i18n_http_auth_failed">Xác thực dịch vụ giọng nói thất bại. Kiểm tra thông tin xác thực và quyền hạn của bạn.</string>
+    <string name="voice_i18n_http_rate_limited">Quá nhiều yêu cầu tới dịch vụ giọng nói. Vui lòng thử lại sau.</string>
+    <string name="voice_i18n_http_request_failed">Yêu cầu dịch vụ giọng nói thất bại (HTTP %1$d)</string>
+    <string name="voice_i18n_audio_focus_unavailable">Hiện không thể lấy quyền ưu tiên âm thanh. Vui lòng thử lại sau.</string>
+    <string name="voice_i18n_audio_playback_failed">Phát âm thanh thất bại</string>
+    <string name="voice_i18n_audio_format_or_length_invalid">Định dạng hoặc độ dài âm thanh giọng nói không hợp lệ</string>
+    <string name="voice_i18n_audio_incomplete">Âm thanh giọng nói không đầy đủ. Vui lòng thử lại.</string>
+    <string name="voice_i18n_audio_chunk_too_large">Đoạn âm thanh giọng nói quá lớn</string>
+    <string name="voice_i18n_socket_receive_backpressure">Không thể xử lý dữ liệu giọng nói kịp thời. Vui lòng thử lại.</string>
+    <string name="voice_i18n_socket_send_backpressure">Tốc độ tải lên mạng không theo kịp. Kiểm tra mạng và thử lại.</string>
+    <string name="voice_i18n_upload_backpressure">Tốc độ tải lên mạng không theo kịp. Vui lòng thử lại.</string>
+
+    <!-- Recording & playback validation -->
+    <string name="voice_i18n_recorder_format_unsupported">Thiết bị này không hỗ trợ định dạng ghi âm cần thiết</string>
+    <string name="voice_i18n_recorder_init_failed">Không thể khởi tạo micrô</string>
+    <string name="voice_i18n_recorder_mic_busy">Micrô không khả dụng và có thể đang được ứng dụng khác sử dụng</string>
+    <string name="voice_i18n_recorder_read_failed">Không thể đọc dữ liệu từ micrô</string>
+    <string name="voice_i18n_recording_too_long">Bản ghi vượt quá độ dài tối đa</string>
+    <string name="voice_i18n_no_audio_recorded">Chưa ghi được âm thanh nào. Vui lòng thử lại.</string>
+    <string name="voice_i18n_no_speech_recognized">Không phát hiện thấy giọng nói. Vui lòng thử lại.</string>
+    <string name="voice_i18n_playback_no_readable_text">Tin nhắn này không có văn bản có thể đọc</string>
+    <string name="voice_i18n_playback_text_too_long">Văn bản quá dài. Hãy chọn câu trả lời ngắn hơn để đọc thành tiếng.</string>
+
+    <!-- Configuration & OSS validation -->
+    <string name="voice_i18n_config_required_field">Vui lòng cấu hình %1$s trước</string>
+    <string name="voice_i18n_config_tts_required">Vui lòng cấu hình tổng hợp giọng nói trong Cài đặt trước</string>
+    <string name="voice_i18n_tts_provider_not_selected">Vui lòng chọn dịch vụ tổng hợp giọng nói trước</string>
+    <string name="voice_i18n_tts_uses_segmented_streaming">Dịch vụ giọng nói hiện tại sử dụng tổng hợp phát trực tuyến theo đoạn</string>
+    <string name="voice_i18n_asr_requires_streaming">Dịch vụ giọng nói hiện tại yêu cầu nhận dạng phát trực tuyến</string>
+    <string name="voice_i18n_config_style_too_long">Giữ phong cách đọc trong vòng 500 ký tự</string>
+    <string name="voice_i18n_config_minimax_speed_range">Tốc độ nói MiniMax phải từ 0.5x đến 2x</string>
+    <string name="voice_i18n_config_oss_bucket_prefix_invalid">Kiểm tra tên bucket OSS và tiền tố thư mục của bạn</string>
+    <string name="voice_i18n_config_base_url_invalid">Base URL phải là URL HTTPS không có thông tin đăng nhập hoặc tham số truy vấn</string>
+    <string name="voice_i18n_oss_endpoint_invalid">Điểm cuối OSS phải là tên miền khu vực tiêu chuẩn không có đường dẫn hoặc cổng</string>
+    <string name="voice_i18n_oss_pending_cleanup_limit">Quá nhiều bản ghi đang chờ dọn dẹp. Kiểm tra quyền xóa OSS và khởi động lại Javis III.</string>
+    <string name="voice_i18n_oss_cleanup_record_failed">Không thể ghi lại thông tin dọn dẹp bản ghi</string>
+
+    <!-- Configuration field labels -->
+    <string name="voice_i18n_field_voice">giọng đọc</string>
+    <string name="voice_i18n_field_qwen_tts_api_key">Khóa API Qwen TTS</string>
+    <string name="voice_i18n_field_doubao_tts_credentials">Thông tin xác thực Doubao TTS</string>
+    <string name="voice_i18n_field_doubao_app_id">App ID Doubao</string>
+    <string name="voice_i18n_field_gemini_tts_api_key">Khóa API Gemini TTS</string>
+    <string name="voice_i18n_field_minimax_tts_api_key">Khóa API MiniMax TTS</string>
+    <string name="voice_i18n_field_mimo_tts_api_key">Khóa API MiMo TTS</string>
+    <string name="voice_i18n_field_deepseek_tts_api_key">Khóa API DeepSeek TTS</string>
+    <string name="voice_i18n_field_mimo_asr_api_key">Khóa API nhận dạng MiMo</string>
+    <string name="voice_i18n_field_deepseek_asr_api_key">Khóa API nhận dạng DeepSeek</string>
+    <string name="voice_i18n_field_doubao_asr_credentials">Thông tin xác thực nhận dạng Doubao</string>
+    <string name="voice_i18n_field_qwen_asr_api_key">Khóa API nhận dạng Qwen</string>
+    <string name="voice_i18n_field_oss_bucket">Bucket OSS</string>
+    <string name="voice_i18n_field_oss_region">Khu vực OSS</string>
+    <string name="voice_i18n_field_oss_access_key_id">AccessKey ID OSS</string>
+    <string name="voice_i18n_field_oss_access_key_secret">AccessKey Secret OSS</string>
+
+    <!-- Transcript refiner errors -->
+    <string name="voice_i18n_refiner_chat_model_required">Vui lòng cấu hình mô hình trò chuyện trước</string>
+    <string name="voice_i18n_refiner_returned_tool_call">Mô hình hiệu đính trả về một lệnh gọi công cụ</string>
+    <string name="voice_i18n_refiner_incomplete_response">Mô hình hiệu đính trả về phản hồi không đầy đủ</string>
+
+    <!-- Qwen ASR & TTS -->
+    <string name="voice_i18n_qwen_asr_failed">Nhận dạng Qwen thất bại. Kiểm tra quyền mô hình và cấu hình.</string>
+    <string name="voice_i18n_qwen_asr_connection_ended_early">Kết nối nhận dạng Qwen bị đóng đột ngột</string>
+    <string name="voice_i18n_file_transcription_invalid_task_id">ID tác vụ chép lời tệp không hợp lệ</string>
+    <string name="voice_i18n_qwen_file_transcription_failed">Chép lời tệp Qwen thất bại. Kiểm tra quyền dịch vụ.</string>
+    <string name="voice_i18n_file_transcription_unknown_status">Chép lời tệp trả về trạng thái tác vụ không xác định</string>
+    <string name="voice_i18n_qwen_tts_failed">Tổng hợp giọng nói Qwen thất bại. Kiểm tra cấu hình của bạn.</string>
+    <string name="voice_i18n_qwen_tts_stream_failed">Tổng hợp giọng nói Qwen thất bại. Kiểm tra quyền mô hình và cấu hình.</string>
+    <string name="voice_i18n_qwen_tts_connection_ended_early">Kết nối tổng hợp giọng nói Qwen bị đóng đột ngột</string>
+
+    <!-- Doubao ASR & TTS -->
+    <string name="voice_i18n_doubao_asr_invalid_frame">Nhận dạng Doubao trả về khung giao thức âm thanh không hợp lệ</string>
+    <string name="voice_i18n_doubao_asr_failed_code">Nhận dạng Doubao thất bại (%1$d)</string>
+    <string name="voice_i18n_doubao_asr_connection_ended_early">Kết nối nhận dạng Doubao bị đóng đột ngột</string>
+    <string name="voice_i18n_doubao_tts_invalid_frame">Tổng hợp giọng nói Doubao trả về khung giao thức không hợp lệ</string>
+    <string name="voice_i18n_doubao_tts_failed_code">Tổng hợp giọng nói Doubao thất bại (%1$d)</string>
+    <string name="voice_i18n_doubao_tts_failed_code_str">Tổng hợp giọng nói Doubao thất bại (%1$s)</string>
+    <string name="voice_i18n_doubao_tts_stream_failed">Tổng hợp giọng nói Doubao thất bại. Kiểm tra giọng đọc và cấu hình dịch vụ.</string>
+    <string name="voice_i18n_doubao_tts_connection_ended_early">Kết nối tổng hợp giọng nói Doubao bị đóng đột ngột</string>
+    <string name="voice_i18n_doubao_tts_invalid_api_key">Khóa API Doubao không hợp lệ. Kiểm tra thông tin xác thực của bạn.</string>
+    <string name="voice_i18n_doubao_tts_voice_access_denied">Tài khoản này không có quyền truy cập giọng đọc Doubao đã chọn (voice_access_denied)</string>
+    <string name="voice_i18n_doubao_tts_model_access_denied">Tài khoản này không có quyền truy cập mô hình Doubao đã chọn (model_access_denied)</string>
+    <string name="voice_i18n_doubao_tts_permission_denied">Doubao từ chối quyền (%1$s)</string>
+    <string name="voice_i18n_doubao_tts_insufficient_credits">Số dư giọng nói Doubao không đủ. Kiểm tra số dư tài khoản của bạn.</string>
+    <string name="voice_i18n_doubao_tts_voice_not_found">Không tìm thấy giọng đọc Doubao. Xác minh Voice ID thuộc Seed TTS 3.0.</string>
+    <string name="voice_i18n_doubao_tts_model_not_found">Mô hình Doubao không khả dụng. Kiểm tra cấu hình Model ID.</string>
+    <string name="voice_i18n_doubao_tts_rate_limited">Vượt quá giới hạn tốc độ hoặc đồng thời của Doubao. Vui lòng thử lại sau.</string>
+    <string name="voice_i18n_doubao_tts_invalid_params_code">Tham số tổng hợp giọng nói Doubao không hợp lệ (%1$s)</string>
+    <string name="voice_i18n_doubao_tts_resource_not_granted">Tài nguyên Doubao chưa được cấp quyền hoặc Resource ID không hợp lệ (45000030). Kiểm tra kích hoạt dịch vụ và phiên bản mô hình.</string>
+    <string name="voice_i18n_doubao_tts_voice_permission_denied">Quyền giọng đọc hoặc tài nguyên Doubao bị từ chối (45000000). Kiểm tra ủy quyền giọng đọc và phiên bản mô hình.</string>
+    <string name="voice_i18n_doubao_tts_speaker_mismatch">Tổng hợp giọng nói Doubao thất bại (55000000). Xác minh giọng đọc khớp với phiên bản mô hình đã chọn.</string>
+
+    <!-- DeepSeek ASR & TTS -->
+    <string name="voice_i18n_deepseek_asr_size_limit">Bản ghi vượt quá giới hạn 8 MiB của nhận dạng DeepSeek</string>
+    <string name="voice_i18n_deepseek_asr_failed">Nhận dạng giọng nói DeepSeek thất bại. Kiểm tra quyền dịch vụ và cấu hình.</string>
+    <string name="voice_i18n_deepseek_asr_invalid_result">DeepSeek không trả về kết quả nhận dạng hợp lệ</string>
+    <string name="voice_i18n_deepseek_tts_stream_char_limit">Văn bản vượt quá giới hạn ký tự phiên phát trực tuyến của DeepSeek</string>
+    <string name="voice_i18n_deepseek_tts_content_filter">DeepSeek không thể tổng hợp văn bản này. Hãy điều chỉnh và thử lại.</string>
+    <string name="voice_i18n_deepseek_tts_invalid_input">Tham số hoặc văn bản tổng hợp giọng nói DeepSeek không hợp lệ</string>
+    <string name="voice_i18n_deepseek_tts_failed_code">Tổng hợp giọng nói DeepSeek thất bại (%1$s)</string>
+    <string name="voice_i18n_deepseek_tts_connection_ended_early">Kết nối tổng hợp giọng nói DeepSeek bị đóng đột ngột</string>
+
+    <!-- Gemini TTS -->
+    <string name="voice_i18n_gemini_tts_unsupported_audio_format">Gemini trả về định dạng âm thanh không được hỗ trợ</string>
+    <string name="voice_i18n_gemini_tts_incomplete">Gemini chưa đọc xong. Hãy rút ngắn văn bản hoặc điều chỉnh phong cách và thử lại.</string>
+    <string name="voice_i18n_gemini_tts_auth_failed">Xác thực Gemini thất bại. Kiểm tra khóa API, khu vực và quyền mô hình của bạn.</string>
+    <string name="voice_i18n_gemini_tts_rate_limited">Vượt quá hạn mức Gemini hoặc quá nhiều yêu cầu. Vui lòng thử lại sau.</string>
+    <string name="voice_i18n_gemini_tts_failed">Tổng hợp giọng nói Gemini thất bại. Kiểm tra quyền mô hình và cấu hình.</string>
+
+    <!-- MiMo ASR & TTS -->
+    <string name="voice_i18n_mimo_asr_size_limit">Bản ghi vượt quá giới hạn dung lượng nhận dạng của MiMo</string>
+    <string name="voice_i18n_mimo_asr_failed">Nhận dạng giọng nói MiMo thất bại. Kiểm tra quyền dịch vụ và cấu hình.</string>
+    <string name="voice_i18n_mimo_asr_no_result">MiMo không trả về kết quả nhận dạng</string>
+    <string name="voice_i18n_mimo_asr_incomplete">Kết quả nhận dạng MiMo không đầy đủ. Hãy rút ngắn bản ghi và thử lại.</string>
+    <string name="voice_i18n_mimo_asr_content_filter">MiMo không thể xử lý bản ghi này. Vui lòng thử lại.</string>
+    <string name="voice_i18n_mimo_asr_abnormal_finish">MiMo không hoàn tất nhận dạng giọng nói bình thường</string>
+    <string name="voice_i18n_mimo_asr_invalid_result">MiMo trả về kết quả nhận dạng không hợp lệ</string>
+    <string name="voice_i18n_mimo_tts_failed">Tổng hợp giọng nói MiMo thất bại. Kiểm tra quyền dịch vụ và cấu hình.</string>
+    <string name="voice_i18n_mimo_tts_no_audio_data">MiMo không trả về dữ liệu âm thanh</string>
+    <string name="voice_i18n_mimo_tts_invalid_audio_data">MiMo trả về dữ liệu âm thanh không hợp lệ</string>
+    <string name="voice_i18n_mimo_tts_incomplete">Tổng hợp giọng nói MiMo không đầy đủ. Hãy rút ngắn văn bản và thử lại.</string>
+    <string name="voice_i18n_mimo_tts_content_filter">MiMo không thể tổng hợp văn bản này. Hãy điều chỉnh và thử lại.</string>
+    <string name="voice_i18n_mimo_tts_unknown_status">MiMo trả về trạng thái giọng nói không xác định</string>
+    <string name="voice_i18n_mimo_tts_invalid_encoding">Mã hóa âm thanh MiMo không hợp lệ</string>
+
+    <!-- MiniMax TTS -->
+    <string name="voice_i18n_minimax_tts_invalid_status">MiniMax trả về trạng thái âm thanh không hợp lệ</string>
+    <string name="voice_i18n_minimax_tts_encoding_incomplete">Mã hóa âm thanh MiniMax không đầy đủ</string>
+    <string name="voice_i18n_minimax_tts_encoding_invalid">Mã hóa âm thanh MiniMax không hợp lệ</string>
+    <string name="voice_i18n_minimax_tts_timeout">Tổng hợp giọng nói MiniMax đã hết thời gian chờ. Vui lòng thử lại.</string>
+    <string name="voice_i18n_minimax_tts_rate_limited">Quá nhiều yêu cầu MiniMax. Vui lòng thử lại sau.</string>
+    <string name="voice_i18n_minimax_tts_auth_failed">Xác thực MiniMax thất bại. Kiểm tra khóa API của bạn.</string>
+    <string name="voice_i18n_minimax_tts_invalid_config">MiniMax không thể xử lý văn bản hoặc giọng đọc hiện tại. Kiểm tra cấu hình của bạn.</string>
+    <string name="voice_i18n_minimax_tts_failed_code">Tổng hợp giọng nói MiniMax thất bại (%1$d)</string>
+
+    <!-- OpenAI-compatible ASR & TTS and account voices -->
+    <string name="voice_i18n_field_tts_model">mô hình giọng nói</string>
+    <string name="voice_i18n_field_asr_model">mô hình nhận dạng</string>
+    <string name="voice_i18n_field_doubao_resource_id">Resource ID</string>
+    <string name="voice_i18n_field_openai_asr_api_key">Khóa API ASR tương thích OpenAI</string>
+    <string name="voice_i18n_field_openai_tts_api_key">Khóa API TTS tương thích OpenAI</string>
+    <string name="voice_i18n_config_openai_speed_range">Tốc độ phải từ 0.25× đến 4×</string>
+    <string name="voice_i18n_openai_asr_size_limit">Bản ghi vượt quá giới hạn nhận dạng 25 MiB</string>
+    <string name="voice_i18n_openai_asr_failed">Nhận dạng giọng nói thất bại. Kiểm tra quyền mô hình và cấu hình.</string>
+    <string name="voice_i18n_openai_asr_invalid_result">Dịch vụ nhận dạng giọng nói không trả về văn bản hợp lệ</string>
+    <string name="voice_i18n_openai_tts_failed">Tổng hợp giọng nói trả về phản hồi lỗi. Kiểm tra cấu hình mô hình và giọng đọc.</string>
+    <string name="voice_i18n_account_voices_unsupported">Dịch vụ giọng nói đã chọn không hỗ trợ lấy danh sách giọng đọc của tài khoản</string>
+
+    <!-- Speech model catalog, OpenAI-compatible UI, Doubao 3.0 voices, and account voices -->
+    <string name="speech_asr_openai">Tương thích OpenAI · Chép lời</string>
+    <string name="speech_tts_openai">Tương thích OpenAI</string>
+    <string name="speech_asr_model">Mô hình nhận dạng</string>
+    <string name="speech_model_custom">Mô hình tùy chỉnh</string>
+    <string name="speech_model_custom_summary">Nhập ID mô hình mới phát hành hoặc qua gateway</string>
+    <string name="speech_model_id">ID mô hình</string>
+    <string name="speech_qwen_stream_model_hint">ID mô hình thời gian thực (không bắt buộc, để trống sẽ bỏ qua phiên WebSocket)</string>
+    <string name="speech_doubao_tts_sub_model_hint">Tham số mô hình phụ req_params.model (không bắt buộc)</string>
+    <string name="speech_doubao_asr_model_name_hint">Tên mô hình request.model_name (không bắt buộc, mặc định bigmodel)</string>
+    <string name="speech_doubao_connection_advanced_note">Giữ Base URL mặc định cho Volcengine Trung Quốc; chỉ bật xác thực cũ khi dùng App ID + Access Token.</string>
+    <string name="speech_doubao_v3_connection_advanced_note">Seed TTS 3.0 chỉ hỗ trợ xác thực khóa API của bảng điều khiển mới và mặc định dùng voice.cn-beijing.volces.com.</string>
+    <string name="speech_asr_note_openai">Tải bản ghi WAV lên /audio/transcriptions sau khi ghi âm xong; không xem trước trực tiếp hoặc tự gửi khi tạm dừng.</string>
+    <string name="speech_openai_asr_connection_note">Nhập khóa API và Base URL chứa /v1 (không bao gồm /audio/transcriptions). Tương thích với OpenAI, Groq, SiliconFlow và các gateway.</string>
+    <string name="speech_openai_tts_connection_note">Nhập khóa API và Base URL chứa /v1 (không bao gồm /audio/speech). Yêu cầu 24 kHz PCM16 hoặc 24 kHz WAV.</string>
+    <string name="speech_openai_voice_note">Các mẫu sẵn có bao gồm giọng OpenAI tiêu chuẩn; với máy chủ bên thứ ba hoặc tự lưu trữ, chọn Giọng tùy chỉnh và nhập Voice ID được hỗ trợ.</string>
+    <string name="speech_qwen_voice_note_dynamic">Mô hình hiện tại: %1$s. Giọng đọc phải được mô hình này hỗ trợ.</string>
+    <string name="speech_doubao_voice_note_dynamic">Tài nguyên hiện tại: %1$s. Giọng đọc phải khớp với thế hệ mô hình Doubao đã chọn.</string>
+    <string name="speech_doubao_v3_voice_note">Mô hình hiện tại: %1$s. Chỉ hỗ trợ giọng đọc Doubao Seed TTS 3.0.</string>
+    <string name="speech_doubao_icl_voice_note">Tài nguyên hiện tại: %1$s. Nhập ID người nói nhân bản từ bảng điều khiển Volcengine của bạn.</string>
+
+    <string name="speech_model_qwen_asr_realtime">Qwen3 ASR Flash Realtime</string>
+    <string name="speech_model_qwen_asr_flash">Qwen3 ASR Flash</string>
+    <string name="speech_model_qwen_asr_file">Qwen3 ASR Flash Filetrans</string>
+    <string name="speech_model_doubao_asr_duration">Phát trực tuyến 2.0 · Thời lượng</string>
+    <string name="speech_model_doubao_asr_concurrent">Phát trực tuyến 2.0 · Đồng thời</string>
+    <string name="speech_model_mimo_asr_v25">MiMo V2.5 ASR</string>
+    <string name="speech_model_openai_asr_gpt_transcribe">GPT Transcribe</string>
+    <string name="speech_model_openai_asr_gpt4o_mini">GPT-4o Mini Transcribe</string>
+    <string name="speech_model_openai_asr_whisper1">Whisper 1</string>
+
+    <string name="speech_model_qwen_tts_flash">Qwen3 TTS Flash</string>
+    <string name="speech_model_qwen_tts_instruct_flash">Qwen3 TTS Instruct Flash</string>
+    <string name="speech_model_doubao_tts_2">Doubao Seed TTS 2.0</string>
+    <string name="speech_model_doubao_tts_3">Doubao Seed TTS 3.0</string>
+    <string name="speech_model_doubao_tts_icl_2">Doubao Voice Clone 2.0</string>
+    <string name="speech_minimax_26_turbo">Speech 2.6 Turbo · Nhanh hơn</string>
+    <string name="speech_minimax_26_hd">Speech 2.6 HD · Chất lượng cao hơn</string>
+    <string name="speech_model_mimo_tts_v25">MiMo V2.5 TTS</string>
+    <string name="speech_model_openai_tts_gpt4o_mini">GPT-4o Mini TTS</string>
+    <string name="speech_model_openai_tts_1">TTS-1</string>
+    <string name="speech_model_openai_tts_1_hd">TTS-1 HD</string>
+
+    <string name="speech_model_summary_realtime">WebSocket phát trực tuyến</string>
+    <string name="speech_model_summary_short_audio">HTTP âm thanh ngắn</string>
+    <string name="speech_model_summary_file_async">Chép lời tệp bất đồng bộ</string>
+    <string name="speech_model_summary_doubao_duration">volc.seedasr.sauc.duration · tính phí theo thời lượng</string>
+    <string name="speech_model_summary_doubao_concurrent">volc.seedasr.sauc.concurrent · tính phí theo đồng thời</string>
+    <string name="speech_model_summary_recommended">Khuyên dùng · độ chính xác cao hơn</string>
+    <string name="speech_model_summary_faster">Độ trễ thấp hơn</string>
+    <string name="speech_model_summary_compatible">Tương thích rộng với nhiều gateway</string>
+    <string name="speech_model_summary_realtime_and_http">Phát trực tuyến WebSocket kèm dự phòng HTTP</string>
+    <string name="speech_model_summary_instruct">Điều khiển phong cách biểu cảm</string>
+    <string name="speech_model_summary_quality">Độ trung thực âm thanh cao hơn</string>
+    <string name="speech_model_summary_doubao_2">seed-tts-2.0 · giọng đọc 2.0</string>
+    <string name="speech_model_summary_doubao_3">doubao-seed-tts-3.0 · giọng đọc đa ngôn ngữ 3.0</string>
+    <string name="speech_model_summary_doubao_icl">seed-icl-2.0 · ID người nói nhân bản của tài khoản</string>
+
+    <string name="speech_voice_multilingual_female">Đa ngôn ngữ, nữ</string>
+    <string name="speech_voice_multilingual_male">Đa ngôn ngữ, nam</string>
+    <string name="speech_voice_doubao_v3_tuanzi">Tuanzi 3.0</string>
+    <string name="speech_voice_doubao_v3_xiaohe">Xiaohe 3.0</string>
+    <string name="speech_voice_doubao_v3_yunzhou">Yunzhou 3.0</string>
+    <string name="speech_voice_doubao_v3_xiaotian">Xiaotian 3.0</string>
+    <string name="speech_voice_doubao_v3_wenroushunv">Quý cô dịu dàng 3.0</string>
+    <string name="speech_voice_doubao_v3_wenrouxiaoya">Xiaoya 3.0</string>
+    <string name="speech_voice_doubao_v3_zhixingnv">Trí thức 3.0</string>
+    <string name="speech_voice_doubao_v3_youyoujunzi">Quý ông lịch lãm 3.0</string>
+    <string name="speech_voice_doubao_v3_yangguangqingnian">Thanh niên tươi sáng 3.0</string>
+    <string name="speech_voice_doubao_v3_yichen">Yichen 3.0</string>
+    <string name="speech_voice_doubao_v3_podcast">Podcast đêm khuya 3.0</string>
+    <string name="speech_voice_doubao_v3_dacey">Dacey 3.0</string>
+    <string name="speech_voice_doubao_v3_jamie">Jamie 3.0</string>
+
+    <string name="speech_voice_openai_alloy" translatable="false">Alloy</string>
+    <string name="speech_voice_openai_ash" translatable="false">Ash</string>
+    <string name="speech_voice_openai_ballad" translatable="false">Ballad</string>
+    <string name="speech_voice_openai_coral" translatable="false">Coral</string>
+    <string name="speech_voice_openai_echo" translatable="false">Echo</string>
+    <string name="speech_voice_openai_fable" translatable="false">Fable</string>
+    <string name="speech_voice_openai_nova" translatable="false">Nova</string>
+    <string name="speech_voice_openai_onyx" translatable="false">Onyx</string>
+    <string name="speech_voice_openai_sage" translatable="false">Sage</string>
+    <string name="speech_voice_openai_shimmer" translatable="false">Shimmer</string>
+    <string name="speech_voice_openai_verse" translatable="false">Verse</string>
+
+    <string name="speech_account_voices_action">Lấy giọng đọc tài khoản</string>
+    <string name="speech_account_voices_summary">Duyệt giọng đọc nhân bản, thiết kế và hệ thống trong khóa API của bạn</string>
+    <string name="speech_account_voices_title">Giọng đọc tài khoản</string>
+    <string name="speech_account_voices_search_hint">Tìm tên hoặc ID giọng đọc</string>
+    <string name="speech_account_voices_refresh">Làm mới</string>
+    <string name="speech_account_voices_retry">Thử lại</string>
+    <string name="speech_account_voices_empty">Tài khoản này không trả về giọng đọc khả dụng nào</string>
+    <string name="speech_account_voices_no_match">Không có giọng đọc phù hợp</string>
+    <string name="speech_account_voice_selected">Đã chọn</string>
+    <string name="speech_account_voice_cat_all">Tất cả</string>
+    <string name="speech_account_voice_cat_cloned">Nhân bản</string>
+    <string name="speech_account_voice_cat_designed">Thiết kế</string>
+    <string name="speech_account_voice_cat_system">Hệ thống</string>
+    <string name="speech_account_voice_cat_other">Khác</string>
+</resources>

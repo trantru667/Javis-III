@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+  <string name="character_library_title">Nhập vai</string>
+  <string name="character_library_search_hint">Tìm theo tên hoặc thẻ</string>
+  <string name="character_library_empty_title">Chưa có nhân vật nào</string>
+  <string name="character_library_empty_summary">Tạo nhân vật hoặc nhập thẻ nhân vật PNG hoặc JSON để bắt đầu trò chuyện</string>
+  <string name="character_library_no_results_title">Không tìm thấy nhân vật phù hợp</string>
+  <string name="character_library_no_results_summary">Thử từ khóa khác — tìm kiếm khớp theo tên và thẻ</string>
+  <string name="character_library_section_mine">Của tôi</string>
+
+  <string name="character_action_create">Tạo nhân vật</string>
+  <string name="character_action_new">Nhân vật mới</string>
+  <string name="character_action_edit">Sửa nhân vật</string>
+  <string name="character_action_save">Lưu nhân vật</string>
+  <string name="character_action_import_card">Nhập thẻ nhân vật</string>
+  <string name="character_action_restore_default">Khôi phục nhân vật mặc định</string>
+  <string name="character_action_change_avatar">Đổi ảnh đại diện</string>
+  <string name="character_action_favorite">Yêu thích</string>
+  <string name="character_action_unfavorite">Bỏ yêu thích</string>
+  <string name="character_action_start_chat">Bắt đầu trò chuyện</string>
+  <string name="character_action_duplicate">Nhân bản nhân vật</string>
+  <string name="character_action_export_png">Xuất thẻ nhân vật PNG</string>
+  <string name="character_action_export_json">Xuất thẻ nhân vật JSON</string>
+  <string name="character_action_delete">Xóa nhân vật</string>
+
+  <string name="character_default_user_name">Người dùng</string>
+  <string name="character_draft_default_name">Nhân vật mới</string>
+  <string name="character_export_default_basename">nhan_vat</string>
+  <string name="character_duplicate_name">%1$s (Bản sao)</string>
+
+  <string name="character_detail_loading">Đang tải nhân vật…</string>
+  <string name="character_detail_load_failed">Không thể tải nhân vật. Hãy quay lại và thử lại</string>
+  <string name="character_detail_creator_byline">Tạo bởi %1$s</string>
+  <string name="character_detail_use_persona">Dùng hồ sơ của tôi</string>
+  <string name="character_detail_edit_persona">Sửa hồ sơ của tôi</string>
+  <string name="character_detail_section_manage">Quản lý</string>
+  <string name="character_detail_memory_summary">Ghi chú cốt truyện và mối quan hệ được dùng chung giữa các cuộc trò chuyện với nhân vật này</string>
+  <string name="character_detail_compatibility_title">Ghi chú tương thích</string>
+  <plurals name="character_detail_compatibility_summary">
+    <item quantity="one">%1$d mục được xử lý trong phạm vi tương thích</item>
+    <item quantity="other">%1$d mục được xử lý trong phạm vi tương thích</item>
+  </plurals>
+  <string name="character_delete_confirm_message">“%1$s” sẽ bị xóa khỏi thư viện cùng với hình ảnh và ký ức cốt truyện. Các cuộc trò chuyện hiện có sẽ được giữ lại. Không thể hoàn tác thao tác này.</string>
+
+  <string name="character_section_description">Hồ sơ nhân vật</string>
+  <string name="character_section_greetings">Lời chào</string>
+  <string name="character_section_prompts">Lời nhắc</string>
+  <string name="character_section_credits">Ghi công</string>
+
+  <string name="character_greeting_default">Lời chào mặc định</string>
+  <string name="character_greeting_numbered">Lời chào %1$d</string>
+  <string name="character_greeting_selected">Đã chọn</string>
+  <string name="character_greeting_empty">Chưa có lời chào sẵn — bạn sẽ bắt đầu cuộc trò chuyện</string>
+  <string name="character_greeting_read_full">Đọc toàn bộ</string>
+  <string name="character_greeting_remove">Xóa lời chào</string>
+  <string name="character_greeting_add_alternate">Thêm lời chào thay thế</string>
+
+  <string name="character_editor_loading">Đang tải…</string>
+  <string name="character_editor_load_failed">Không thể tải nhân vật. Hãy quay lại và thử lại</string>
+  <string name="character_editor_processing">Đang xử lý…</string>
+  <string name="character_editor_advanced_title">Cài đặt nâng cao</string>
+  <string name="character_editor_advanced_summary">Tính cách, bối cảnh, hội thoại mẫu, lời nhắc, ghi công và thế giới quan</string>
+  <string name="character_editor_compatibility_note">Kịch bản bên thứ ba và giao diện mở rộng trong thẻ nhân vật sẽ không được thực thi, và dữ liệu của chúng được giữ nguyên khi xuất.</string>
+
+  <string name="character_field_name">Tên</string>
+  <string name="character_field_description_label">Ngoại hình, tính cách và tiểu sử</string>
+  <string name="character_field_personality">Tính cách và phong cách nói</string>
+  <string name="character_field_scenario">Bối cảnh</string>
+  <string name="character_field_example_messages">Hội thoại mẫu</string>
+  <string name="character_field_system_prompt">Lời nhắc hệ thống</string>
+  <string name="character_field_post_history_instructions">Hướng dẫn sau lịch sử</string>
+  <string name="character_field_creator_notes">Ghi chú của tác giả</string>
+  <string name="character_field_tags">Thẻ (mỗi thẻ một dòng)</string>
+  <string name="character_field_creator">Tác giả</string>
+  <string name="character_field_version">Phiên bản nhân vật</string>
+
+  <string name="character_worldbook_section">Thế giới quan</string>
+  <string name="character_worldbook_embedded">Thế giới quan nhúng</string>
+  <plurals name="character_worldbook_entry_count">
+    <item quantity="one">%1$d mục</item>
+    <item quantity="other">%1$d mục</item>
+  </plurals>
+  <string name="character_worldbook_collapse">Thu gọn</string>
+  <string name="character_worldbook_expand_edit">Mở rộng để sửa</string>
+  <string name="character_worldbook_summary_format">%1$s · %2$s</string>
+  <string name="character_worldbook_name_label">Tên thế giới quan</string>
+  <string name="character_worldbook_scan_depth_label">Số tin nhắn gần đây cần quét (để trống để dùng mặc định)</string>
+  <string name="character_worldbook_token_budget_label">Ngân sách token (để trống để tự động)</string>
+  <string name="character_worldbook_recursive_title">Quét đệ quy</string>
+  <string name="character_worldbook_recursive_summary">Quét các mục đã khớp để kích hoạt thêm các mục liên quan</string>
+  <string name="character_worldbook_entries_section">Các mục</string>
+  <string name="character_worldbook_entry_default_title">Mục %1$d</string>
+  <string name="character_worldbook_entry_disabled">Đã tắt</string>
+  <string name="character_worldbook_entry_skipped">Bỏ qua: %1$s</string>
+  <string name="character_worldbook_entry_always_in_context">Luôn có trong ngữ cảnh</string>
+  <string name="character_worldbook_entry_no_keys">Chưa đặt từ khóa kích hoạt</string>
+  <string name="character_worldbook_add_entry">Thêm mục</string>
+  <string name="character_worldbook_entry_unsupported_notice">Mục này hiện không được dùng để khớp: %1$s</string>
+  <string name="character_worldbook_field_content">Nội dung</string>
+  <string name="character_worldbook_entry_title_label">Tiêu đề mục</string>
+  <string name="character_worldbook_group_trigger">Kích hoạt</string>
+  <string name="character_worldbook_primary_keys_label">Từ khóa chính (mỗi từ một dòng)</string>
+  <string name="character_worldbook_secondary_keys_label">Từ khóa phụ (mỗi từ một dòng)</string>
+  <string name="character_worldbook_selective_title">Yêu cầu từ khóa phụ</string>
+  <string name="character_worldbook_group_insertion">Chèn</string>
+  <string name="character_worldbook_constant_title">Luôn hoạt động</string>
+  <string name="character_worldbook_before_char_title">Đặt trước định nghĩa nhân vật</string>
+  <string name="character_worldbook_before_char_summary">Khi tắt, sẽ đặt sau định nghĩa nhân vật</string>
+  <string name="character_worldbook_insertion_order_label">Thứ tự chèn</string>
+  <string name="character_worldbook_remove_entry">Xóa mục</string>
+  <string name="character_list_separator_semicolon">"; "</string>
+  <string name="character_list_separator_comma">", "</string>
+
+  <string name="character_persona_title">Hồ sơ của tôi</string>
+  <string name="character_persona_entry_summary">Cách nhân vật xưng hô với bạn và vai trò của bạn trong câu chuyện</string>
+  <string name="character_persona_name_unset">Chưa đặt tên</string>
+  <string name="character_persona_description_hint">Thiết lập danh tính của bạn trong câu chuyện. Bạn có thể chọn có sử dụng hay không khi bắt đầu trò chuyện; các câu chuyện hiện có vẫn giữ hồ sơ ban đầu.</string>
+  <string name="character_persona_name_label">Tên</string>
+  <string name="character_persona_identity_label">Danh tính và mối quan hệ</string>
+  <string name="character_persona_save">Lưu hồ sơ</string>
+
+  <string name="character_memory_title">Ký ức cốt truyện</string>
+  <string name="character_memory_description_hint">Ghi lại các sự kiện quan trọng, mối quan hệ và lời hứa cho nhân vật này. Được dùng chung trong mọi cuộc trò chuyện với nhân vật này và tuân theo công tắc bộ nhớ chung.</string>
+  <string name="character_memory_content_label">Cốt truyện và mối quan hệ</string>
+  <string name="character_memory_reload">Tải lại</string>
+  <string name="character_memory_save">Lưu ký ức</string>
+
+  <string name="character_error_load_library">Không thể tải thư viện nhân vật. Vui lòng thử lại</string>
+  <string name="character_error_load_detail">Không thể tải nhân vật. Quay lại thư viện và thử lại</string>
+  <string name="character_error_load_editor">Không thể tải nhân vật. Vui lòng thử lại</string>
+  <string name="character_error_invalid_worldbook">Cài đặt thế giới quan không hợp lệ. Kiểm tra độ sâu quét, ngân sách token và vị trí mục</string>
+  <string name="character_error_import_generic">Nhập thất bại. Đảm bảo tệp là thẻ nhân vật PNG hoặc JSON hợp lệ trong giới hạn kích thước</string>
+  <string name="character_error_name_required">Vui lòng nhập tên nhân vật</string>
+  <string name="character_error_save">Không thể lưu nhân vật. Vui lòng thử lại</string>
+  <string name="character_error_duplicate">Không thể nhân bản nhân vật. Vui lòng thử lại</string>
+  <string name="character_error_favorite">Không thể cập nhật trạng thái yêu thích. Vui lòng thử lại</string>
+  <string name="character_error_change_avatar">Không thể đổi ảnh đại diện. Thử hình ảnh khác</string>
+  <string name="character_error_restore_default">Không thể khôi phục nhân vật mặc định. Vui lòng thử lại</string>
+  <string name="character_error_delete">Không thể xóa nhân vật. Vui lòng thử lại</string>
+  <string name="character_error_export">Không thể xuất thẻ nhân vật. Vui lòng thử lại</string>
+  <string name="character_notice_exported">Đã xuất thẻ nhân vật</string>
+  <string name="character_error_start_conversation">Không thể bắt đầu cuộc trò chuyện. Vui lòng thử lại</string>
+  <string name="character_error_load_persona">Không thể tải hồ sơ. Vui lòng thử lại</string>
+  <string name="character_error_save_persona">Không thể lưu hồ sơ. Vui lòng thử lại</string>
+  <string name="character_error_load_memory">Không thể tải ký ức cốt truyện. Vui lòng thử lại</string>
+  <string name="character_error_save_memory">Không thể lưu ký ức cốt truyện. Kiểm tra độ dài nội dung và thử lại</string>
+  <string name="character_notice_memory_saved">Đã lưu ký ức cốt truyện</string>
+  <string name="character_notice_memory_conflict">Ký ức cốt truyện đã được cập nhật bởi một cuộc trò chuyện. Bản nháp của bạn vẫn được giữ lại — hãy sao chép phần cần thiết, tải lại, rồi gộp và lưu.</string>
+
+  <string name="character_import_error_v3_invalid">Dữ liệu nhân vật V3 ưu tiên trong PNG này bị hỏng và không chuyển về V2. Vui lòng tải lại thẻ nhân vật gốc.</string>
+  <string name="character_import_error_metadata_missing">PNG này không chứa dữ liệu thẻ nhân vật. Hãy chọn ảnh thẻ nhân vật gốc thay vì ảnh chụp màn hình hoặc bản sao nén.</string>
+  <string name="character_import_error_invalid_json">Định dạng JSON thẻ nhân vật không hợp lệ. Kiểm tra xem tệp có đầy đủ không.</string>
+  <string name="character_import_error_too_large">Thẻ nhân vật vượt quá giới hạn kích thước. Hãy rút gọn thẻ hoặc chọn tệp nhỏ hơn.</string>
+  <string name="character_import_error_invalid_utf8">Mã hóa văn bản không hợp lệ. Yêu cầu tệp JSON mã hóa UTF-8.</string>
+  <string name="character_import_error_unsupported_spec">Định dạng thẻ nhân vật này không được hỗ trợ. Hãy xuất dưới dạng thẻ nhân vật V2 hoặc V3 rồi thử lại.</string>
+  <string name="character_import_error_invalid_png">Tệp PNG bị hỏng hoặc không đầy đủ. Vui lòng tải lại thẻ nhân vật gốc.</string>
+  <string name="character_import_error_invalid_data">Các trường thẻ nhân vật không hợp lệ. Kiểm tra tên, văn bản, lời chào và dữ liệu thế giới quan nhúng.</string>
+
+  <string name="character_rewrite_incomplete">Tạo lại chưa hoàn tất; phản hồi gốc đã được giữ lại.</string>
+
+  <string name="character_repo_not_found">Nhân vật không còn tồn tại</string>
+  <string name="character_repo_invalid_card_data">Dữ liệu thẻ nhân vật không hợp lệ</string>
+  <string name="character_repo_persona_name_length">Tên hồ sơ phải từ 1 đến 256 ký tự</string>
+  <string name="character_repo_persona_too_large">Mô tả hồ sơ vượt quá giới hạn 1 MiB</string>
+  <string name="character_repo_invalid_avatar_path">Đường dẫn ảnh nhân vật không hợp lệ</string>
+  <string name="character_repo_invalid_id">ID nhân vật không hợp lệ</string>
+  <string name="character_repo_avatar_must_be_png">Ảnh nhân vật phải là định dạng PNG</string>
+  <string name="character_repo_create_dir_failed">Không thể tạo thư mục nhân vật</string>
+  <string name="character_repo_avatar_too_large">Ảnh vượt quá giới hạn 32 MiB</string>
+  <string name="character_repo_avatar_invalid_or_large">Không thể đọc ảnh hoặc kích thước quá lớn</string>
+  <string name="character_repo_avatar_unreadable">Không thể đọc ảnh</string>
+  <string name="character_repo_name_length">Tên nhân vật phải từ 1 đến 512 ký tự</string>
+  <string name="character_repo_card_too_large">Tệp thẻ nhân vật vượt quá giới hạn 32 MiB</string>
+
+  <string name="character_backup_invalid_id">ID nhân vật bị trùng hoặc không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_name_too_long">Tên nhân vật trong bản sao lưu quá dài</string>
+  <string name="character_backup_invalid_assets">Tài nguyên nhân vật không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_memory_too_large">Ký ức cốt truyện của nhân vật vượt quá giới hạn 1 MiB</string>
+  <string name="character_backup_invalid_avatar">Ảnh nhân vật không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_invalid_persona">Hồ sơ người dùng không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_invalid_binding_id">ID cuộc trò chuyện nhân vật không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_binding_persona_too_large">Dữ liệu hồ sơ nhân vật trong bản sao lưu quá lớn</string>
+  <string name="character_backup_invalid_link">Liên kết tin nhắn không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_invalid_revision">Ứng viên phản hồi hoặc lựa chọn không hợp lệ trong bản sao lưu</string>
+  <string name="character_backup_invalid_rewrite_target">Mục tiêu tạo lại không hợp lệ trong bản sao lưu</string>
+
+  <string name="character_memory_invalid_id">ID ký ức nhân vật không hợp lệ</string>
+</resources>

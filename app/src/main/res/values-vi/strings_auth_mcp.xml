@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_err_codex_callback_start">Không thể khởi động callback đăng nhập Codex. Hãy hoàn tất mọi phiên đăng nhập khác rồi thử lại.</string>
+    <string name="auth_err_code_expired">Mã xác minh đã hết hạn. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_access_denied">Đăng nhập không được cấp quyền.</string>
+    <string name="auth_err_account_mismatch">Tài khoản đăng nhập không khớp với tài khoản ban đầu. Hãy tạo kết nối nhà cung cấp mới.</string>
+    <string name="auth_err_account_context_mismatch">Ngữ cảnh tài khoản đã làm mới không khớp. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_session_expired">Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_client_rejected">Dịch vụ ủy quyền không chấp nhận ứng dụng khách này.</string>
+    <string name="auth_err_request_failed">Yêu cầu ủy quyền thất bại (HTTP %1$d). Vui lòng thử lại sau.</string>
+    <string name="auth_err_incomplete_response">Dịch vụ ủy quyền trả về dữ liệu không đầy đủ.</string>
+    <string name="auth_err_invalid_response">Dịch vụ ủy quyền trả về dữ liệu không hợp lệ.</string>
+    <string name="auth_err_login_required">Vui lòng đăng nhập vào tài khoản nhà cung cấp này trước.</string>
+    <string name="auth_err_plan_permission_required">Thông tin đăng nhập tài khoản không thể dùng cho kết nối gói thuê bao này. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_provider_missing">Kết nối nhà cung cấp không tồn tại.</string>
+    <string name="auth_err_session_changed">Trạng thái đăng nhập đã thay đổi. Vui lòng thử lại.</string>
+    <string name="auth_err_unsupported_auth_mode">Kết nối này không hỗ trợ đăng nhập tài khoản.</string>
+    <string name="auth_err_response_too_large">Dịch vụ ủy quyền trả về quá nhiều dữ liệu.</string>
+    <string name="auth_err_invalid_http_response">Dịch vụ ủy quyền trả về phản hồi không hợp lệ (HTTP %1$d).</string>
+    <string name="auth_err_network">Không thể kết nối đến dịch vụ ủy quyền. Kiểm tra mạng và thử lại.</string>
+    <string name="auth_err_codex_account_missing">Thông tin đăng nhập Codex bị thiếu thông tin không gian làm việc. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_key_unavailable">Khóa mã hóa thông tin đăng nhập không khả dụng. Hãy đăng xuất rồi đăng nhập lại.</string>
+    <string name="auth_err_storage_failed">Không thể đọc hoặc ghi thông tin đăng nhập. Hãy đăng xuất rồi đăng nhập lại.</string>
+    <string name="auth_callback_success_html">Đã nhận ủy quyền. Quay lại Javis III để hoàn tất đăng nhập.</string>
+    <string name="auth_callback_failed_html">Ủy quyền chưa hoàn tất. Quay lại Javis III và thử lại.</string>
+    <string name="auth_err_login_timeout">Hết thời gian chờ đăng nhập. Vui lòng thử lại.</string>
+    <string name="auth_err_callback_unavailable">Không thể nhận callback đăng nhập. Vui lòng thử lại.</string>
+    <string name="auth_err_callback_invalid">Callback đăng nhập không hợp lệ.</string>
+    <string name="auth_err_oidc_keys_unavailable">Hiện không thể xác minh danh tính tài khoản. Vui lòng thử lại sau.</string>
+    <string name="auth_err_oidc_invalid_keys">Dịch vụ ủy quyền trả về khóa xác minh danh tính không hợp lệ.</string>
+    <string name="auth_err_oidc_identity_invalid">Không thể xác minh tài khoản đã đăng nhập. Vui lòng đăng nhập lại.</string>
+    <string name="auth_err_oidc_token_invalid">Dịch vụ ủy quyền trả về thông tin xác thực danh tính không hợp lệ.</string>
+
+    <string name="mcp_err_server_not_found">Máy chủ MCP không tồn tại.</string>
+    <string name="mcp_err_tool_empty">Công cụ MCP trả về phản hồi trống.</string>
+    <string name="mcp_err_init_empty">Khởi tạo MCP trả về phản hồi trống.</string>
+    <string name="mcp_err_unsupported_protocol">Máy chủ MCP trả về phiên bản giao thức không được hỗ trợ.</string>
+    <string name="mcp_err_client_closed">Ứng dụng khách MCP đã đóng.</string>
+    <string name="mcp_err_tools_list_empty">MCP tools/list trả về phản hồi trống.</string>
+    <string name="mcp_err_tools_list_legacy">MCP tools/list trả về kết quả giao thức cũ.</string>
+    <string name="mcp_err_tools_list_unsupported">MCP tools/list trả về loại kết quả không được hỗ trợ.</string>
+    <string name="mcp_err_client_busy">Ứng dụng khách MCP đang thực hiện một yêu cầu khác.</string>
+    <string name="mcp_err_body_empty">Nội dung phản hồi MCP trống.</string>
+    <string name="mcp_err_id_mismatch">ID phản hồi MCP không khớp.</string>
+    <string name="mcp_err_missing_result">Phản hồi MCP bị thiếu kết quả.</string>
+    <string name="mcp_err_response_too_large">Phản hồi MCP vượt quá giới hạn kích thước.</string>
+    <string name="mcp_err_http_status">Yêu cầu MCP thất bại: HTTP %1$d %2$s</string>
+    <string name="mcp_err_protocol_code">Lỗi giao thức MCP: code=%1$d %2$s</string>
+    <string name="mcp_err_invalid_url">URL MCP không hợp lệ.</string>
+    <string name="mcp_oauth_err_discovery_failed">Không thể tìm thấy siêu dữ liệu OAuth cho máy chủ MCP này.</string>
+    <string name="mcp_oauth_err_invalid_metadata">Siêu dữ liệu ủy quyền OAuth không hợp lệ.</string>
+    <string name="mcp_oauth_err_pkce_unsupported">Máy chủ OAuth này không công bố hỗ trợ PKCE S256 bắt buộc.</string>
+    <string name="mcp_oauth_err_registration_unsupported">Không hỗ trợ đăng ký ứng dụng khách động; hãy nhập Client ID đã đăng ký trước trong tùy chọn nâng cao.</string>
+    <string name="mcp_oauth_err_registration_failed">Đăng ký ứng dụng khách OAuth động thất bại (HTTP %1$d).</string>
+    <string name="mcp_oauth_err_reauth_required">Ủy quyền OAuth MCP đã hết hạn; vui lòng ủy quyền lại.</string>
+</resources>

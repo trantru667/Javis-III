@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="execution_channel">Tác vụ đang chạy</string>
+    <string name="execution_title">Javis III đang chạy</string>
+    <plurals name="execution_summary">
+        <item quantity="one">%1$d tác vụ đang chạy. Quay lại Javis III để kiểm tra tiến độ.</item>
+        <item quantity="other">%1$d tác vụ đang chạy. Quay lại Javis III để kiểm tra tiến độ.</item>
+    </plurals>
+    <plurals name="execution_title_tasks">
+        <item quantity="one">%1$d tác vụ đang thực hiện</item>
+        <item quantity="other">%1$d tác vụ đang thực hiện</item>
+    </plurals>
+    <string name="execution_stop">Dừng các tác vụ đang chạy</string>
+    <string name="execution_action_open">Mở</string>
+    <string name="execution_action_stop">Dừng</string>
+    <string name="execution_chip_running">Đang xử lý</string>
+    <string name="execution_chip_answering">Đang trả lời</string>
+    <string name="execution_bg_cmd_channel">Kết quả lệnh nền</string>
+    <plurals name="execution_bg_cmd_running">
+        <item quantity="one">%1$d lệnh nền đang chạy</item>
+        <item quantity="other">%1$d lệnh nền đang chạy</item>
+    </plurals>
+    <string name="execution_bg_cmd_completed">Lệnh nền đã hoàn tất</string>
+    <string name="execution_bg_cmd_timed_out">Lệnh nền đã hết thời gian chờ</string>
+    <string name="execution_bg_cmd_stopped">Lệnh nền đã dừng</string>
+    <string name="execution_bg_cmd_interrupted">Lệnh nền bị gián đoạn</string>
+    <string name="execution_bg_cmd_failed">Lệnh nền thất bại</string>
+    <string name="execution_bg_cmd_open_hint">Xem trạng thái và nhật ký trong mục tác vụ nền ở Terminal</string>
+    <string name="execution_bg_cmd_exit_code">Mã thoát %1$d</string>
+</resources>

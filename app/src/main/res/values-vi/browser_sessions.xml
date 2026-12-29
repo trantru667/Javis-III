@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="browser_clear_shared_data">Xóa toàn bộ dữ liệu trình duyệt</string>
+    <string name="browser_clear_shared_data_message">Tất cả các trang sẽ đóng. Cookie, bộ nhớ đệm và dữ liệu trang web, bao gồm cả phiên đăng nhập, sẽ bị xóa.</string>
+    <string name="browser_user_action_failed">Không thể hoàn tất thao tác trình duyệt. Vui lòng thử lại.</string>
+    <string name="browser_stage_running">Javis III đang duyệt web</string>
+    <string name="browser_stage_user_controlling">Bạn đang kiểm soát</string>
+    <string name="browser_stage_takeover">Tiếp quản</string>
+    <string name="browser_stage_resume_ai">Giao lại cho Javis III</string>
+    <string name="browser_stage_expand">Mở rộng bản xem trước trình duyệt</string>
+    <string name="browser_stage_collapse">Thu gọn bản xem trước trình duyệt</string>
+    <string name="browser_stage_fullscreen">Mở trình duyệt toàn màn hình</string>
+    <string name="browser_stage_dismiss">Ẩn bản xem trước trình duyệt</string>
+    <string name="browser_stage_desktop_mode">Trang web cho máy tính</string>
+    <string name="browser_stage_mobile_mode">Trang web cho di động</string>
+    <string name="browser_stage_dialog_confirm">Xác nhận</string>
+    <string name="browser_stage_dialog_cancel">Hủy</string>
+    <string name="browser_stage_dialog_title">Hộp thoại trang web</string>
+    <string name="browser_stage_receipt_strip">Thao tác trình duyệt gần đây</string>
+    <string name="browser_stage_sensitive_hidden">Đã ẩn thông tin nhập nhạy cảm</string>
+    <string name="browser_stage_companion_title">Không gian trình duyệt</string>
+</resources>

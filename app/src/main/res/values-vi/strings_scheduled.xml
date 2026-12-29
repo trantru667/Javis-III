@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- List screen & health banner -->
+    <string name="scheduled_section_quick_start">Bắt đầu nhanh</string>
+    <string name="scheduled_empty_hint">Các tác vụ đã lên lịch chạy âm thầm trong nền và chỉ thông báo khi có điều đáng chú ý. Bạn cũng có thể nói trực tiếp với Javis III trong chat, ví dụ: \"Tóm tắt các thông báo quan trọng hôm nay mỗi tối lúc 10 giờ.\"</string>
+    <string name="scheduled_section_all_tasks">Tất cả tác vụ · đã bật %1$d/%2$d</string>
+    <string name="scheduled_unnamed_task">Tác vụ chưa đặt tên</string>
+    <string name="scheduled_meta_next_run">Lần tới %1$s</string>
+    <string name="scheduled_status_running_background">Đang chạy nền…</string>
+    <string name="scheduled_status_awaiting_first_run">Đang chờ lần chạy đầu</string>
+    <string name="scheduled_status_paused">Đã tạm dừng</string>
+    <string name="scheduled_status_currently_paused">Hiện đang tạm dừng</string>
+    <string name="scheduled_toast_toggle_failed">Không thể cập nhật công tắc tác vụ đã lên lịch</string>
+
+    <string name="scheduled_health_battery_title">Cho phép chạy pin nền không hạn chế</string>
+    <string name="scheduled_health_battery_summary">Cho phép hoạt động nền không hạn chế để chế độ Doze của hệ thống không làm gián đoạn tác vụ.</string>
+    <string name="scheduled_health_battery_action">Mở cài đặt</string>
+    <string name="scheduled_health_exact_alarm_title">Chưa cấp quyền báo thức chính xác</string>
+    <string name="scheduled_health_exact_alarm_summary">Cấp quyền để chạy đúng giờ; nếu không, tác vụ có thể bị trễ vài phút.</string>
+    <string name="scheduled_health_exact_alarm_action">Cho phép báo thức chính xác</string>
+    <string name="scheduled_health_notification_title">Thông báo đang bị tắt</string>
+    <string name="scheduled_health_notification_summary">Các tác vụ đã lên lịch vẫn chạy nền, nhưng không thể gửi tóm tắt kết quả và cảnh báo lỗi.</string>
+    <string name="scheduled_health_notification_action">Bật thông báo</string>
+
+    <!-- Detail screen -->
+    <string name="scheduled_detail_missing">Tác vụ đã lên lịch này không còn tồn tại hoặc đã bị xóa.</string>
+    <string name="scheduled_detail_section_config">Câu lệnh &amp; cấu hình</string>
+    <string name="scheduled_field_model">Mô hình</string>
+    <string name="scheduled_model_follow_default">Theo mô hình mặc định toàn cục</string>
+    <string name="scheduled_model_unavailable_fallback">Mô hình không khả dụng (đang quay về mặc định)</string>
+    <string name="scheduled_model_current_default">Mặc định hiện tại: %1$s</string>
+    <string name="scheduled_model_use_global_default">Dùng mô hình mặc định từ cài đặt toàn cục</string>
+    <string name="scheduled_model_follow_default_named">Theo mặc định (%1$s)</string>
+    <string name="scheduled_detail_field_notify_session">Thông báo &amp; phiên</string>
+    <string name="scheduled_progress_badge_show">Hiện tiến trình</string>
+    <string name="scheduled_progress_badge_show_full">Hiện tiến trình chạy</string>
+    <string name="scheduled_progress_badge_silent">Chạy im lặng</string>
+    <string name="scheduled_session_badge_dedicated">Kênh riêng</string>
+    <string name="scheduled_session_badge_isolated">Lưu trữ tách biệt</string>
+    <string name="scheduled_detail_field_capabilities">Khả năng</string>
+    <string name="scheduled_detail_model_meta">Mô hình: %1$s · %2$s · %3$s</string>
+    <string name="scheduled_detail_capabilities_meta">Khả năng: %1$s</string>
+    <string name="scheduled_detail_memo_title">Ghi chú tác vụ</string>
+    <string name="scheduled_detail_memo_title_with_hint">Ghi chú tác vụ (dùng để so sánh ở lần chạy tiếp theo)</string>
+    <string name="scheduled_action_clear_memo">Xóa ghi chú</string>
+    <string name="scheduled_action_clear">Xóa</string>
+    <string name="scheduled_detail_section_timeline">Dòng thời gian chạy</string>
+    <string name="scheduled_detail_timeline_empty">Chưa có lần chạy nào. Chạm \"Chạy ngay\" phía trên để kiểm tra tác vụ này.</string>
+    <string name="scheduled_action_delete_task">Xóa tác vụ đã lên lịch</string>
+    <string name="scheduled_delete_dialog_message">Xóa \"%1$s\"? Các lịch chạy trong tương lai sẽ bị hủy và dòng thời gian chạy sẽ bị xóa. Các cuộc trò chuyện đã nhập vào khung chat chính vẫn được giữ lại.</string>
+    <string name="scheduled_clear_memo_dialog_title">Xóa ghi chú tác vụ</string>
+    <string name="scheduled_clear_memo_dialog_message">Sau khi xóa, lần chạy đã lên lịch tiếp theo sẽ không còn tham chiếu đến trạng thái hoặc con trỏ đã ghi trước đó.</string>
+    <string name="scheduled_next_run_prefix">Lần chạy tới: %1$s</string>
+    <string name="scheduled_detail_enable_schedule_title">Bật lịch trình</string>
+    <string name="scheduled_detail_enable_schedule_on_summary">Tự động đánh thức và chạy nền theo lịch trình ở trên</string>
+    <string name="scheduled_detail_enable_schedule_off_summary">Đã tạm dừng kích hoạt tự động; bạn vẫn có thể chạy thủ công bất cứ lúc nào</string>
+    <string name="scheduled_timeline_tap_live">Chạm để xem tiến trình trực tiếp</string>
+    <string name="scheduled_timeline_tap_conversation">Chạm để xem toàn bộ cuộc trò chuyện và hỏi tiếp</string>
+    <string name="scheduled_toast_stopping">Đang dừng lần chạy hiện tại…</string>
+    <string name="scheduled_toast_manual_started">Đã bắt đầu chạy thử trong nền</string>
+    <string name="scheduled_toast_already_running">Tác vụ này đang chạy</string>
+    <string name="scheduled_toast_task_not_found">Không tìm thấy tác vụ</string>
+    <string name="scheduled_toast_memo_cleared">Đã xóa ghi chú tác vụ</string>
+    <string name="scheduled_toast_save_failed">Không thể lưu tác vụ đã lên lịch</string>
+
+    <!-- Capabilities -->
+    <string name="scheduled_cap_none">Chỉ suy luận trò chuyện</string>
+    <string name="scheduled_cap_short_browser">Web &amp; trình duyệt</string>
+    <string name="scheduled_cap_short_terminal">Terminal &amp; tệp</string>
+    <string name="scheduled_cap_short_gui">Điều khiển giao diện ứng dụng</string>
+    <string name="scheduled_cap_browser_title">Tìm kiếm web &amp; trình duyệt tích hợp</string>
+    <string name="scheduled_cap_browser_summary">Tải trang web bằng WebView đã đăng nhập dùng chung ngay cả khi màn hình khóa</string>
+    <string name="scheduled_cap_device_read_title">Đọc thông tin thiết bị</string>
+    <string name="scheduled_cap_device_read_summary">Lịch sử thông báo, lịch, mức sử dụng ứng dụng, trạng thái hệ thống và bản ghi cá nhân</string>
+    <string name="scheduled_cap_device_action_title">Điều khiển thiết bị</string>
+    <string name="scheduled_cap_device_action_summary">Cho phép thao tác ghi như cài đặt hệ thống, âm lượng và báo thức</string>
+    <string name="scheduled_cap_terminal_title">Terminal, tệp &amp; Linux</string>
+    <string name="scheduled_cap_terminal_summary">Chạy lệnh Android/Linux và đọc hoặc ghi tệp trong không gian làm việc</string>
+    <string name="scheduled_cap_mcp_title">Công cụ từ xa MCP</string>
+    <string name="scheduled_cap_mcp_summary">Gọi công cụ máy chủ MCP đã bật trong Javis III</string>
+    <string name="scheduled_cap_gui_title">Tự động hóa giao diện ứng dụng (GUI)</string>
+    <string name="scheduled_cap_gui_summary">Mặc định tắt; chạy âm thầm trên màn hình ảo khi được hỗ trợ, nếu không sẽ gửi nhắc nhở để chạy sau khi mở khóa</string>
+
+    <!-- Editor screen -->
+    <string name="scheduled_editor_section_content">Nội dung tác vụ</string>
+    <string name="scheduled_editor_name_label">Tên tác vụ</string>
+    <string name="scheduled_editor_name_placeholder">vd. Điểm tin buổi tối hằng ngày</string>
+    <string name="scheduled_editor_name_label_with_example">Tên tác vụ (vd. Điểm tin buổi tối hằng ngày)</string>
+    <string name="scheduled_editor_prompt_label">Javis III cần làm gì</string>
+    <string name="scheduled_editor_prompt_placeholder">Mô tả mục tiêu, nguồn dữ liệu và định dạng đầu ra mong muốn bằng ngôn ngữ tự nhiên</string>
+    <string name="scheduled_editor_section_schedule">Lịch trình</string>
+    <string name="scheduled_editor_trigger_time">Thời gian kích hoạt</string>
+    <string name="scheduled_editor_interval_label">Chu kỳ lặp lại</string>
+    <string name="scheduled_editor_once_delay_label">Độ trễ từ bây giờ</string>
+    <string name="scheduled_editor_cron_label">Biểu thức Cron 5 trường (phút giờ ngày tháng thứ)</string>
+    <string name="scheduled_editor_schedule_preview">Xem trước lịch trình</string>
+    <string name="scheduled_editor_section_delivery">Thông báo</string>
+    <string name="scheduled_editor_result_notification">Thông báo kết quả</string>
+    <string name="scheduled_editor_show_progress_title">Hiện thông báo tiến trình khi đang chạy</string>
+    <string name="scheduled_editor_show_progress_summary">Khi tắt, chạy âm thầm trong nền không có thanh trạng thái và chỉ gửi kết quả khi hoàn tất</string>
+    <string name="scheduled_editor_advanced_collapse">Ẩn cài đặt nâng cao</string>
+    <string name="scheduled_editor_advanced_expand">Cài đặt nâng cao (mô hình, quyền, phiên &amp; giờ yên lặng)</string>
+    <string name="scheduled_editor_advanced_summary">Mặc định được tối ưu cho việc chạy nền âm thầm khi khóa màn hình</string>
+    <string name="scheduled_editor_section_model">Mô hình &amp; suy luận</string>
+    <string name="scheduled_editor_reasoning_effort">Mức độ suy luận</string>
+    <string name="scheduled_effort_follow_default">Theo mặc định toàn cục</string>
+    <string name="scheduled_effort_model_default">Mặc định của mô hình</string>
+    <string name="scheduled_editor_section_capabilities">Khả năng theo từng tác vụ</string>
+    <string name="scheduled_editor_section_session_policy">Phiên &amp; bảo vệ</string>
+    <string name="scheduled_editor_session_mode">Nơi lưu kết quả</string>
+    <string name="scheduled_editor_misfire_policy">Khi bị lỡ</string>
+    <string name="scheduled_editor_quiet_hours_title">Giờ yên lặng (23:00 – 07:30)</string>
+    <string name="scheduled_editor_quiet_hours_summary">Các lần kích hoạt định kỳ rơi vào giờ yên lặng sẽ tự động được bỏ qua</string>
+    <string name="scheduled_editor_timeout">Thời lượng tối đa mỗi lần chạy</string>
+
+    <string name="scheduled_trigger_daily">Hằng ngày</string>
+    <string name="scheduled_trigger_weekdays">Ngày trong tuần</string>
+    <string name="scheduled_trigger_weekly">Hằng tuần</string>
+    <string name="scheduled_trigger_interval">Định kỳ</string>
+    <string name="scheduled_trigger_once">Một lần</string>
+    <string name="scheduled_trigger_cron">Cron</string>
+
+    <string name="scheduled_delivery_option_always">Thông báo sau mỗi lần chạy</string>
+    <string name="scheduled_delivery_option_on_change">Chỉ thông báo khi có thay đổi</string>
+    <string name="scheduled_delivery_option_silent">Lưu trữ âm thầm không thông báo</string>
+
+    <string name="scheduled_session_option_isolated">Lưu trữ tách biệt mỗi lần chạy (giữ khung chat chính gọn gàng)</string>
+    <string name="scheduled_session_option_dedicated">Kênh riêng (nối tiếp theo thời gian)</string>
+
+    <string name="scheduled_misfire_option_catchup">Chạy bù một lần trong vòng 3 giờ</string>
+    <string name="scheduled_misfire_option_skip">Bỏ qua nếu bị lỡ</string>
+
+    <string name="scheduled_timeout_2m">2 phút</string>
+    <string name="scheduled_timeout_5m_recommended">5 phút (Khuyên dùng)</string>
+    <string name="scheduled_timeout_10m">10 phút</string>
+    <string name="scheduled_timeout_15m">15 phút</string>
+
+    <plurals name="scheduled_delay_days">
+        <item quantity="one">Sau %1$d ngày</item>
+        <item quantity="other">Sau %1$d ngày</item>
+    </plurals>
+    <plurals name="scheduled_delay_hours">
+        <item quantity="one">Sau %1$d giờ</item>
+        <item quantity="other">Sau %1$d giờ</item>
+    </plurals>
+    <plurals name="scheduled_delay_minutes">
+        <item quantity="one">Sau %1$d phút</item>
+        <item quantity="other">Sau %1$d phút</item>
+    </plurals>
+
+    <string name="scheduled_weekday_narrow_mon">T2</string>
+    <string name="scheduled_weekday_narrow_tue">T3</string>
+    <string name="scheduled_weekday_narrow_wed">T4</string>
+    <string name="scheduled_weekday_narrow_thu">T5</string>
+    <string name="scheduled_weekday_narrow_fri">T6</string>
+    <string name="scheduled_weekday_narrow_sat">T7</string>
+    <string name="scheduled_weekday_narrow_sun">CN</string>
+
+    <!-- UI Formatting -->
+    <string name="scheduled_delivery_badge_always">Thông báo mỗi lần</string>
+    <string name="scheduled_delivery_badge_on_change">Chỉ khi thay đổi</string>
+    <string name="scheduled_delivery_badge_silent">Lưu trữ im lặng</string>
+    <string name="scheduled_session_mode_isolated_label">Lưu trữ tách biệt mỗi lần chạy (ngoài chat chính)</string>
+    <string name="scheduled_session_mode_dedicated_label">Kênh hội thoại riêng</string>
+
+    <string name="scheduled_status_running">Đang chạy</string>
+    <string name="scheduled_status_delivered">Đã gửi</string>
+    <string name="scheduled_status_no_change">Không đổi</string>
+    <string name="scheduled_status_skipped">Đã bỏ qua</string>
+    <string name="scheduled_status_failed">Thất bại</string>
+    <string name="scheduled_status_timeout">Hết giờ</string>
+    <string name="scheduled_status_cancelled">Đã dừng</string>
+    <string name="scheduled_status_never_run">Chưa chạy</string>
+
+    <string name="scheduled_trigger_source_schedule">Đã lên lịch</string>
+    <string name="scheduled_trigger_source_manual">Chạy thủ công</string>
+    <string name="scheduled_trigger_source_misfire_catchup">Chạy bù</string>
+
+    <string name="scheduled_timestamp_today">Hôm nay %1$s</string>
+    <string name="scheduled_timestamp_yesterday">Hôm qua %1$s</string>
+    <string name="scheduled_date_time_short">%1$d/%2$d %3$s</string>
+    <string name="scheduled_duration_under_1s">&lt;1 giây</string>
+    <string name="scheduled_duration_seconds">%1$d giây</string>
+    <string name="scheduled_duration_minutes_seconds">%1$d phút %2$d giây</string>
+
+    <!-- Schedule calculator -->
+    <string name="scheduled_error_invalid_timezone">ID múi giờ không hợp lệ: %1$s</string>
+    <string name="scheduled_error_once_time_required">Vui lòng đặt thời gian kích hoạt cho tác vụ một lần</string>
+    <string name="scheduled_error_once_time_in_past">Thời gian kích hoạt một lần phải ở trong tương lai</string>
+    <string name="scheduled_error_time_out_of_range">Thời gian nằm ngoài phạm vi hợp lệ</string>
+    <string name="scheduled_error_weekly_days_required">Vui lòng chọn ít nhất một ngày trong tuần</string>
+    <string name="scheduled_error_interval_out_of_range">Chu kỳ cố định phải từ %1$d phút đến 7 ngày</string>
+    <string name="scheduled_error_cron_invalid">Biểu thức Cron không hợp lệ. Dùng 5 trường (phút giờ ngày tháng thứ), vd. 0 9 * * 1-5</string>
+    <string name="scheduled_error_cron_no_future_run">Biểu thức Cron này không có thời điểm chạy khớp trong 4 năm tới</string>
+
+    <string name="scheduled_skip_quiet_hours">Đã bỏ qua trong giờ yên lặng</string>
+    <string name="scheduled_skip_misfire_policy">Bị lỡ lịch; đã bỏ qua theo chính sách</string>
+    <string name="scheduled_skip_misfire_window_expired">Bị lỡ lịch quá thời gian chạy bù; đã bỏ qua</string>
+
+    <string name="scheduled_schedule_once_unset">Tác vụ một lần</string>
+    <string name="scheduled_schedule_daily">Hằng ngày lúc %1$s</string>
+    <string name="scheduled_schedule_weekdays">Ngày trong tuần lúc %1$s</string>
+    <string name="scheduled_schedule_weekends">Cuối tuần lúc %1$s</string>
+    <string name="scheduled_schedule_weekly_generic">Hằng tuần lúc %1$s</string>
+    <string name="scheduled_schedule_weekly_days">Mỗi %1$s lúc %2$s</string>
+    <string name="scheduled_day_list_separator">", "</string>
+    <string name="scheduled_schedule_cron">Cron · %1$s</string>
+    <string name="scheduled_cron_unset">Chưa cấu hình</string>
+
+    <string name="scheduled_weekday_short_mon">T2</string>
+    <string name="scheduled_weekday_short_tue">T3</string>
+    <string name="scheduled_weekday_short_wed">T4</string>
+    <string name="scheduled_weekday_short_thu">T5</string>
+    <string name="scheduled_weekday_short_fri">T6</string>
+    <string name="scheduled_weekday_short_sat">T7</string>
+    <string name="scheduled_weekday_short_sun">CN</string>
+
+    <string name="scheduled_next_run_unscheduled">Chưa lên lịch</string>
+    <string name="scheduled_next_run_soon">Sắp bắt đầu</string>
+    <plurals name="scheduled_next_run_in_minutes">
+        <item quantity="one">Sau %1$d phút (%2$s)</item>
+        <item quantity="other">Sau %1$d phút (%2$s)</item>
+    </plurals>
+    <string name="scheduled_next_run_today">Hôm nay %1$s</string>
+    <string name="scheduled_next_run_tomorrow">Ngày mai %1$s</string>
+    <string name="scheduled_next_run_day_after_tomorrow">Ngày kia, %1$s</string>
+
+    <plurals name="scheduled_interval_days">
+        <item quantity="one">Mỗi %1$d ngày</item>
+        <item quantity="other">Mỗi %1$d ngày</item>
+    </plurals>
+    <plurals name="scheduled_interval_hours">
+        <item quantity="one">Mỗi %1$d giờ</item>
+        <item quantity="other">Mỗi %1$d giờ</item>
+    </plurals>
+    <string name="scheduled_interval_hours_minutes">Mỗi %1$d giờ %2$d phút</string>
+    <plurals name="scheduled_interval_minutes">
+        <item quantity="one">Mỗi %1$d phút</item>
+        <item quantity="other">Mỗi %1$d phút</item>
+    </plurals>
+
+    <!-- Repository & runner runtime messages -->
+    <plurals name="scheduled_auto_disabled_consecutive_failures">
+        <item quantity="one">Thất bại %1$d lần liên tiếp; đã tự động tạm dừng để tránh thử lại liên tục và hao pin</item>
+        <item quantity="other">Thất bại %1$d lần liên tiếp; đã tự động tạm dừng để tránh thử lại liên tục và hao pin</item>
+    </plurals>
+    <string name="scheduled_run_interrupted_process_exit">Tiến trình ứng dụng đã thoát khi đang thực thi; tác vụ bị gián đoạn</string>
+    <string name="scheduled_skip_overlap_running">Lần chạy trước vẫn đang diễn ra; đã bỏ qua lần kích hoạt trùng lặp</string>
+    <string name="scheduled_skip_locked_gui_deferred">Thiết bị đang khóa và không có màn hình ảo nền; đã gửi nhắc nhở để bạn chạm chạy sau khi mở khóa</string>
+    <string name="scheduled_skip_fgs_denied">Hệ thống đã chặn khởi chạy dịch vụ nền trước. Vui lòng kiểm tra quyền báo thức chính xác và pin nền không hạn chế</string>
+    <string name="scheduled_error_no_model_configured">Chưa cấu hình mô hình khả dụng. Vui lòng thiết lập mô hình trong Nhà cung cấp mô hình rồi thử lại</string>
+    <string name="scheduled_run_timeout_summary">Vượt quá giới hạn %1$d giây; đã tự động dừng</string>
+    <string name="scheduled_run_cancelled_summary">Đã dừng thủ công</string>
+    <string name="scheduled_run_no_change_summary">Đã kiểm tra, không có thay đổi đáng kể</string>
+    <string name="scheduled_run_completed_summary">Hoàn tất thực thi</string>
+
+    <!-- Presets -->
+    <string name="scheduled_preset_evening_briefing_title">Điểm tin buổi tối hằng ngày</string>
+    <string name="scheduled_preset_evening_briefing_subtitle">Tóm tắt các thông báo quan trọng bị lỡ, mức dùng ứng dụng và lịch ngày mai</string>
+    <string name="scheduled_preset_evening_briefing_name">Điểm tin buổi tối hằng ngày</string>
+    <string name="scheduled_preset_evening_briefing_prompt">Hãy chuẩn bị bản điểm tin buổi tối ngắn gọn cho hôm nay:\n1. Rà soát các thông báo quan trọng hôm nay và nêu bật những mục tôi có thể đã bỏ lỡ cần xử lý (bỏ qua quảng cáo và thông báo hệ thống thông thường).\n2. Kiểm tra lịch ngày mai để xem các mốc giờ quan trọng và việc cần chuẩn bị trước.\n3. Tóm tắt ngắn gọn mức sử dụng ứng dụng hôm nay (nếu có quyền).\nGiữ nội dung đủ gọn để đọc trên một màn hình, đưa điểm chính lên đầu.</string>
+
+    <string name="scheduled_preset_morning_digest_title">Điểm tin buổi sáng ngày thường</string>
+    <string name="scheduled_preset_morning_digest_subtitle">Thông tin nổi bật buổi sáng gồm lịch trình hôm nay, thời tiết địa phương và chủ đề đang theo dõi</string>
+    <string name="scheduled_preset_morning_digest_name">Điểm tin buổi sáng ngày thường</string>
+    <string name="scheduled_preset_morning_digest_prompt">Hãy chuẩn bị bản điểm tin buổi sáng hôm nay cho tôi:\n1. Kiểm tra các sự kiện lịch và lời nhắc hôm nay.\n2. Xem thời tiết hôm nay tại vị trí hiện tại hoặc thành phố thường trú, kèm gợi ý trang phục và di chuyển.\n3. Nếu bộ nhớ dài hạn có ghi dự án hoặc chủ đề tôi đang theo dõi, hãy nhắc các cập nhật quan trọng.\nGiữ giọng điệu tự nhiên, ngắn gọn và đi thẳng vào trọng tâm.</string>
+
+    <string name="scheduled_preset_web_watcher_title">Radar theo dõi thay đổi web</string>
+    <string name="scheduled_preset_web_watcher_subtitle">Kiểm tra trang web theo lịch; thông báo ngay khi có thay đổi, ngược lại giữ im lặng</string>
+    <string name="scheduled_preset_web_watcher_name">Radar theo dõi thay đổi web</string>
+    <string name="scheduled_preset_web_watcher_prompt">Theo dõi các cập nhật mới nhất trên trang web mục tiêu của tôi (thay thế bằng URL hoặc chủ đề bạn muốn theo dõi):\n- Đọc nội dung trang hiện tại và so sánh với trạng thái trước đó đã lưu trong ghi chú tác vụ.\n- Nếu không có cập nhật đáng chú ý, hãy gọi scheduled_task_report với no_change để giữ im lặng.\n- Nếu phát hiện thông báo mới, thay đổi giá hoặc cập nhật trạng thái, hãy cập nhật ghi chú và báo cáo ngắn gọn những gì đã thay đổi.</string>
+
+    <string name="scheduled_preset_weekly_review_title">Tổng kết điện thoại &amp; thói quen tuần</string>
+    <string name="scheduled_preset_weekly_review_subtitle">Tóm tắt tối Chủ nhật về thời gian dùng ứng dụng, dung lượng bộ nhớ và dọn dẹp</string>
+    <string name="scheduled_preset_weekly_review_name">Tổng kết điện thoại tuần</string>
+    <string name="scheduled_preset_weekly_review_prompt">Hãy tạo bản tổng kết tuần gọn nhẹ cho tôi:\n1. Tóm tắt thay đổi thời gian dùng ứng dụng tuần này và các ứng dụng chiếm nhiều thời gian nhất.\n2. Kiểm tra dung lượng lưu trữ thiết bị và các tệp lớn hoặc mức sử dụng bất thường (nếu có quyền).\n3. Đề xuất 3 cải thiện cụ thể, khả thi cho tuần tới.\nChỉ bám sát các dữ kiện quan sát được, không suy đoán.</string>
+</resources>

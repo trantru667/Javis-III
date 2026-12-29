@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <!-- Backends -->
+    <string name="imagegen_backend_gemini">Google Gemini (Nano Banana)</string>
+    <string name="imagegen_backend_openai">OpenAI &amp; tương thích</string>
+    <string name="imagegen_backend_xai">xAI (Grok Imagine)</string>
+    <string name="imagegen_backend_doubao">Doubao (Volcengine Ark Seedream)</string>
+    <string name="imagegen_backend_qwen">Qwen (Alibaba Cloud Bailian Qwen-Image)</string>
+    <string name="imagegen_backend_siliconflow">SiliconFlow</string>
+
+    <string name="imagegen_backend_short_gemini">Gemini</string>
+    <string name="imagegen_backend_short_openai">Tương thích OpenAI</string>
+    <string name="imagegen_backend_short_xai">xAI Grok</string>
+    <string name="imagegen_backend_short_doubao">Doubao Seedream</string>
+    <string name="imagegen_backend_short_qwen">Qwen-Image</string>
+    <string name="imagegen_backend_short_siliconflow">SiliconFlow</string>
+
+    <!-- Aspect ratios -->
+    <string name="imagegen_aspect_ratio_auto">Tự động</string>
+    <string name="imagegen_aspect_ratio_1_1">1:1 Vuông</string>
+    <string name="imagegen_aspect_ratio_16_9">16:9 Ngang</string>
+    <string name="imagegen_aspect_ratio_9_16">9:16 Dọc</string>
+    <string name="imagegen_aspect_ratio_4_3">4:3 Ngang</string>
+    <string name="imagegen_aspect_ratio_3_4">3:4 Dọc</string>
+    <string name="imagegen_aspect_ratio_3_2">3:2 Máy ảnh ngang</string>
+    <string name="imagegen_aspect_ratio_2_3">2:3 Áp phích dọc</string>
+
+    <!-- Resolutions -->
+    <string name="imagegen_resolution_1k">1K Tiêu chuẩn</string>
+    <string name="imagegen_resolution_2k">2K HD</string>
+    <string name="imagegen_resolution_4k">4K Siêu nét</string>
+    <string name="imagegen_resolution_8k">8K Cực nét</string>
+
+    <!-- Model presets -->
+    <string name="imagegen_preset_custom_model">ID mô hình tùy chỉnh</string>
+    <string name="imagegen_preset_label_kolors">Kolors</string>
+    <string name="imagegen_preset_note_gemini_nano_banana_3">Flagship mới nhất · 1K–8K &amp; chỉnh sửa nhiều ảnh</string>
+    <string name="imagegen_preset_note_gemini_nano_banana_2_1">1K/2K/4K &amp; đồng nhất nhiều ảnh</string>
+    <string name="imagegen_preset_note_gemini_3_1_flash_lite">Siêu nhanh &amp; tiết kiệm · chỉ 1K</string>
+    <string name="imagegen_preset_note_gemini_3_1_flash">1K–4K &amp; nhiều ảnh tham chiếu</string>
+    <string name="imagegen_preset_note_gemini_3_pro">Chữ nghệ thuật chuyên nghiệp &amp; suy luận hướng dẫn phức tạp</string>
+    <string name="imagegen_preset_note_gemini_2_5_flash">Mô hình độ phân giải cố định kinh điển</string>
+    <string name="imagegen_preset_note_gpt_2_6_flare">Tạo ảnh OpenAI nhanh, chất lượng cao</string>
+    <string name="imagegen_preset_note_gpt_2_6_sunburst">Chỉnh sửa chi tiết &amp; độ trung thực cao</string>
+    <string name="imagegen_preset_note_gpt_2_5_flare">Mô hình OpenAI 2.5 nhanh, đa dụng</string>
+    <string name="imagegen_preset_note_gpt_2_5_sunburst">Chỉnh sửa chi tiết OpenAI 2.5</string>
+    <string name="imagegen_preset_note_gpt_1_5">Phiên bản tương thích rộng rãi</string>
+    <string name="imagegen_preset_note_xai_grok_2_0">Tạo &amp; chỉnh sửa xAI với tối đa 5 ảnh tham chiếu</string>
+    <string name="imagegen_preset_note_doubao_5_5">Flagship mới nhất · 1K/2K chân thực &amp; nền trong suốt gốc</string>
+    <string name="imagegen_preset_note_doubao_5_0_pro">1K/2K chỉnh sửa chính xác &amp; giàu chi tiết</string>
+    <string name="imagegen_preset_note_doubao_5_0_flash">Tạo ảnh 1K/2K nhanh</string>
+    <string name="imagegen_preset_note_doubao_5_0_lite">Hỗ trợ xuất ảnh độ phân giải cao 2K/4K</string>
+    <string name="imagegen_preset_note_doubao_4_5">Chất lượng cao 2K/4K kinh điển</string>
+    <string name="imagegen_preset_note_qwen_2_0_pro">Khuyên dùng · Hiển thị chữ tiếng Trung tốt &amp; chân thực</string>
+    <string name="imagegen_preset_note_qwen_2_0">Bản nhanh · Cân bằng tốc độ và chất lượng</string>
+    <string name="imagegen_preset_note_sf_qwen_image">SiliconFlow · Toàn diện &amp; hiển thị chữ tiếng Trung tốt</string>
+    <string name="imagegen_preset_note_sf_qwen_edit">SiliconFlow · Hỗ trợ chỉnh sửa ảnh từ ảnh</string>
+    <string name="imagegen_preset_note_sf_kolors">SiliconFlow · Tạo ảnh từ văn bản tiết kiệm</string>
+    <string name="imagegen_preset_note_sf_flux_schnell">SiliconFlow · Tạo ảnh từ văn bản siêu nhanh</string>
+
+    <!-- Settings screen -->
+    <string name="imagegen_enable_title">Bật tạo ảnh AI</string>
+    <string name="imagegen_section_service">Dịch vụ hình ảnh</string>
+    <string name="imagegen_provider_channel">Nhà cung cấp</string>
+    <string name="imagegen_credential_source">Nguồn khóa API</string>
+    <string name="imagegen_link_auto_match">Tự động khớp nhà cung cấp hiện có</string>
+    <string name="imagegen_link_provider_no_key">%1$s (Chưa có khóa API)</string>
+    <string name="imagegen_link_standalone">Nhập khóa API độc lập</string>
+    <string name="imagegen_model_presets">Cấu hình mô hình có sẵn</string>
+    <string name="imagegen_linked_provider_footer">Đang dùng khóa API và URL từ “%1$s”.</string>
+    <string name="imagegen_section_connection">Kết nối &amp; mô hình</string>
+    <string name="imagegen_field_model_id">ID mô hình</string>
+    <string name="imagegen_field_model_or_endpoint_id">ID mô hình hoặc ID điểm cuối</string>
+    <string name="imagegen_gemini_platform">Nền tảng</string>
+    <string name="imagegen_gemini_endpoint_ai_studio">Google AI Studio (Interactions API)</string>
+    <string name="imagegen_gemini_endpoint_vertex">Google Cloud Vertex AI</string>
+    <string name="imagegen_field_base_url_optional">URL điểm cuối (để trống để dùng mặc định chính thức)</string>
+    <string name="imagegen_field_vertex_project">Dự án Vertex (để trống cho chế độ Express)</string>
+    <string name="imagegen_field_vertex_location_default">Vị trí Vertex (mặc định: global)</string>
+    <string name="imagegen_field_openai_base_url">URL cơ sở (OpenAI hoặc dịch vụ trung gian tương thích)</string>
+    <string name="imagegen_field_xai_base_url">URL cơ sở xAI</string>
+    <string name="imagegen_field_doubao_base_url">URL cơ sở Volcengine Ark</string>
+    <string name="imagegen_qwen_region">Khu vực Bailian</string>
+    <string name="imagegen_qwen_region_beijing">Trung Quốc Bắc 2 (Bắc Kinh)</string>
+    <string name="imagegen_qwen_region_singapore">Singapore (Quốc tế)</string>
+    <string name="imagegen_field_qwen_base_url">Miền không gian làm việc tùy chỉnh (tùy chọn; để trống để dùng mặc định theo khu vực)</string>
+    <string name="imagegen_field_siliconflow_base_url">URL cơ sở SiliconFlow</string>
+    <string name="imagegen_field_api_key">Khóa API</string>
+    <string name="imagegen_toggle_api_key_visibility">Ẩn/hiện khóa API</string>
+    <string name="imagegen_section_defaults">Tùy chọn mặc định</string>
+    <string name="imagegen_default_aspect_ratio">Tỷ lệ khung hình</string>
+    <string name="imagegen_default_quality_tier">Chất lượng</string>
+    <string name="imagegen_default_resolution">Độ phân giải</string>
+    <string name="imagegen_quality_standard_auto">Tiêu chuẩn (Auto)</string>
+    <string name="imagegen_quality_high">Chất lượng cao (High)</string>
+    <string name="imagegen_doubao_watermark_title">Thêm hình mờ AI</string>
+    <string name="imagegen_doubao_watermark_summary">Thêm hình mờ ở góc dưới bên phải</string>
+    <string name="imagegen_qwen_prompt_extend_title">Tối ưu câu lệnh thông minh</string>
+    <string name="imagegen_qwen_prompt_extend_summary">Tự động làm phong phú chi tiết câu lệnh</string>
+    <string name="imagegen_qwen_watermark_title">Thêm hình mờ Qwen-Image</string>
+    <string name="imagegen_action_test">Tạo thử</string>
+    <string name="imagegen_action_testing">Đang tạo…</string>
+    <string name="imagegen_action_save_config">Lưu cài đặt</string>
+    <string name="imagegen_action_saving">Đang lưu…</string>
+    <string name="imagegen_section_local_images">Ảnh cục bộ</string>
+    <string name="imagegen_open_gallery">Ảnh đã tạo</string>
+    <string name="imagegen_gallery_summary_empty">Chưa có ảnh cục bộ nào</string>
+    <plurals name="imagegen_gallery_summary_count">
+        <item quantity="one">%1$d ảnh · %2$s</item>
+        <item quantity="other">%1$d ảnh · %2$s</item>
+    </plurals>
+    <string name="imagegen_test_preview_desc">Xem trước ảnh tạo thử</string>
+    <string name="imagegen_test_preview_title">Kiểm tra thành công, chạm để xem ảnh đầy đủ</string>
+    <string name="imagegen_test_saved_prompt">Kiểm tra kết nối · Mèo cam đeo khăn xanh</string>
+
+    <!-- Settings store status & errors -->
+    <string name="imagegen_status_saved_enabled">Đã lưu và bật tạo ảnh AI</string>
+    <string name="imagegen_status_saved">Đã lưu cài đặt</string>
+    <string name="imagegen_status_test_success">Kiểm tra thành công (%1$d×%2$d)</string>
+    <string name="imagegen_error_decrypt_failed">Không thể giải mã khóa API độc lập đã lưu. Hãy nhập lại và lưu nếu dùng chế độ độc lập.</string>
+    <string name="imagegen_error_enable_requires_api_key">Hãy nhập khóa API hoặc liên kết nhà cung cấp hiện có trước</string>
+    <string name="imagegen_error_model_id_empty">ID mô hình không được để trống.</string>
+    <string name="imagegen_error_save_failed">Lưu thất bại.</string>
+    <string name="imagegen_error_test_requires_api_key">Hãy nhập khóa API hoặc liên kết nhà cung cấp hiện có trước khi kiểm tra</string>
+    <string name="imagegen_error_test_failed">Kiểm tra thất bại: %1$s</string>
+
+    <!-- Gallery screen -->
+    <string name="imagegen_action_clear">Xóa hết</string>
+    <string name="imagegen_gallery_clear_all_desc">Xóa tất cả</string>
+    <string name="imagegen_gallery_clear_title">Xóa ảnh đã tạo</string>
+    <plurals name="imagegen_gallery_clear_message">
+        <item quantity="one">Xóa %1$d ảnh lưu đệm cục bộ (khoảng %2$s)? Ảnh đã lưu vào thư viện hệ thống sẽ không bị ảnh hưởng.</item>
+        <item quantity="other">Xóa %1$d ảnh lưu đệm cục bộ (khoảng %2$s)? Ảnh đã lưu vào thư viện hệ thống sẽ không bị ảnh hưởng.</item>
+    </plurals>
+    <string name="imagegen_gallery_delete_title">Xóa ảnh này</string>
+    <string name="imagegen_gallery_delete_message">Sau khi xóa, ảnh gốc cục bộ này sẽ không thể tải lại trong lịch sử trò chuyện.</string>
+    <string name="imagegen_gallery_deleted">Đã xóa</string>
+    <string name="imagegen_gallery_delete_failed">Xóa thất bại. Vui lòng thử lại</string>
+    <plurals name="imagegen_gallery_cleared">
+        <item quantity="one">Đã xóa %1$d ảnh cục bộ</item>
+        <item quantity="other">Đã xóa %1$d ảnh cục bộ</item>
+    </plurals>
+    <string name="imagegen_gallery_nothing_to_clear">Không có ảnh nào để xóa</string>
+    <string name="imagegen_gallery_empty_title">Chưa có ảnh đã tạo</string>
+    <string name="imagegen_gallery_empty_summary">Bật tạo ảnh AI và nhờ Javis III vẽ trong khung chat để tự động lưu ảnh tại đây.</string>
+    <plurals name="imagegen_gallery_header_summary">
+        <item quantity="one">%1$d ảnh · %2$s</item>
+        <item quantity="other">%1$d ảnh · %2$s</item>
+    </plurals>
+    <string name="imagegen_disabled_footer">Khi bật, Javis III có thể tạo và chỉnh sửa ảnh ngay trong cuộc trò chuyện.</string>
+    <string name="imagegen_generated_image_desc">Ảnh do AI tạo</string>
+    <string name="imagegen_gallery_delete_image_desc">Xóa ảnh</string>
+    <string name="imagegen_gallery_no_prompt">Không có câu lệnh được lưu</string>
+
+    <!-- Chat message card -->
+    <string name="imagegen_card_completed">Đã hoàn tất tạo ảnh</string>
+    <string name="imagegen_card_failed">Tạo ảnh thất bại</string>
+    <string name="imagegen_card_generating">Đang tạo ảnh</string>
+    <string name="imagegen_card_generating_multiple">Đang tạo %1$d ảnh</string>
+    <string name="imagegen_card_editing">Đang chỉnh sửa ảnh</string>
+    <string name="imagegen_card_editing_multiple">Đang chỉnh sửa %1$d ảnh</string>
+    <string name="imagegen_card_elapsed_seconds">Đã mất %1$d giây</string>
+    <string name="imagegen_card_please_wait">Vui lòng đợi…</string>
+    <string name="imagegen_card_saving">Đang lưu</string>
+    <string name="imagegen_card_save_all">Lưu tất cả</string>
+    <string name="imagegen_card_saved_single">Đã lưu vào thư viện (Pictures/Eta)</string>
+    <string name="imagegen_card_saved_multiple">Đã lưu %1$d ảnh vào thư viện</string>
+    <string name="imagegen_card_save_failed">Lưu thất bại. Vui lòng thử lại</string>
+    <string name="imagegen_card_action_share">Chia sẻ</string>
+    <string name="imagegen_card_share_failed">Chia sẻ thất bại</string>
+    <string name="imagegen_card_action_edit">Chỉnh sửa</string>
+    <string name="imagegen_card_edit_loaded_hint">Đã đính kèm vào ô nhập. Hãy mô tả những thay đổi bạn muốn.</string>
+    <string name="imagegen_card_prompt_label">Câu lệnh</string>
+    <string name="imagegen_card_image_missing">Ảnh cục bộ đã bị xóa</string>
+    <string name="tool_image_card_desc">Ảnh trả về từ công cụ</string>
+    <string name="tool_image_card_badge_tall">Dài</string>
+    <string name="tool_image_card_badge_wide">Rộng</string>
+    <string name="tool_image_card_action_attach">Đính kèm</string>
+    <string name="tool_image_card_attach_viewer_label">Đính kèm vào chat</string>
+    <string name="tool_image_card_attach_loaded_hint">Đã đính kèm vào ô nhập để hỏi tiếp hoặc chỉnh sửa</string>
+
+    <!-- Repository & storage errors -->
+    <string name="imagegen_error_credentials_unavailable">Thông tin xác thực tạo ảnh AI tạm thời không khả dụng. Vui lòng nhập và lưu lại.</string>
+    <string name="imagegen_error_credentials_save_failed">Không thể lưu thông tin xác thực tạo ảnh AI</string>
+    <string name="imagegen_error_url_empty">URL điểm cuối không được để trống</string>
+    <string name="imagegen_error_url_invalid">Định dạng URL điểm cuối không hợp lệ</string>
+    <string name="imagegen_error_url_missing_scheme">URL điểm cuối thiếu giao thức (https://)</string>
+    <string name="imagegen_error_url_missing_host">URL điểm cuối thiếu tên máy chủ hợp lệ</string>
+    <string name="imagegen_error_url_https_required">Điểm cuối công khai có khóa API phải sử dụng HTTPS</string>
+    <string name="imagegen_store_error_publish_failed">Không thể lưu nguyên tử ảnh đã tạo: %1$s</string>
+    <string name="imagegen_store_error_save_local_failed">Không thể lưu ảnh đã tạo cục bộ</string>
+    <string name="imagegen_store_error_read_image_failed">Không thể đọc dữ liệu ảnh</string>
+    <string name="imagegen_store_error_gallery_write_failed">Không thể ghi vào thư viện hệ thống</string>
+    <string name="imagegen_store_error_gallery_stream_failed">Không thể mở luồng xuất thư viện</string>
+    <string name="imagegen_store_error_gallery_publish_failed">Không thể cập nhật trạng thái xuất bản thư viện</string>
+    <string name="imagegen_store_error_share_prepare_failed">Không thể chuẩn bị ảnh để chia sẻ</string>
+    <string name="imagegen_share_chooser_title">Chia sẻ ảnh</string>
+
+    <!-- Client labels & errors -->
+    <string name="imagegen_client_label_openai">OpenAI Image</string>
+    <string name="imagegen_client_label_siliconflow">SiliconFlow Image</string>
+    <string name="imagegen_client_label_doubao">Doubao Seedream</string>
+    <string name="imagegen_client_label_qwen">Qwen-Image</string>
+    <string name="imagegen_error_missing_api_key">Chưa cấu hình khóa API tạo ảnh. Hãy mở Cài đặt → Tạo ảnh để thiết lập hoặc liên kết nhà cung cấp.</string>
+    <string name="imagegen_error_missing_model">Chưa cấu hình ID mô hình ảnh. Kiểm tra cài đặt mô hình trong Cài đặt → Tạo ảnh AI.</string>
+    <string name="imagegen_error_empty_prompt">Câu lệnh tạo ảnh không được để trống</string>
+    <string name="imagegen_error_edit_unsupported">Mô hình hiện tại (%1$s) không hỗ trợ chỉnh sửa ảnh. Vui lòng chuyển sang mô hình có hỗ trợ chỉnh sửa.</string>
+    <string name="imagegen_error_too_many_reference_images">Mô hình hiện tại (%1$s) hỗ trợ tối đa %2$d ảnh tham chiếu, nhưng đã cung cấp %3$d ảnh.</string>
+    <string name="imagegen_error_gemini_empty_output">Gemini không trả về dữ liệu ảnh. Hãy kiểm tra xem mô hình có hỗ trợ tạo ảnh không hoặc điều chỉnh câu lệnh.</string>
+    <string name="imagegen_error_missing_image_array">Phản hồi không bao gồm mảng ảnh (data / images)</string>
+    <string name="imagegen_error_empty_output">API hình ảnh không trả về ảnh hợp lệ nào</string>
+    <string name="imagegen_error_qwen_failed">Tạo ảnh Qwen thất bại (%1$s)</string>
+    <string name="imagegen_error_qwen_missing_choices">API Qwen không trả về output.choices</string>
+    <string name="imagegen_error_qwen_missing_image_url">API Qwen không trả về URL ảnh hợp lệ</string>
+    <string name="imagegen_error_redirect_blocked">%1$s trả về chuyển hướng (HTTP %2$d) và đã bị chặn để bảo mật thông tin xác thực. Hãy kiểm tra URL cơ sở có chính xác không.</string>
+    <string name="imagegen_error_empty_body">%1$s trả về phản hồi trống</string>
+    <string name="imagegen_error_network">Yêu cầu %1$s thất bại: lỗi mạng hoặc hết thời gian chờ</string>
+    <string name="imagegen_error_download_http">Không thể tải xuống ảnh đã tạo (HTTP %1$d)</string>
+    <string name="imagegen_error_image_too_large">Ảnh đã tạo quá lớn và vượt quá giới hạn bộ nhớ đệm cục bộ</string>
+    <string name="imagegen_error_download_empty">Ảnh tải xuống bị trống</string>
+    <string name="imagegen_error_download_network">Lỗi mạng khi tải xuống ảnh đã tạo</string>
+    <string name="imagegen_error_invalid_reference_image">Tệp tham chiếu không phải định dạng ảnh hợp lệ và đã bị từ chối</string>
+    <string name="imagegen_error_reference_decode_failed">Không thể giải mã ảnh tham chiếu để chỉnh sửa</string>
+    <string name="imagegen_error_response_too_large">Phản hồi từ máy chủ quá lớn và vượt quá giới hạn an toàn cục bộ</string>
+    <string name="imagegen_error_batch_too_large">Tổng dung lượng ảnh đã tạo vượt quá giới hạn bộ nhớ an toàn. Hãy giảm số lượng hoặc độ phân giải.</string>
+    <string name="imagegen_http_error_bad_request">Tham số yêu cầu, thông số mô hình hoặc nội dung câu lệnh không được hỗ trợ</string>
+    <string name="imagegen_http_error_unauthorized">Khóa API không hợp lệ hoặc không được cấp quyền</string>
+    <string name="imagegen_http_error_forbidden">Không có quyền truy cập mô hình ảnh này hoặc tài khoản không đủ quyền hạn</string>
+    <string name="imagegen_http_error_not_found">Không tìm thấy ID mô hình hoặc đường dẫn điểm cuối</string>
+    <string name="imagegen_http_error_rate_limit">Quá nhiều yêu cầu hoặc đã hết hạn mức. Vui lòng thử lại sau</string>
+    <string name="imagegen_http_error_server">Dịch vụ hình ảnh nguồn tạm thời không khả dụng. Vui lòng thử lại sau</string>
+    <string name="imagegen_http_error_generic">Dịch vụ trả về lỗi</string>
+    <string name="imagegen_http_error_summary">Yêu cầu %1$s thất bại (HTTP %2$d): %3$s</string>
+    <string name="imagegen_http_error_summary_with_code">Yêu cầu %1$s thất bại (HTTP %2$d / %3$s): %4$s</string>
+    <string name="imagegen_deprecation_gpt_image_1">OpenAI đã ngừng hỗ trợ gpt-image-1. Hãy chuyển sang gpt-image-2.6-flare, gpt-image-2.5-flare hoặc gpt-image-1.5.</string>
+</resources>

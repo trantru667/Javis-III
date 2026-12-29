@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="provider_url_vertex_invalid">URL điểm cuối Vertex AI không hợp lệ.</string>
+    <string name="provider_url_vertex_https">Điểm cuối Vertex AI phải dùng HTTPS, trừ các địa chỉ gỡ lỗi cục bộ.</string>
+    <string name="provider_url_vertex_clean">URL điểm cuối Vertex AI không được chứa tham số truy vấn, phân đoạn hoặc thông tin đăng nhập.</string>
+    <string name="provider_url_vertex_project_invalid">Project ID hoặc số dự án Vertex AI không hợp lệ.</string>
+    <string name="provider_url_vertex_location_invalid">Location Vertex AI không hợp lệ.</string>
+    <string name="provider_url_vertex_official_path">Điểm cuối Vertex AI chính thức phải là URL gốc của API hoặc đường dẫn dự án và vị trí.</string>
+    <string name="provider_url_vertex_project_required">Điểm cuối Vertex AI chính thức yêu cầu một dự án tiêu chuẩn. Nhập Project ID hoặc số dự án.</string>
+    <string name="provider_url_vertex_mismatch">Dự án và vị trí trong URL điểm cuối Vertex AI phải khớp với cấu hình.</string>
+    <string name="provider_url_vertex_model_invalid">ID mô hình Vertex AI không hợp lệ. Chỉ cho phép chữ cái, số, dấu chấm, dấu gạch dưới và dấu gạch ngang.</string>
+
+    <string name="provider_err_vertex_thinking_unsupported">Giao thức Vertex AI không hỗ trợ mức suy luận đã chọn. Hãy chọn Mặc định hoặc mức được hỗ trợ.</string>
+    <string name="provider_err_vertex_tool_call_id_missing">Lệnh gọi công cụ Vertex AI bị thiếu ID lệnh gọi Javis III.</string>
+    <string name="provider_err_gemini_image_source">Đầu vào hình ảnh Gemini phải là ảnh Base64 hoặc URL ảnh có thể truy cập.</string>
+    <string name="provider_err_gemini_image_http_source">Đầu vào hình ảnh Gemini phải là ảnh Base64 hoặc URL HTTP.</string>
+    <string name="provider_err_gemini_image_url_invalid">URL đầu vào hình ảnh Gemini không hợp lệ.</string>
+    <string name="provider_err_gemini_image_mime_unknown">Không thể xác định loại phương tiện của URL hình ảnh Gemini.</string>
+    <string name="provider_err_vertex_stream_failed">Phản hồi phát trực tuyến Vertex AI Gemini thất bại.</string>
+    <string name="provider_err_vertex_blocked">Vertex AI đã chặn yêu cầu hoặc phản hồi này.</string>
+    <string name="provider_err_vertex_output_limit">Vertex AI đã đạt giới hạn đầu ra cho một phản hồi trước khi hoàn tất. Hãy thu hẹp tác vụ hoặc giảm mức suy luận rồi thử lại.</string>
+    <string name="provider_err_vertex_incomplete">Phản hồi Vertex AI kết thúc sớm mà không có trạng thái kết thúc hoàn chỉnh.</string>
+    <string name="provider_err_vertex_invalid_tool_call">Vertex AI trả về lệnh gọi công cụ không đầy đủ hoặc không hợp lệ.</string>
+    <string name="provider_err_vertex_stream_invalid">Định dạng phản hồi phát trực tuyến Vertex AI không hợp lệ hoặc vượt quá giới hạn dung lượng.</string>
+
+    <string name="provider_err_gemini_thinking_off_unsupported">Mô hình Gemini hiện tại không hỗ trợ tắt suy luận. Hãy chọn Mặc định hoặc mức được hỗ trợ.</string>
+    <string name="provider_err_gemini_interactions_effort_unsupported">Giao thức Gemini Interactions không hỗ trợ mức suy luận đã chọn.</string>
+    <string name="provider_err_gemini_incomplete">Phản hồi Gemini kết thúc sớm mà không có trạng thái kết thúc hoàn chỉnh.</string>
+    <string name="provider_err_gemini_missing_completed">Phản hồi Gemini bị thiếu sự kiện hoàn tất.</string>
+    <string name="provider_err_gemini_stream_failed">Phản hồi phát trực tuyến Gemini thất bại.</string>
+    <string name="provider_err_gemini_request_failed">Yêu cầu Gemini không hoàn tất thành công.</string>
+    <string name="provider_err_gemini_output_limit">Đầu ra Gemini không đầy đủ, có thể đã đạt giới hạn đầu ra hoặc ngân sách thực thi. Hãy điều chỉnh giới hạn đầu ra hoặc mức suy luận rồi thử lại.</string>
+    <string name="provider_err_gemini_step_incomplete">Các bước đầu ra Gemini chưa hoàn tất hoàn toàn.</string>
+    <string name="provider_err_gemini_tool_call_incomplete">Lệnh gọi công cụ Gemini bị thiếu trạng thái kết thúc có thể thực thi.</string>
+    <string name="provider_err_gemini_search_incomplete">Bước tìm kiếm Gemini chưa hoàn tất hoàn toàn.</string>
+    <string name="provider_err_gemini_unsupported_output">Gemini trả về loại đầu ra không được hỗ trợ.</string>
+    <string name="provider_err_gemini_stream_invalid">Định dạng phản hồi phát trực tuyến Gemini không hợp lệ hoặc vượt quá giới hạn dung lượng.</string>
+
+    <string name="provider_err_not_responses_api">Nhà cung cấp hiện tại chưa được cấu hình cho Responses API.</string>
+    <string name="provider_err_not_chat_completions_api">Nhà cung cấp hiện tại chưa được cấu hình cho Chat Completions API.</string>
+    <string name="provider_err_no_response_stream">API mô hình không trả về luồng phản hồi.</string>
+    <string name="provider_err_codex_terminal_status">Sự kiện kết thúc Codex bị thiếu trạng thái hợp lệ.</string>
+    <string name="provider_err_no_sse_chunk">API mô hình không trả về bất kỳ đoạn dữ liệu SSE nào.</string>
+    <string name="provider_err_responses_no_terminal">Luồng SSE của Responses bị thiếu sự kiện kết thúc hợp lệ.</string>
+    <string name="provider_err_sse_ended_error">SSE của API mô hình kết thúc bằng lỗi.</string>
+    <string name="provider_err_sse_not_ended">Luồng SSE của API mô hình không kết thúc bình thường.</string>
+    <string name="provider_err_no_error_message">Không có thông báo lỗi nào được cung cấp</string>
+    <string name="provider_err_sse_error_detail">Lỗi SSE của API mô hình%1$s: %2$s</string>
+    <string name="provider_err_responses_failed">Yêu cầu Responses API thất bại: %1$s</string>
+
+    <string name="provider_hosted_tool_web_search">Tìm kiếm web</string>
+    <string name="provider_hosted_tool_file_search">Tìm kiếm tệp</string>
+    <string name="provider_hosted_tool_code_interpreter">Thực thi mã</string>
+    <string name="provider_hosted_tool_computer">Sử dụng máy tính</string>
+    <string name="provider_hosted_tool_image_generation">Tạo hình ảnh</string>
+    <string name="provider_hosted_tool_mcp">Công cụ MCP</string>
+
+    <string name="provider_err_anthropic_stream_not_ended">Luồng SSE Anthropic không kết thúc bình thường.</string>
+    <string name="provider_err_anthropic_block_not_ended">Khối nội dung SSE Anthropic không kết thúc bình thường.</string>
+    <string name="provider_err_anthropic_missing_signature">Lượt gọi công cụ SSE Anthropic bị thiếu chữ ký suy nghĩ.</string>
+    <string name="provider_err_anthropic_sse_error">SSE Anthropic trả về lỗi.</string>
+
+    <string name="provider_param_field">trường %1$s</string>
+    <string name="provider_param_custom_field">&lt;trường tùy chỉnh&gt;</string>
+    <string name="provider_param_separator">; </string>
+</resources>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Proactive AI & Memory -->
+    <string name="mind_studio_title">AI Chủ động &amp; Ký ức</string>
+    <string name="mind_tab_focus">Theo dõi</string>
+    <string name="mind_tab_memory">Ký ức</string>
+    <string name="mind_tab_rapport">Tùy chọn</string>
+
+    <!-- Settings subtitle & status -->
+    <string name="mind_settings_entry_summary">Ký ức dài hạn, ngữ cảnh thiết bị và khám phá nền</string>
+    <string name="mind_settings_badge_tracking">Đang theo dõi %1$d</string>
+    <string name="mind_settings_summary_disabled">Tắt</string>
+
+    <!-- Side pane & Home cards -->
+    <string name="mind_inbox_section_title">Cập nhật</string>
+    <string name="mind_inbox_dismiss_desc">Bỏ qua</string>
+    <string name="mind_quiet_desk_focus_line">Đang theo dõi %1$d mục</string>
+    <string name="mind_quiet_desk_sheet_title">Đang theo dõi</string>
+    <string name="mind_quiet_desk_sheet_topics">Đang theo dõi</string>
+    <string name="mind_quiet_desk_sheet_briefs">Ghi chú khám phá gần đây</string>
+    <string name="mind_quiet_desk_sheet_empty">Hiện không theo dõi mục nào.</string>
+
+    <!-- AI-Initiated Thread -->
+    <string name="mind_proactive_origin_fallback">Đã khám phá trong nền</string>
+    <string name="mind_proactive_origin_sheet_title">Lý do &amp; Ghi chú khám phá</string>
+    <string name="mind_proactive_origin_section">Kích hoạt</string>
+    <string name="mind_proactive_action_view_brief">Xem ghi chú khám phá</string>
+    <string name="mind_proactive_action_approve_format">Xác nhận · %1$s</string>
+    <string name="mind_proactive_action_reject">Không phải lúc này</string>
+    <string name="mind_proactive_action_stop_tracking">Ngừng theo dõi mục này</string>
+    <string name="mind_proactive_action_stopped_feedback">Đã ngừng theo dõi mục này</string>
+    <string name="mind_proactive_pending_running">Đang chạy…</string>
+    <string name="mind_proactive_pending_executed">Đã xác nhận &amp; hoàn tất</string>
+    <string name="mind_proactive_pending_rejected">Đã hủy</string>
+    <string name="mind_proactive_pending_expired">Đã hết hạn</string>
+    <string name="mind_proactive_pending_failed">Thất bại</string>
+    <string name="mind_proactive_input_placeholder">Trả lời hoặc cho biết cần kiểm tra gì tiếp theo…</string>
+
+    <!-- Notes Reader & Export -->
+    <string name="mind_brief_sheet_title">Ghi chú khám phá</string>
+    <string name="mind_brief_loading">Đang tải ghi chú…</string>
+    <string name="mind_brief_not_found">Ghi chú này đã bị xóa hoặc không khả dụng.</string>
+    <string name="mind_brief_export_workspace">Xuất ra Không gian làm việc</string>
+    <string name="mind_brief_exported_hint">Đã xuất ra workspace/briefs/%1$s.md</string>
+    <string name="mind_brief_export_failed">Không thể xuất ghi chú ra không gian làm việc</string>
+    <string name="mind_brief_delete_title">Xóa ghi chú</string>
+    <string name="mind_brief_delete_summary">Xóa \"%1$s\" và ngừng theo dõi mục này?</string>
+
+    <!-- Top Bar & Refresh -->
+    <string name="mind_action_pulse_now">Sắp xếp ngay</string>
+    <string name="mind_action_history">Lịch sử</string>
+    <string name="mind_menu_raw_markdown">Sửa Markdown</string>
+    <string name="mind_menu_structured_view">Quay lại giao diện</string>
+    <string name="mind_menu_scope_settings">Ngữ cảnh &amp; Thông báo</string>
+    <string name="mind_menu_clear_volume">Xóa trang hiện tại</string>
+    <string name="mind_pulse_running_prefix">Đang sắp xếp · %1$s</string>
+    <string name="mind_pulse_running_default">Đang xem xét hoạt động gần đây…</string>
+    <string name="mind_pulse_completed_default">Đã sắp xếp xong</string>
+
+    <!-- Sections, Items & Long-Term Memory Markdown View -->
+    <string name="mind_section_active">Đang theo dõi</string>
+    <string name="mind_section_recent">Cập nhật gần đây</string>
+    <string name="mind_section_seeds">Ý tưởng để sau</string>
+    <string name="mind_section_core_memory">Ký ức cốt lõi</string>
+    <string name="mind_section_boundaries">Khi nào nên liên hệ</string>
+    <string name="mind_section_style">Phong cách phản hồi</string>
+    <string name="mind_section_calibration">Nhật ký tùy chọn</string>
+    <string name="mind_focus_intro">Các mục đang theo dõi, cập nhật gần đây và ý tưởng để sau.</string>
+    <string name="mind_memory_intro">Thông tin cá nhân và tùy chọn dài hạn được tham chiếu trong cuộc trò chuyện (tối đa %1$s ký tự).</string>
+    <string name="mind_rapport_intro">Khi nào Javis III nên liên hệ và cách trình bày các bản cập nhật.</string>
+    <string name="mind_memory_empty_title">Chưa có ký ức dài hạn</string>
+    <string name="mind_memory_empty_hint">Nhờ Javis III ghi nhớ điều gì đó trong cuộc trò chuyện, hoặc chạm vào đây để viết trực tiếp.</string>
+    <string name="mind_section_briefs_title">Ghi chú khám phá</string>
+    <string name="mind_section_briefs_empty">Các khám phá và so sánh trong nền sẽ xuất hiện ở đây.</string>
+    <string name="mind_section_empty_hint">Chưa có mục nào</string>
+    <string name="mind_section_empty_active">Không có mục nào đang theo dõi</string>
+    <string name="mind_section_empty_recent">Không có cập nhật gần đây</string>
+    <string name="mind_section_empty_seeds">Chưa có ý tưởng nào đã lưu</string>
+    <string name="mind_item_add_action">Thêm mục</string>
+    <string name="mind_item_add_to_section_desc">Thêm vào %1$s</string>
+    <string name="mind_item_add_title">Thêm vào %1$s</string>
+    <string name="mind_item_edit_title">Sửa mục</string>
+    <string name="mind_item_input_hint">Nhập một sự kiện, việc cần làm hoặc tùy chọn…</string>
+    <string name="mind_item_fade_until">Giữ đến %1$s</string>
+    <string name="mind_item_forget_action">Xóa</string>
+    <string name="mind_item_forget_title">Xóa mục</string>
+    <string name="mind_item_forget_summary">Thao tác này cũng xóa các lời nhắc liên quan và tránh trích xuất lại từ cuộc trò chuyện cũ trong 30 ngày.</string>
+    <string name="mind_item_forgotten_notice">Đã xóa</string>
+    <string name="mind_raw_placeholder_focus"># Theo dõi chủ động&#10;&#10;## Đang theo dõi&#10;- Ví dụ: Theo dõi việc duyệt chi phí trước thứ Sáu&#10;&#10;## Cập nhật gần đây&#10;&#10;## Ý tưởng để sau</string>
+    <string name="mind_raw_placeholder_rapport"># Tùy chọn nhắc nhở&#10;&#10;## Khi nào nên liên hệ&#10;- Chỉ liên hệ khi có cập nhật quan trọng hoặc xung đột lịch trình&#10;&#10;## Phong cách phản hồi&#10;&#10;## Nhật ký tùy chọn</string>
+
+    <!-- Raw Markdown & CAS Conflict -->
+    <string name="mind_clear_volume_title">Xóa %1$s</string>
+    <string name="mind_clear_volume_summary">Nội dung hiện tại trong %1$s sẽ bị xóa. Một bản chụp lịch sử được lưu tự động để bạn có thể khôi phục bất cứ lúc nào.</string>
+    <string name="mind_conflict_title">Đã cập nhật trong nền</string>
+    <string name="mind_conflict_summary">%1$s đã thay đổi trong lúc bạn đang sửa. Các chỉnh sửa của bạn vẫn an toàn trong trình soạn thảo. Tải nội dung mới nhất để xem lại?</string>
+    <string name="mind_conflict_reload">Tải mới nhất</string>
+    <string name="mind_conflict_keep_draft">Giữ bản sửa của tôi</string>
+    <string name="mind_notice_conflict_reloaded">Đã cập nhật trong nền. Đã tải các mục mới nhất; vui lòng chỉnh sửa lại.</string>
+    <string name="mind_notice_saved">Đã lưu</string>
+    <string name="mind_notice_save_failed">Không thể lưu thay đổi</string>
+    <string name="mind_notice_over_limit">Nội dung vượt quá giới hạn kích thước</string>
+    <string name="mind_notice_rolled_back">Đã khôi phục phiên bản đã chọn</string>
+    <string name="mind_notice_rollback_failed">Không thể khôi phục phiên bản</string>
+
+    <!-- History Sheet -->
+    <string name="mind_history_sheet_title">Lịch sử %1$s</string>
+    <string name="mind_history_sheet_subtitle">10 bản chụp gần nhất được lưu trên thiết bị. Chạm vào một mục để xem trước hoặc khôi phục.</string>
+    <string name="mind_history_empty">Chưa có bản chụp lịch sử nào.</string>
+    <string name="mind_history_meta_lines">%1$d dòng · %2$s</string>
+    <string name="mind_history_rollback_action">Khôi phục</string>
+    <string name="mind_history_reason_manual">Chỉnh sửa thủ công</string>
+    <string name="mind_history_reason_pulse">Tự động sắp xếp</string>
+    <string name="mind_history_reason_rollback">Phiên bản đã khôi phục</string>
+    <string name="mind_history_reason_forget">Mục đã xóa</string>
+    <string name="mind_history_reason_update">Đã cập nhật</string>
+
+    <!-- Context & Notification Settings Sheet -->
+    <string name="mind_scope_sheet_title">Ngữ cảnh &amp; Thông báo</string>
+    <string name="mind_scope_master_title">Tập trung nền</string>
+    <string name="mind_scope_master_summary">Tự động sắp xếp các mục theo dõi và cập nhật gần đây, đồng thời hiển thị những phát hiện hữu ích trên Trang chủ và thanh bên.</string>
+    <string name="mind_scope_memory_title">Đưa ký ức dài hạn vào cuộc trò chuyện</string>
+    <string name="mind_scope_memory_summary">Tự động tham chiếu các thông tin cá nhân và tùy chọn từ MEMORY.md trong cuộc trò chuyện.</string>
+    <string name="mind_scope_multisource_title">Sử dụng Thông báo &amp; Lịch</string>
+    <string name="mind_scope_multisource_summary">Kết hợp thông báo, lịch và ghi chú gần đây trên thiết bị để phát hiện thay đổi lịch trình hoặc việc chưa hoàn thành.</string>
+    <string name="mind_scope_notifications_title">Thông báo hệ thống cho cập nhật quan trọng</string>
+    <string name="mind_scope_notifications_summary">Chỉ gửi thông báo hệ thống cho các xung đột khẩn cấp hoặc cập nhật chính; giữ các phát hiện thông thường trên Trang chủ.</string>
+    <string name="mind_scope_excluded_title">Gói ứng dụng bị bỏ qua</string>
+    <string name="mind_scope_excluded_summary">Thông báo và hoạt động từ các ứng dụng này sẽ bị loại khỏi quá trình sắp xếp nền.</string>
+    <string name="mind_scope_excluded_placeholder">Mỗi gói một dòng, ví dụ: com.example.app</string>
+    <string name="mind_scope_excluded_save">Lưu danh sách</string>
+
+    <!-- Background Pulse Stages, System Notifications & Tool Traces -->
+    <string name="mind_pulse_stage_signals">Đang xem xét cập nhật gần đây…</string>
+    <string name="mind_pulse_stage_orient">Đang sắp xếp mục theo dõi &amp; ký ức…</string>
+    <string name="mind_pulse_stage_research">Đang khám phá (%1$d/%2$d): %3$s</string>
+    <string name="mind_pulse_summary_no_model">Chưa cấu hình mô hình hoạt động. Hãy bật nhà cung cấp trong Cài đặt mô hình trước.</string>
+    <string name="mind_pulse_summary_failed">Không thể sắp xếp xong; sẽ thử lại khi rảnh</string>
+    <string name="mind_pulse_part_delivered">%1$d cập nhật mới</string>
+    <string name="mind_pulse_part_briefs">%1$d ghi chú đã lưu</string>
+    <string name="mind_pulse_part_focus">%1$d mục theo dõi đã cập nhật</string>
+    <string name="mind_pulse_part_memory">%1$d ký ức đã cập nhật</string>
+    <string name="mind_pulse_summary_reviewed_quiet">Đã xem xét %1$d cập nhật gần đây, không có gì khẩn cấp</string>
+    <string name="mind_pulse_summary_all_clear">Đã cập nhật, không có lời nhắc mới</string>
+    <string name="mind_silent_brief_saved_preview">Đã lưu ghi chú khám phá</string>
+
+    <string name="mind_notif_channel_name">Cập nhật chủ động</string>
+    <string name="mind_notif_channel_desc">Cảnh báo cho các cập nhật quan trọng, xung đột lịch trình hoặc phát hiện đã xác minh</string>
+    <string name="mind_notif_public_title">Cập nhật mới từ Javis III</string>
+    <string name="mind_notif_public_body">Mở khóa để xem chi tiết</string>
+    <string name="mind_notif_action_open">Mở cuộc trò chuyện</string>
+    <string name="mind_notif_action_mute">Ngừng theo dõi</string>
+
+    <string name="trace_mind_vol_memory">ký ức dài hạn</string>
+    <string name="trace_mind_vol_focus">mục theo dõi</string>
+    <string name="trace_mind_vol_rapport">tùy chọn</string>
+    <string name="trace_mind_vol_briefs">ghi chú khám phá</string>
+    <string name="trace_mind_vol_all">AI chủ động &amp; ký ức</string>
+    <string name="trace_mind_arg_write_brief">Lưu ghi chú khám phá</string>
+    <string name="trace_mind_arg_forget">Xóa các mục liên quan</string>
+    <string name="trace_mind_search_target">Tìm kiếm %1$s</string>
+    <string name="trace_mind_read_target">Đọc %1$s</string>
+    <string name="trace_mind_add_target">Thêm vào %1$s</string>
+    <string name="trace_mind_remove_target">Xóa khỏi %1$s</string>
+    <string name="trace_mind_clear_target">Xóa %1$s</string>
+    <string name="trace_mind_update_target">Cập nhật %1$s</string>
+    <string name="trace_mind_found_matches">Tìm thấy %1$d mục khớp</string>
+    <string name="trace_mind_no_matches">Không có mục khớp</string>
+    <string name="trace_mind_read_briefs_count">Đã đọc %1$d ghi chú khám phá</string>
+    <string name="trace_mind_no_briefs">Không có ghi chú khám phá</string>
+    <string name="trace_mind_read_done">Đã đọc %1$s</string>
+    <string name="trace_mind_unchanged">Không có thay đổi đối với %1$s</string>
+    <string name="trace_mind_updated_done">Đã cập nhật %1$s</string>
+    <string name="trace_mind_added_done">Đã thêm vào %1$s</string>
+    <string name="trace_mind_removed_done">Đã xóa mục khỏi %1$s</string>
+    <string name="trace_mind_cleared_done">Đã xóa phần %1$s</string>
+    <string name="trace_mind_brief_exported_titled">Đã lưu &amp; xuất ghi chú \"%1$s\"</string>
+    <string name="trace_mind_brief_exported">Đã lưu &amp; xuất ghi chú khám phá</string>
+    <string name="trace_mind_brief_saved_titled">Đã lưu ghi chú \"%1$s\"</string>
+    <string name="trace_mind_brief_saved">Đã lưu ghi chú khám phá</string>
+    <string name="trace_mind_deleted_count">Đã xóa %1$d mục liên quan</string>
+    <string name="trace_mind_deleted_done">Đã xóa các mục liên quan</string>
+</resources>
